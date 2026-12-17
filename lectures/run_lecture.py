@@ -24,8 +24,11 @@ Saving takes time inside the cells, so a run with --figures is not for timing.
 --same-sample, with --dtype float64, makes jax.random's samplers draw as a
 float32 process does, then widen the sample to float64 (#86). From the same key,
 jax.random draws a different sample in float64 than in float32, and #11 found
-that the sample, not the arithmetic, moved three lectures' answers. choice and
-permutation are left alone, since they return an input's own elements.
+that the sample, not the arithmetic, moved three lectures' answers. choice keeps
+its input's elements, widening only integer picks; permutation draws the same in
+both and is left alone. A sampler's float64 parameters, such as a rate computed
+in float64, are rounded to float32, so where float32 computes them differently
+the sample can differ in rare values.
 
 Cells that only `!pip install` are skipped and listed in the output, so a run
 neither changes its environment nor times a download. Install what they
@@ -48,11 +51,11 @@ CELL = re.compile(r"^```\{code-cell\}[^\n]*\n(.*?)^```\s*$", re.S | re.M)
 X64_ON = 'jax.config.update("jax_enable_x64", True)'
 X64_OFF = 'jax.config.update("jax_enable_x64", False)'
 TAGS = re.compile(r"tags:\s*\[([^\]]*)\]")
-# jax.random's samplers whose output is drawn, not taken from an input, for --same-sample
+# jax.random's samplers that draw differently in float64 and in float32, for --same-sample
 SAMPLERS = ("uniform", "normal", "truncated_normal", "exponential", "lognormal", "gamma",
             "beta", "dirichlet", "poisson", "bernoulli", "binomial", "geometric", "randint",
             "laplace", "logistic", "cauchy", "gumbel", "pareto", "chisquare", "t",
-            "multivariate_normal", "categorical")
+            "multivariate_normal", "categorical", "choice")
 
 
 def same_sample():
@@ -68,15 +71,15 @@ def same_sample():
 
     def narrow(x):
         dtype = getattr(x, "dtype", None)
-        return x.astype(np.float32) if dtype is not None and dtype == np.float64 else x
+        if dtype == np.float64:
+            return x.astype(np.float32)
+        return x.astype(np.int32) if dtype == np.int64 else x
 
-    def widen(x):
+    def widen(x, floats=True):
         dtype = getattr(x, "dtype", None)
-        if dtype == np.float32:
+        if floats and dtype == np.float32:
             return x.astype(jnp.float64)
-        if dtype == np.int32:
-            return x.astype(jnp.int64)
-        return x
+        return x.astype(jnp.int64) if dtype == np.int32 else x
 
     def wrap(name, original):
         signature = inspect.signature(original)
@@ -84,14 +87,16 @@ def same_sample():
         def sampler(*args, **kwargs):
             bound = signature.bind_partial(*args, **kwargs)
             dtype = bound.arguments.pop("dtype", None)
-            if dtype is not None and np.dtype(dtype).itemsize < 8:
-                return original(*args, **kwargs)      # a 32-bit draw asked for by name
+            if dtype is not None and (np.dtype(dtype).kind not in "fiu"
+                                      or np.dtype(dtype).itemsize < 8):
+                return original(*args, **kwargs)      # a 32-bit or complex dtype by name
             calls[name] = calls.get(name, 0) + 1
             for k, v in bound.arguments.items():
-                bound.arguments[k] = narrow(v)
+                if name != "choice" or k == "p":      # choice keeps its input's elements
+                    bound.arguments[k] = narrow(v)
             with jax.enable_x64(False):
                 out = original(*bound.args, **bound.kwargs)
-            return widen(out)
+            return widen(out, floats=name != "choice")
         sampler.__wrapped__ = original
         return sampler
 
@@ -174,7 +179,7 @@ def main():
     if args.dtype != "as-written":
         # Only the one form is controlled: refuse anything else that sets the flag
         other = [line.strip() for s, _ in cells for line in s.splitlines()
-                 if ("jax_enable_x64" in line or "JAX_ENABLE_X64" in line)
+                 if re.search(r"jax_enable_x64|JAX_ENABLE_X64|enable_x64\(", line)
                  and line.strip() != X64_ON]
         if other:
             raise SystemExit(f"{args.lecture} sets jax_enable_x64 in a form --dtype "
