@@ -16,7 +16,7 @@ DTYPES=${DTYPES:-as-written}; LIST=${LIST:-lectures.txt}
 OUT=$1; REPS=$2; shift 2
 mkdir -p "$OUT"
 cap() { perl -e 'alarm shift; exec @ARGV' "$@"; }
-if [ -n "$CAPS" ] && [ ! -r "$CAPS" ]; then echo "CAPS: can't read $CAPS from $PWD" >&2; exit 1; fi
+if [ -n "$CAPS" ] && { [ ! -f "$CAPS" ] || [ ! -r "$CAPS" ]; }; then echo "CAPS: can't read $CAPS from $PWD" >&2; exit 1; fi
 for rep in $(seq 1 "$REPS"); do
   for lec in $(cat "$LIST"); do
     lcap=$(awk -v l="$lec" '$1 == l {print $2; exit}' "${CAPS:-/dev/null}"); lcap=${lcap:-${CAP:-3600}}

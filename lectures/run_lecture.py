@@ -73,7 +73,9 @@ def same_sample():
         dtype = getattr(x, "dtype", None)
         if dtype == np.float64:
             return x.astype(np.float32)
-        return x.astype(np.int32) if dtype == np.int64 else x
+        if dtype == np.int64:   # clipped, not wrapped: a float32 process can't hold more
+            return jnp.clip(x, -2**31, 2**31 - 1).astype(np.int32)
+        return x
 
     def widen(x, floats=True):
         dtype = getattr(x, "dtype", None)
@@ -87,15 +89,18 @@ def same_sample():
         def sampler(*args, **kwargs):
             bound = signature.bind_partial(*args, **kwargs)
             dtype = bound.arguments.pop("dtype", None)
-            if dtype is not None and (np.dtype(dtype).kind not in "fiu"
+            if dtype is not None and (np.dtype(dtype).kind not in "fi"
                                       or np.dtype(dtype).itemsize < 8):
-                return original(*args, **kwargs)      # a 32-bit or complex dtype by name
+                return original(*args, **kwargs)      # a 32-bit, unsigned or complex dtype
             calls[name] = calls.get(name, 0) + 1
             for k, v in bound.arguments.items():
                 if name != "choice" or k == "p":      # choice keeps its input's elements
                     bound.arguments[k] = narrow(v)
             with jax.enable_x64(False):
                 out = original(*bound.args, **bound.kwargs)
+            a = bound.arguments.get("a") if name == "choice" else None
+            if hasattr(a, "dtype"):
+                return out.astype(a.dtype)            # choice's picks keep their input's dtype
             return widen(out, floats=name != "choice")
         sampler.__wrapped__ = original
         return sampler
