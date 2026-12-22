@@ -1,0 +1,1159 @@
+== start: 2026-12-18T10:00:47Z
+  PID  PPID      TIME COMM
+    1     0 375:39.12 /sbin/launchd
+  546     1  56:33.12 /usr/libexec/logd
+  549     1   1:38.14 /usr/libexec/UserEventAgent
+  551     1 183:24.49 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  552     1   0:20.80 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+  556     1   2:36.74 /usr/sbin/systemstats
+  560     1  21:24.21 /usr/libexec/configd
+  562     1   4:39.27 /System/Library/CoreServices/powerd.bundle/powerd
+  563     1   0:00.01 /usr/libexec/IOMFB_bics_daemon
+  567     1   0:00.43 /usr/libexec/remoted
+  571     1   0:00.09 /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd_system
+  573     1   1:57.69 /usr/libexec/watchdogd
+  576     1  92:46.92 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+  578     1   0:00.78 /usr/libexec/kernelmanagerd
+  579     1   2:08.87 /usr/libexec/diskarbitrationd
+  583     1   1:50.06 /usr/sbin/syslogd
+  585     1   7:19.44 /usr/libexec/thermalmonitord
+  586     1   5:12.36 /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/contextstored
+  587     1   0:00.37 /usr/libexec/xprotectd
+  588     1  76:44.65 /usr/libexec/opendirectoryd
+  590     1   1:39.18 /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+  591     1  29:24.24 /System/Library/CoreServices/launchservicesd
+  592     1   0:14.45 /usr/libexec/timed
+  593     1   0:00.92 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd
+  594     1   0:27.68 /usr/sbin/securityd
+  596     1   7:04.35 /usr/libexec/locationd
+  599     1   0:00.02 autofsd
+  600     1  27:43.08 /usr/libexec/dasd
+  604     1   8:52.05 /usr/sbin/distnoted
+  607     1   0:01.01 /System/Library/CoreServices/logind
+  608     1   0:00.65 /System/Library/PrivateFrameworks/GenerationalStorage.framework/Versions/A/Support/revisiond
+  609     1   0:00.01 /usr/sbin/KernelEventAgent
+  613     1  11:11.76 /usr/sbin/bluetoothd
+  614     1  41:04.27 /usr/sbin/notifyd
+  616     1   0:00.60 /usr/libexec/corebrightnessd
+  617     1   0:01.39 /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/com.apple.cmio.registerassistantservice
+  620     1 186:03.89 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  622     1  32:03.38 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+  623     1  18:17.53 /usr/sbin/cfprefsd
+  624     1 164:36.63 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  625     1  36:20.16 /usr/libexec/runningboardd
+  647     1   1:35.47 /System/Library/CoreServices/coreservicesd
+  667     1  35:40.49 /usr/libexec/clocksyncd
+  671     1   1:50.45 /usr/libexec/lsd
+  673     1   0:00.04 /usr/libexec/PowerUIAgent
+  674     1   3:24.28 /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsd
+  676     1  61:49.41 /usr/sbin/mDNSResponder
+  682     1   0:00.48 /usr/libexec/apfsd
+  690     1  75:19.25 /usr/libexec/airportd
+  693     1  29:12.38 /usr/libexec/symptomsd
+  699     1   1:56.26 /usr/libexec/eligibilityd
+  701     1  62:21.95 /usr/libexec/syspolicyd
+  709     1   1:30.99 /usr/sbin/distnoted
+  710     1   2:25.10 /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
+  717     1   1:31.61 /usr/sbin/distnoted
+  728     1   4:18.26 /usr/libexec/gamepolicyd
+  731     1   0:00.04 /System/Library/DriverExtensions/com.apple.DriverKit-IOUserDockChannelSerial.dext/com.apple.DriverKit-IOUserDockChannelSerial
+  735     1   0:00.34 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+  739     1   0:04.98 /System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Resources/backgroundtaskmanagementd
+  742     1   1:30.63 /usr/sbin/mDNSResponderHelper
+  743     1   0:00.03 /usr/libexec/ApplicationFirewall/socketfilterfw
+  750     1   1:30.08 /usr/sbin/distnoted
+  752     1   0:54.41 /usr/libexec/searchpartyd
+  753     1   0:01.79 /System/Library/CoreServices/Software Update.app/Contents/Resources/suhelperd
+  755     1   1:31.20 /usr/sbin/distnoted
+  774     1   0:00.42 /usr/libexec/com.apple.cmio.videodriverkithostextension.systemextension/Contents/MacOS/com.apple.cmio.videodriverkithostextension
+  777     1   1:29.21 /usr/sbin/distnoted
+  779     1   0:00.33 /usr/libexec/cameracaptured
+  780     1   0:00.43 /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/UVCAssistant.systemextension/Contents/MacOS/UVCAssistant
+  782     1  10:03.27 /usr/sbin/coreaudiod
+  789     1   1:23.47 /usr/sbin/distnoted
+  805     1   1:22.66 /usr/sbin/distnoted
+  811     1  47:02.45 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha
+  812     1   0:01.21 /System/Library/DriverExtensions/AppleCentauriControl.dext/AppleCentauriControl
+  813     1   0:20.65 /System/Library/DriverExtensions/AppleCentauriBeta.dext/AppleCentauriBeta
+  815     1   1:21.56 /usr/sbin/distnoted
+  821   556   0:01.23 /usr/sbin/systemstats
+  824     1   0:08.22 /usr/libexec/audiomxd
+  831     1   1:23.82 /usr/sbin/distnoted
+  837     1   8:45.21 /usr/libexec/wifip2pd
+  842     1   0:00.80 /usr/sbin/BTLEServer
+  844     1   0:19.33 /System/Library/CoreServices/appleeventsd
+  883     1 140:36.35 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+  914     1   1:21.40 /usr/sbin/distnoted
+  919     1   1:18.24 /usr/sbin/distnoted
+  923     1  12:10.19 /usr/sbin/distnoted
+  935     1  24:54.36 /usr/libexec/secd
+  936     1  18:21.27 /usr/sbin/cfprefsd
+  937     1   1:43.16 /usr/libexec/UserEventAgent
+  943     1   0:03.52 /System/Library/CoreServices/audioaccessoryd
+  945     1   0:01.11 /usr/libexec/ContinuityCaptureAgent
+  948     1   1:31.64 /usr/sbin/universalaccessd
+  951     1   0:21.55 /usr/libexec/pboard
+  952     1   1:12.07 /usr/libexec/lsd
+  954     1   1:01.97 /usr/libexec/containermanagerd
+  958     1   3:40.10 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+  959     1   0:05.37 /System/Library/PrivateFrameworks/UserNotificationsCore.framework/Support/usernotificationsd
+  963     1   0:44.98 /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/ContextStoreAgent
+  964     1   0:59.96 /usr/libexec/rapportd
+  965     1   0:06.50 /usr/sbin/usernoted
+  972     1  20:06.73 /System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
+  984     1   0:06.18 /System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/Support/akd
+  985     1   0:14.05 /System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/Support/assistantd
+  986     1   0:10.30 /System/Library/Frameworks/Accounts.framework/Versions/A/Support/accountsd
+  991     1   2:20.09 /System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/Contents/MacOS/identityservicesd
+  995     1   1:05.28 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+  998     1   1:17.33 /System/Library/PrivateFrameworks/IMCore.framework/imagent.app/Contents/MacOS/imagent
+  999     1   0:32.31 /usr/libexec/sharingd
+ 1003     1   3:34.72 /usr/libexec/nearbyd
+ 1017     1   0:02.66 /System/Library/CoreServices/sharedfilelistd
+ 1018     1   0:00.56 /System/Library/PrivateFrameworks/CommunicationsFilter.framework/CMFSyncAgent
+ 1024     1   0:11.32 /usr/sbin/filecoordinationd
+ 1038     1   0:00.56 /System/Library/PrivateFrameworks/Heimdal.framework/Helpers/kdc
+ 1043     1   1:20.47 /usr/sbin/distnoted
+ 1045     1   1:19.44 /usr/sbin/distnoted
+ 1046     1   0:06.24 /System/Library/PrivateFrameworks/PassKitCore.framework/passd
+ 1049     1   3:37.92 /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
+ 1055     1   0:53.34 /System/Library/PrivateFrameworks/AmbientDisplay.framework/Versions/A/XPCServices/com.apple.AmbientDisplayAgent.xpc/Contents/MacOS/com.apple.AmbientDisplayAgent
+ 1056     1   1:50.79 /System/Library/CoreServices/WindowManager.app/Contents/MacOS/WindowManager
+ 1058     1   0:03.09 /System/Library/CoreServices/WallpaperAgent.app/Contents/MacOS/WallpaperAgent
+ 1069     1   1:19.67 /usr/sbin/distnoted
+ 1077     1   0:00.09 /System/Library/Frameworks/CryptoTokenKit.framework/ctkd
+ 1079     1   0:01.27 /System/Library/CoreServices/AccessibilityUIServer.app/Contents/MacOS/AccessibilityUIServer
+ 1084     1   0:02.52 /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd
+ 1088     1   0:00.00 /System/Library/DriverExtensions/IOUserBluetoothSerialDriver.dext/IOUserBluetoothSerialDriver
+ 1095     1  17:59.99 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/corespotlightd
+ 1101     1   1:28.27 /System/Library/CoreServices/MenuBarAgent.app/Contents/MacOS/MenuBarAgent
+ 1103     1   0:00.01 /System/Library/PrivateFrameworks/SystemMigrationNetwork.framework/Resources/migrationhelper
+ 1110     1  78:38.34 /System/Library/Frameworks/ApplicationServices.framework/Frameworks/ATS.framework/Support/fontd
+ 1111     1   1:19.72 /usr/sbin/distnoted
+ 1114     1   0:00.65 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/Support/fontworker
+ 1118     1   0:52.02 /System/Library/PrivateFrameworks/ChronoCore.framework/Support/chronod
+ 1120     1   0:00.04 /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/CVMServer
+ 1122     1   0:03.62 /System/Library/PrivateFrameworks/UserActivity.framework/Agents/useractivityd
+ 1128     1   2:13.81 /System/Library/CoreServices/NotificationCenter.app/Contents/MacOS/NotificationCenter
+ 1132     1   0:01.27 /System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/XPCServices/ViewBridgeAuxiliary.xpc/Contents/MacOS/ViewBridgeAuxiliary
+ 1137     1   0:00.59 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoteagent
+ 1138     1  50:16.75 /usr/libexec/avconferenced
+ 1157     1   0:07.18 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdbulkimport
+ 1165     1  26:19.32 /usr/libexec/duetexpertd
+ 1178     1   0:51.56 /System/Library/CoreServices/diagnostics_agent
+ 1183     1   0:01.77 /System/Applications/Stocks.app/Contents/PlugIns/StocksWidget.appex/Contents/MacOS/StocksWidget
+ 1188     1   0:00.12 /System/Applications/FindMy.app/Contents/PlugIns/FindMyWidgetPeople.appex/Contents/MacOS/FindMyWidgetPeople
+ 1192     1   0:00.09 /System/Applications/FindMy.app/Contents/PlugIns/FindMyWidgetItems.appex/Contents/MacOS/FindMyWidgetItems
+ 1195     1   0:00.15 /System/Library/CoreServices/Screen Time.app/Contents/PlugIns/ScreenTimeWidgetExtension.appex/Contents/MacOS/ScreenTimeWidgetExtension
+ 1200     1   0:00.15 /System/Library/ExtensionKit/Extensions/WallpaperAerialsExtension.appex/Contents/MacOS/WallpaperAerialsExtension
+ 1201     1   0:00.31 /System/Library/ExtensionKit/Extensions/WallpaperGradientExtension.appex/Contents/MacOS/WallpaperGradientExtension
+ 1214     1   0:07.59 /System/Applications/Calendar.app/Contents/PlugIns/CalendarWidgetExtension.appex/Contents/MacOS/CalendarWidgetExtension
+ 1215     1   0:37.42 /System/Applications/Photos.app/Contents/PlugIns/PhotosReliveWidget.appex/Contents/MacOS/PhotosReliveWidget
+ 1216     1   0:00.24 /System/Applications/News.app/Contents/PlugIns/NewsToday2.appex/Contents/MacOS/NewsToday2
+ 1220     1   0:00.43 /System/Applications/Clock.app/Contents/PlugIns/WorldClockWidget.appex/Contents/MacOS/WorldClockWidget
+ 1222     1   0:00.03 /System/Applications/Weather.app/Contents/PlugIns/WeatherIntents.appex/Contents/MacOS/WeatherIntents
+ 1228     1   0:24.06 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+ 1230     1   0:46.14 /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock
+ 1231     1   0:00.62 /System/Library/CoreServices/SystemUIServer.app/Contents/MacOS/SystemUIServer
+ 1232     1  31:52.47 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+ 1238     1   1:16.42 /System/Applications/Siri AI.app/Contents/MacOS/Siri AI
+ 1239     1   0:00.49 automountd
+ 1241     1   0:04.57 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent
+ 1246     1   0:00.15 /System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp
+ 1247     1   0:22.09 /System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIViewService.xpc/Contents/MacOS/CursorUIViewService
+ 1249     1   0:00.29 /System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.extra.xpc/Contents/MacOS/com.apple.dock.extra
+ 1270     1   0:00.07 /System/Library/CoreServices/Batteries.app/Contents/PlugIns/BatteriesAvocadoWidgetExtension.appex/Contents/MacOS/BatteriesAvocadoWidgetExtension
+ 1273     1   0:00.03 /System/Library/PrivateFrameworks/MobileTimer.framework/PlugIns/MobileTimerIntents.appex/Contents/MacOS/MobileTimerIntents
+ 1275     1   0:00.10 /System/Applications/Journal.app/Contents/PlugIns/JournalWidgetsSecure.appex/Contents/MacOS/JournalWidgetsSecure
+ 1277     1   0:00.03 /System/Applications/VoiceMemos.app/Contents/PlugIns/RecordWidgetExtension.appex/Contents/MacOS/RecordWidgetExtension
+ 1279     1   0:00.19 /System/Applications/Home.app/Contents/PlugIns/HomeEnergyWidgetsExtension.appex/Contents/MacOS/HomeEnergyWidgetsExtension
+ 1281     1   0:00.11 /System/Applications/Home.app/Contents/PlugIns/HomeWidget.appex/Contents/MacOS/HomeWidget
+ 1282     1   0:09.41 /System/Library/PrivateFrameworks/HearingCore.framework/heard
+ 1285     1   0:00.56 /System/Library/Frameworks/InputMethodKit.framework/Resources/imklaunchagent
+ 1287     1   0:00.56 /System/Library/Image Capture/Support/icdd
+ 1291     1   0:00.33 /System/Library/CoreServices/AirPlayUIAgent.app/Contents/MacOS/AirPlayUIAgent
+ 1292     1   0:00.92 /System/Library/CoreServices/TextInputMenuAgent.app/Contents/MacOS/TextInputMenuAgent
+ 1297     1   0:00.28 /System/Applications/News.app/Contents/PlugIns/NewsTag.appex/Contents/MacOS/NewsTag
+ 1298     1   0:00.47 /System/Applications/Podcasts.app/Contents/PlugIns/PodcastsWidget.appex/Contents/MacOS/PodcastsWidget
+ 1301     1   0:00.14 /System/Applications/Notes.app/Contents/PlugIns/com.apple.Notes.WidgetExtension.appex/Contents/MacOS/com.apple.Notes.WidgetExtension
+ 1305     1   0:00.07 /System/Applications/Shortcuts.app/Contents/PlugIns/ShortcutsWidgetExtension.appex/Contents/MacOS/ShortcutsWidgetExtension
+ 1306     1   0:00.09 /System/Library/CoreServices/PeopleViewService.app/Contents/PlugIns/PeopleWidget_macOSExtension.appex/Contents/MacOS/PeopleWidget_macOSExtension
+ 1307     1   0:00.07 /System/Applications/News.app/Contents/PlugIns/NewsTodayIntents.appex/Contents/MacOS/NewsTodayIntents
+ 1310     1   0:46.90 /System/Library/PrivateFrameworks/FamilyControls.framework/Resources/parentalcontrolsd
+ 1311     1   0:00.12 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/Extensions/SafariWidgetExtension.appex/Contents/MacOS/SafariWidgetExtension
+ 1312     1   0:00.13 /System/Applications/Journal.app/Contents/PlugIns/JournalWidgets.appex/Contents/MacOS/JournalWidgets
+ 1315     1   0:00.05 /System/Applications/Tips.app/Contents/PlugIns/TipsWidgetExtension.appex/Contents/MacOS/TipsWidgetExtension
+ 1316     1   0:00.10 /System/Applications/Reminders.app/Contents/PlugIns/RemindersWidgetExtension.appex/Contents/MacOS/RemindersWidgetExtension
+ 1323     1   0:08.85 /System/Library/CoreServices/SubmitDiagInfo
+ 1329     1   0:00.02 /System/Applications/System Settings.app/Contents/PlugIns/SettingsImportExtension.appex/Contents/MacOS/SettingsImportExtension
+ 1336     1   0:00.03 /System/Library/ExtensionKit/Extensions/BatterySettingsIntentsExtension.appex/Contents/MacOS/BatterySettingsIntentsExtension
+ 1339     1   0:00.07 /System/Library/ExtensionKit/Extensions/DesktopSettingsIntents.appex/Contents/MacOS/DesktopSettingsIntents
+ 1348     1   0:00.04 /System/Library/ExtensionKit/Extensions/DateTimeIntentsExtension.appex/Contents/MacOS/DateTimeIntentsExtension
+ 1350     1   0:00.04 /System/Library/ExtensionKit/Extensions/SoundIntentsExtension.appex/Contents/MacOS/SoundIntentsExtension
+ 1353     1   0:00.09 /System/Library/CoreServices/CrashReporterSupportHelper
+ 1355     1   0:00.10 /System/Library/ExtensionKit/Extensions/NotificationsSettingsIntents.appex/Contents/MacOS/NotificationsSettingsIntents
+ 1360     1   0:00.06 /System/Library/ExtensionKit/Extensions/ControlCenterSettingsIntents.appex/Contents/MacOS/ControlCenterSettingsIntents
+ 1365     1   0:00.80 /System/Library/ExtensionKit/Extensions/MouseIntentsExtension.appex/Contents/MacOS/MouseIntentsExtension
+ 1371     1   0:00.03 /System/Library/ExtensionKit/Extensions/TrackpadIntentsExtension.appex/Contents/MacOS/TrackpadIntentsExtension
+ 1378     1   0:00.03 /System/Library/ExtensionKit/Extensions/BluetoothSettingsAppIntentsWidgetExtension.appex/Contents/MacOS/BluetoothSettingsAppIntentsWidgetExtension
+ 1379     1   0:00.02 /System/Library/ExtensionKit/Extensions/WallpaperSettingsIntents.appex/Contents/MacOS/WallpaperSettingsIntents
+ 1397     1   0:00.02 /System/Library/ExtensionKit/Extensions/TimeMachineSettingsIntents.appex/Contents/MacOS/TimeMachineSettingsIntents
+ 1399     1   0:00.02 /System/Library/ExtensionKit/Extensions/AirDropHandoffIntentsExtension.appex/Contents/MacOS/AirDropHandoffIntentsExtension
+ 1447     1   0:00.02 /System/Library/ExtensionKit/Extensions/WallpaperSequoiaExtension.appex/Contents/MacOS/WallpaperSequoiaExtension
+ 1448     1   0:00.02 /System/Library/ExtensionKit/Extensions/NeptuneOneWallpaper.appex/Contents/MacOS/NeptuneOneWallpaper
+ 1449     1   0:00.02 /System/Library/ExtensionKit/Extensions/WallpaperMacintoshExtension.appex/Contents/MacOS/WallpaperMacintoshExtension
+ 1450     1   0:00.04 /System/Library/ExtensionKit/Extensions/WallpaperDynamicExtension.appex/Contents/MacOS/WallpaperDynamicExtension
+ 1451     1   0:00.04 /System/Library/ExtensionKit/Extensions/WallpaperLegacyExtension.appex/Contents/MacOS/WallpaperLegacyExtension
+ 1452     1   0:00.01 /System/Library/ExtensionKit/Extensions/WallpaperSonomaExtension.appex/Contents/MacOS/WallpaperSonomaExtension
+ 1453     1   0:00.05 /System/Library/ExtensionKit/Extensions/WallpaperImageExtension.appex/Contents/MacOS/WallpaperImageExtension
+ 1482     1   0:00.08 /usr/libexec/symptomsd-diag
+ 1483     1   0:01.09 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+ 1524     1   1:20.71 /usr/sbin/distnoted
+ 1590     1  21:47.51 /opt/homebrew/bin/tmux
+ 1879     1   0:01.11 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+ 3006     1 366:49.60 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+ 3369     1   1:19.36 /usr/sbin/distnoted
+ 3819     1   0:40.65 /usr/libexec/spotlightknowledged.updater
+ 3855     1   0:00.11 /System/Library/PrivateFrameworks/IntelligencePlatformCore.framework/Versions/A/intelligenceplatformd
+ 4058     1   0:00.16 /usr/libexec/dprivacyd
+ 4144     1   0:00.43 /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+ 4774     1   1:34.70 /usr/libexec/spotlightknowledged.importer
+ 4779     1   0:00.07 /usr/libexec/seserviced
+ 5278 38873   0:00.06 /bin/zsh
+ 5284  5278   0:00.17 /bin/bash
+ 7047     1   0:00.13 /usr/sbin/BTLEServerAgent
+ 9224     1   0:00.27 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+ 9279     1   3:52.95 /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated
+ 9285     1   0:04.42 /System/Library/PrivateFrameworks/PackageKit.framework/Resources/system_installd
+ 9428     1   0:00.87 /usr/sbin/netbiosd
+10793     1   0:00.13 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/managedcorespotlightd
+10794     1   0:02.59 /usr/libexec/assetsubscriptiond
+10795     1   0:00.34 /System/Cryptexes/App/usr/libexec/AuthenticationServicesAgent
+10796     1   0:00.04 /usr/libexec/uarpassetmanagerd
+10797     1   0:00.07 /System/Library/PrivateFrameworks/UARPAssetManager.framework/XPCServices/UARPAssetManagerServiceMobileAsset.xpc/Contents/MacOS/UARPAssetManagerServiceMobileAsset
+10798     1   0:00.06 /System/Library/PrivateFrameworks/UARPAssetManager.framework/XPCServices/UARPAssetManagerServiceiCloud.xpc/Contents/MacOS/UARPAssetManagerServiceiCloud
+10799     1   0:00.40 /usr/libexec/siriknowledged
+10800     1   0:00.02 /usr/libexec/griddatad
+10801     1   0:00.08 /usr/libexec/dprivacyd
+10803     1   0:00.11 /System/Library/PrivateFrameworks/Categories.framework/Versions/A/XPCServices/CategoriesService.xpc/Contents/MacOS/CategoriesService
+10804     1   0:00.85 /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/accessoryupdaterd
+10805     1   0:00.09 /System/Library/PrivateFrameworks/AppleNeuralEngine.framework/XPCServices/ANEStorageMaintainer.xpc/Contents/MacOS/ANEStorageMaintainer
+10806     1   0:00.14 /System/Library/PrivateFrameworks/ContextKit.framework/Versions/A/XPCServices/ContextService.xpc/Contents/MacOS/ContextService
+10807     1   0:00.09 /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/UARPUpdaterServiceLegacyAudio.xpc/Contents/MacOS/UARPUpdaterServiceLegacyAudio
+10808     1   0:00.11 /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/UARPUpdaterServiceDisplay.xpc/Contents/MacOS/UARPUpdaterServiceDisplay
+10809     1   0:00.06 /System/Library/PrivateFrameworks/ContextKit.framework/Versions/A/XPCServices/ContextService.xpc/Contents/MacOS/ContextService
+10812     1   0:00.13 /System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheLocatorService.xpc/Contents/MacOS/AssetCacheLocatorService
+10814     1   0:00.03 /usr/libexec/tzd
+10816     1   0:00.03 /usr/libexec/sysdiagnosed
+10819     1   0:00.15 /System/Library/PrivateFrameworks/SiriTTSService.framework/sirittsd
+10820     1   0:00.14 /usr/libexec/appleaccountd
+10821     1   0:00.14 /usr/libexec/proactiveeventtrackerd
+10827     1   0:00.03 /System/Library/PrivateFrameworks/CoreCDP.framework/Versions/A/Resources/cdpd
+10828     1   0:00.07 /usr/libexec/MTLAssetUpgraderD
+10829     1   0:00.11 /System/Library/PrivateFrameworks/ContinuousDialogManagerService.framework/assistant_cdmd
+10830     1   0:00.10 /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+10910     1   0:00.02 /System/Library/PrivateFrameworks/AppleNeuralEngine.framework/XPCServices/ANEStorageMaintainer.xpc/Contents/MacOS/ANEStorageMaintainer
+10911     1   0:00.05 /System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/XPCServices/media-indexer.xpc/Contents/MacOS/media-indexer
+10912     1   0:00.20 /System/Library/PrivateFrameworks/DoNotDisturbServer.framework/Support/donotdisturbd
+10913     1   0:01.22 /System/Library/PrivateFrameworks/AMPLibrary.framework/Versions/A/Support/AMPLibraryAgent
+10914     1   0:00.05 /System/Library/PrivateFrameworks/PodcastServices.framework/XPCServices/PodcastContentService.xpc/Contents/MacOS/PodcastContentService
+10915     1   0:00.05 /System/Library/PrivateFrameworks/BookKit.framework/Versions/A/XPCServices/com.apple.BKAgentService.xpc/Contents/MacOS/com.apple.BKAgentService
+10916     1   0:00.32 /System/Library/PrivateFrameworks/AMPLibrary.framework/Versions/A/Support/AMPArtworkAgent
+11441     1   0:00.28 /System/Library/PrivateFrameworks/MapsSync.framework/mapssyncd
+12225     1   0:00.03 /System/Library/PrivateFrameworks/AppleCredentialManager.framework/AppleCredentialManagerDaemon
+12311     1   0:00.04 /System/Library/CoreServices/EscrowSecurityAlert.app/Contents/MacOS/EscrowSecurityAlert
+12312     1   0:01.70 /System/Library/PrivateFrameworks/CoreLSKD.framework/Versions/A/lskdd
+12314     1   0:14.41 /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd
+12316     1   0:00.02 /System/Library/PrivateFrameworks/CloudServices.framework/Helpers/com.apple.sbd
+12317     1   0:00.08 /usr/libexec/fpassetmanagerd
+12319     1   0:00.43 /usr/libexec/swcd
+12331     1   0:00.02 /System/Library/CoreServices/ReportCrash
+13482     1   0:11.76 /usr/libexec/nehelper
+13635     1   0:46.63 /usr/libexec/linkd
+13690     1   0:20.07 /usr/libexec/PerfPowerServices
+13807     1   0:02.10 /usr/libexec/usermanagerd
+14183     1   0:05.79 /usr/libexec/securityd_system
+15158     1   0:01.21 /System/Library/PrivateFrameworks/FaceTimeMessageStore.framework/facetimemessagestored
+15159     1   0:01.20 /System/Library/PrivateFrameworks/CallHistory.framework/Support/CallHistorySyncHelper
+15162     1   0:00.97 /System/Library/PrivateFrameworks/IMDPersistence.framework/IMAutomaticHistoryDeletionAgent.app/Contents/MacOS/IMAutomaticHistoryDeletionAgent
+15163     1   0:00.53 /usr/libexec/keyboardservicesd
+15168     1   0:00.46 /System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XProtectUpdateService.xpc/Contents/MacOS/XProtectUpdateService
+15489     1   0:01.17 /System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/Versions/A/ModelCatalogAgent
+15711     1   0:01.25 /System/Library/PrivateFrameworks/SoftwareUpdateCore.framework/Versions/A/XPCServices/SUCoreHelperService.xpc/Contents/MacOS/SUCoreHelperService
+15723     1   0:00.38 node
+15725     1   0:00.41 node
+15752     1   0:00.97 /System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/XPCServices/nsattributedstringagent.xpc/Contents/MacOS/nsattributedstringagent
+15755     1   0:00.03 /System/Library/Frameworks/MediaAccessibility.framework/Versions/A/XPCServices/com.apple.accessibility.mediaaccessibilityd.xpc/Contents/MacOS/com.apple.accessibility.mediaaccessibilityd
+15759     1   0:01.80 /System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/XPCServices/nsattributedstringagent.xpc/Contents/MacOS/nsattributedstringagent
+15760     1   0:00.69 /System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/XPCServices/nsattributedstringagent.xpc/Contents/MacOS/nsattributedstringagent
+15860     1  10:39.13 /usr/libexec/aned
+15870     1   1:03.90 /usr/libexec/nsurlsessiond
+16071     1   2:35.59 /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/BiomeAgent
+16178     1   0:12.48 /usr/libexec/containermanagerd_system
+16188     1   0:00.26 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+16242     1   0:05.78 /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/com.apple.CodeSigningHelper.xpc/Contents/MacOS/com.apple.CodeSigningHelper
+16264     1   1:51.75 /System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/Versions/A/modelcatalogd
+16269     1   0:41.85 /System/Library/PrivateFrameworks/TelephonyUtilities.framework/callservicesd
+16271     1   0:03.56 /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd
+16310     1   1:05.62 /System/Library/PrivateFrameworks/SkyLight.framework//Versions/A/Resources/AquaAppearanceHelper.app/Contents/MacOS/AquaAppearanceHelper
+16313     1   0:22.33 /System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/suggestd
+16537     1   1:08.63 /System/Library/PrivateFrameworks/VoiceShortcuts.framework/Versions/A/Support/siriactionsd
+16540     1   2:27.18 /usr/libexec/nsurlsessiond
+16617     1   0:55.40 /usr/libexec/searchpartyuseragent
+16622     1   2:01.31 /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+16666     1   0:00.80 /System/Library/PrivateFrameworks/CoreParsec.framework/parsecd
+16667     1   0:00.32 /System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework/FeatureAccessAgent
+16668     1   0:00.57 /System/Library/PrivateFrameworks/iTunesCloud.framework/Support/itunescloudd
+16669     1   0:00.10 /System/Library/Frameworks/CryptoTokenKit.framework/ctkd
+16670     1   0:00.25 /System/Library/PrivateFrameworks/PrivateCloudCompute.framework/privatecloudcomputed.app/Contents/MacOS/privatecloudcomputed
+16677     1   0:00.23 /usr/libexec/modelmanagerd
+16685     1   0:00.11 /System/Library/PrivateFrameworks/DeviceConfiguration.framework/Versions/A/DeviceConfigurationAgent
+16686     1   0:00.05 /System/Library/PrivateFrameworks/DeviceConfiguration.framework/Versions/A/deviceconfigurationd
+16691     1   0:02.06 /System/Library/CoreServices/ControlCenter.app/Contents/PlugIns/DisplayControls.appex/Contents/MacOS/DisplayControls
+16857     1   2:10.65 /usr/libexec/triald
+16862     1   0:32.89 /System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed
+17424     1   0:00.57 /System/Library/PrivateFrameworks/IntelligenceFlowContextRuntime.framework/Versions/A/intelligencecontextd
+17435     1   0:00.89 /System/Library/PrivateFrameworks/SiriInference.framework/Versions/A/siriinferenced
+17440     1  15:23.47 /usr/libexec/mobileassetd
+17442     1   0:07.08 /System/Library/PrivateFrameworks/GenerativeExperiencesRuntime.framework/Versions/A/generativeexperiencesd
+17500     1   0:04.82 /System/Library/PrivateFrameworks/FamilyCircle.framework/Versions/A/Resources/familycircled
+17503     1   0:00.47 /System/Library/PrivateFrameworks/CoreFollowUp.framework/Versions/A/Support/followupd
+17505     1   0:01.26 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+17508     1   1:57.59 /System/Library/CoreServices/CoreLocationAgent.app/Contents/MacOS/CoreLocationAgent
+17515     1   0:51.76 /usr/libexec/mlhostd
+17518     1   1:37.70 /usr/libexec/secinitd
+17522     1   1:07.16 /System/Library/CoreServices/CoreServicesUIAgent.app/Contents/MacOS/CoreServicesUIAgent
+17527     1   0:20.81 /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/biomed
+17528     1   0:02.52 /usr/libexec/ospredictiond
+17539     1  15:03.25 /usr/libexec/trustd
+17561     1   3:01.55 /usr/libexec/trustd
+17600     1   0:22.10 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Support/cloudtelemetryd
+17601     1   0:34.19 /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsagent
+17604     1   0:05.70 /usr/libexec/centaurid
+17749     1   1:02.42 /usr/libexec/networkserviceproxy
+17751     1   0:04.50 /usr/libexec/neagent
+17871     1   0:47.19 /System/Library/PrivateFrameworks/PhotoLibraryServices.framework/Versions/A/Support/photolibraryd
+17872     1   0:05.11 /System/Library/CoreServices/ScopedBookmarkAgent
+17873     1   0:01.40 /System/Library/Frameworks/ManagedSettings.framework/Versions/A/ManagedSettingsAgent
+17887     1   0:00.89 /usr/libexec/mobileactivationd
+17891     1   0:00.39 /usr/libexec/smd
+17906     1   1:00.58 /System/Library/PrivateFrameworks/AppleMediaServices.framework/Resources/amsaccountsd
+17915     1   0:10.07 /usr/libexec/pkd
+17926     1   0:05.86 /System/Library/CoreServices/TimeMachine/backupd-helper
+17927     1   0:01.40 /System/Library/PrivateFrameworks/FileProvider.framework/Support/fileproviderd
+17931     1   1:57.46 /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+17942     1   0:04.56 /System/Library/PrivateFrameworks/WebPrivacy.framework/webprivacyd
+17949     1 522:50.58 /usr/libexec/sysmond
+17950     1   0:15.83 /usr/libexec/knowledge-agent
+17951     1   0:49.68 /System/Library/Frameworks/Contacts.framework/Support/contactsd
+17953     1   0:22.80 /System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd
+17956     1  11:00.53 /usr/libexec/sandboxd
+17958     1   0:01.10 /usr/libexec/aneuserd
+17970     1   0:35.83 /System/Library/PrivateFrameworks/iCloudDriveCore.framework/Versions/A/Support/bird
+17971     1   0:02.20 /System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/ShortcutsViewService.xpc/Contents/MacOS/ShortcutsViewService
+17972     1   0:00.63 /System/Library/PrivateFrameworks/SessionCore.framework/Support/liveactivitiesd
+17974     1   0:01.02 /System/Library/PrivateFrameworks/StatusKit.framework/StatusKitAgent
+18254     1   0:07.29 /System/Library/PrivateFrameworks/IntelligenceTasksEngine.framework/Support/intelligencetasksd
+18255     1   1:39.65 /System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/com.apple.Safari.SafeBrowsing.Service
+18257     1   0:02.91 /usr/libexec/keybagd
+18266     1   0:01.51 /System/Library/CoreServices/pbs
+18394     1   0:19.43 /usr/libexec/trustd
+18571     1   0:04.30 /usr/libexec/findmydevice-user-agent
+19027     1   0:00.46 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+19060     1   0:03.42 /Users/mmcky/miniconda3/envs/qe/bin/python
+19073     1   0:03.37 /Users/mmcky/miniconda3/envs/qe/bin/python
+19079     1   1:03.76 /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstoreagent
+19088     1   0:03.51 /Users/mmcky/miniconda3/envs/qe/bin/python
+19261     1   0:21.57 /System/Library/CoreServices/UIKitSystem.app/Contents/MacOS/UIKitSystem
+19264     1   0:01.56 /System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/Contents/MacOS/IMDPersistenceAgent
+19265     1   0:04.18 /System/Library/CoreServices/osanalyticshelper
+19266     1   0:08.19 /usr/libexec/rtcreportingd
+19269     1   0:07.45 /usr/libexec/transparencyd
+19277     1   0:34.84 /System/Library/CoreServices/TimeMachine/backupd
+19281     1   0:03.84 /System/Library/PrivateFrameworks/UsageTracking.framework/Versions/A/UsageTrackingAgent
+19283     1   0:00.15 /System/Library/CoreServices/ReportCrash
+19287     1   0:17.24 /System/Library/PrivateFrameworks/CoreSymbolication.framework/coresymbolicationd
+19318     1   0:04.29 /usr/libexec/logd_helper
+19321     1   0:02.49 /System/Library/PrivateFrameworks/ScreenTimeCore.framework/Versions/A/ScreenTimeAgent
+19342     1   0:17.23 /usr/libexec/routined
+19355     1   0:16.72 /usr/libexec/coreduetd
+19509     1   0:01.55 /usr/libexec/online-auth-agent
+19510     1   0:00.98 /usr/libexec/seputil
+19526     1   0:00.04 /System/Library/PrivateFrameworks/CoreKDL.framework/Support/corekdld
+20071     1   0:00.09 /usr/libexec/filevaultd
+20075     1   0:00.05 /usr/libexec/mobilerepaird
+20076     1   0:00.04 /usr/libexec/corerepaird
+20077     1   0:00.02 /System/Library/PrivateFrameworks/AppleDeviceQuerySupport.framework/Versions/A/XPCServices/AppleDeviceQueryService.xpc/Contents/MacOS/AppleDeviceQueryService
+20225     1   0:00.35 /System/Library/PrivateFrameworks/CoreRecents.framework/Versions/A/Support/recentsd
+20270     1   0:30.48 /System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget
+20579     1   0:02.06 /System/Library/PrivateFrameworks/SuggestedImage.framework/Support/imageplaygroundd
+20797     1   0:00.23 /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Support/softwareupdated
+20963     1   0:00.44 /Library/Apple/System/Library/CoreServices/XProtect.app/Contents/MacOS/XProtect
+21206     1   0:02.23 /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager
+22430     1   0:00.02 /usr/libexec/microstackshot
+22570     1   0:01.81 /System/Library/PrivateFrameworks/MobileTimer.framework/Executables/mobiletimerd
+22580     1   0:00.03 aslmanager
+22780     1   0:00.13 /usr/libexec/findmylocateagent
+24153     1   0:00.91 /System/Library/PrivateFrameworks/BusinessChatService.framework/businessservicesd
+24448     1   0:01.47 /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstored
+24449     1   0:00.29 /System/Library/Frameworks/ManagedAppDistribution.framework/Support/managedappdistributiond
+24450     1   0:00.27 /System/Library/Frameworks/ManagedAppDistribution.framework/Support/managedappdistributionagent
+24451     1   0:00.06 /System/Library/PrivateFrameworks/ManagedBackgroundAssets.framework/Versions/A/XPCServices/Managed Background Assets Helper Service.xpc/Contents/MacOS/Managed Background Assets Helper Service
+24452     1   0:00.04 /System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd
+26246     1   0:02.40 /usr/libexec/remindd
+26331     1   0:04.73 /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd
+26834     1   0:00.05 /System/Library/CoreServices/Setup Assistant.app/Contents/Resources/mbuseragent
+26919     1   0:00.08 /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/EAUpdaterService.xpc/Contents/MacOS/EAUpdaterService
+27149     1   0:00.13 /usr/libexec/milod
+27151     1   0:00.12 /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+27511     1   0:00.25 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+28229     1   0:00.12 /System/Library/PrivateFrameworks/ProtectedCloudStorage.framework/Helpers/ProtectedCloudKeySyncing
+28312     1   0:00.05 /System/Library/PrivateFrameworks/NewDeviceOutreach.framework/ndoagent
+28376     1   0:00.13 /System/Library/PrivateFrameworks/GeoAnalytics.framework/geoanalyticsd
+28377     1   0:02.51 /System/Library/PrivateFrameworks/CacheDelete.framework/deleted
+28378     1   0:00.42 /System/Library/PrivateFrameworks/CacheDelete.framework/deleted_helper
+28380     1   0:00.96 /usr/libexec/triald_system
+28381     1   0:00.04 /System/Library/PrivateFrameworks/PackageKit.framework/Resources/installd
+28382     1   0:00.06 /usr/libexec/AssetCache/AssetCache
+28383     1   0:00.08 /System/Library/Frameworks/QuickLookThumbnailing.framework/Support/com.apple.quicklook.ThumbnailsAgent
+28384     1   0:00.01 /System/Library/PrivateFrameworks/GeoServices.framework/geodMachServiceBridge
+28386     1   0:00.06 /System/Library/PrivateFrameworks/AssetCacheServicesExtensions.framework/XPCServices/AssetCacheTetheratorService.xpc/Contents/MacOS/AssetCacheTetheratorService
+28388     1   0:00.28 /usr/libexec/storagekitd
+28389     1   0:00.04 /System/Library/PrivateFrameworks/TrialServer.framework/Versions/A/XPCServices/TrialArchivingService.xpc/Contents/MacOS/TrialArchivingService
+28392     1   0:00.05 /usr/libexec/fskitd
+29177     1   0:00.60 /Library/Apple/System/Library/CoreServices/XProtect.app/Contents/MacOS/XProtect
+29627     1   0:00.61 /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+30084     1   0:00.14 /System/Library/PrivateFrameworks/RemoteManagement.framework/remotemanagementd
+30085     1   0:00.27 /System/iOSSupport/System/Library/PrivateFrameworks/HomeEnergyDaemon.framework/Support/homeenergyd
+30086     1   0:00.12 /System/Library/PrivateFrameworks/RemoteManagement.framework/RemoteManagementAgent
+30087     1   0:00.11 /System/Library/PrivateFrameworks/CoreEmbeddedSpeechRecognition.framework/speechmaintenanced
+30089     1   0:00.04 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SecuritySubscriber.xpc/Contents/MacOS/SecuritySubscriber
+30090     1   0:00.04 /System/Library/PrivateFrameworks/SafariFoundation.framework/Versions/A/XPCServices/SafariConfigurationSubscriber.xpc/Contents/MacOS/SafariConfigurationSubscriber
+30091     1   0:00.05 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/InteractiveLegacyProfilesSubscriber.xpc/Contents/MacOS/InteractiveLegacyProfilesSubscriber
+30092     1   0:00.03 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SecuritySubscriber.xpc/Contents/MacOS/SecuritySubscriber
+30093     1   0:00.05 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/InteractiveLegacyProfilesSubscriber.xpc/Contents/MacOS/InteractiveLegacyProfilesSubscriber
+30097     1   0:00.10 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ScreenSharingSubscriber.xpc/Contents/MacOS/ScreenSharingSubscriber
+30098     1   0:00.09 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ScreenSharingSubscriber.xpc/Contents/MacOS/ScreenSharingSubscriber
+30099     1   0:00.09 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/LegacyProfilesSubscriber.xpc/Contents/MacOS/LegacyProfilesSubscriber
+30100     1   0:00.08 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/LegacyProfilesSubscriber.xpc/Contents/MacOS/LegacyProfilesSubscriber
+30101     1   0:00.08 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/PasscodeSettingsSubscriber.xpc/Contents/MacOS/PasscodeSettingsSubscriber
+30102     1   0:00.08 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/PasscodeSettingsSubscriber.xpc/Contents/MacOS/PasscodeSettingsSubscriber
+30103     1   0:00.08 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/DiskManagementSubscriber.xpc/Contents/MacOS/DiskManagementSubscriber
+30104     1   0:00.09 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/AccountSubscriber.xpc/Contents/MacOS/AccountSubscriber
+30105     1   0:00.11 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedPreferencesSubscriber.xpc/Contents/MacOS/ManagedPreferencesSubscriber
+30106     1   0:00.09 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/DeviceConfigurationSubscriber.xpc/Contents/MacOS/DeviceConfigurationSubscriber
+30107     1   0:00.09 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedAppsSubscriber.xpc/Contents/MacOS/ManagedAppsSubscriber
+30108     1   0:00.09 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SoftwareUpdateSubscriber.xpc/Contents/MacOS/SoftwareUpdateSubscriber
+30109     1   0:00.11 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/NetworkExtensionSubscriber.xpc/Contents/MacOS/NetworkExtensionSubscriber
+30110     1   0:00.10 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/MigrationSubscriber.xpc/Contents/MacOS/MigrationSubscriber
+30111     1   0:00.06 /System/Library/PrivateFrameworks/SystemMigration.framework/Resources/systemmigrationd
+30112     1   0:00.03 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagementTestSubscriber.xpc/Contents/MacOS/ManagementTestSubscriber
+30113     1   0:00.05 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ASConfigurationSubscriber.xpc/Contents/MacOS/ASConfigurationSubscriber
+30114     1   0:00.04 /System/Library/CoreServices/iconservicesagent
+30115     1   0:00.04 /System/Library/CoreServices/iconservicesd
+30116     1   0:00.04 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedSettingsSubscriber.xpc/Contents/MacOS/ManagedSettingsSubscriber
+30117     1   0:00.07 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ExtensibleSSOSubscriber.xpc/Contents/MacOS/ExtensibleSSOSubscriber
+30118     1   0:00.07 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/DeviceConfigurationSubscriber.xpc/Contents/MacOS/DeviceConfigurationSubscriber
+30119     1   0:00.07 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedAppsSubscriber.xpc/Contents/MacOS/ManagedAppsSubscriber
+30120     1   0:00.10 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/NetworkExtensionSubscriber.xpc/Contents/MacOS/NetworkExtensionSubscriber
+30122     1   0:00.08 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagementTestSubscriber.xpc/Contents/MacOS/ManagementTestSubscriber
+30123     1   0:00.09 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedConfigurationFilesSubscriber.xpc/Contents/MacOS/ManagedConfigurationFilesSubscriber
+30124     1   0:00.07 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/AssetCacheSubscriber.xpc/Contents/MacOS/AssetCacheSubscriber
+30125     1   0:00.07 /System/Library/PrivateFrameworks/AssetCacheServicesExtensions.framework/XPCServices/AssetCacheManagerService.xpc/Contents/MacOS/AssetCacheManagerService
+30126     1   0:00.07 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ExtensibleSSOSubscriber.xpc/Contents/MacOS/ExtensibleSSOSubscriber
+30397     1   0:02.65 /Users/mmcky/miniconda3/envs/qe/bin/python
+30398     1   0:02.77 /Users/mmcky/miniconda3/envs/qe/bin/python
+30406     1   0:02.70 /Users/mmcky/miniconda3/envs/qe/bin/python
+30442     1   0:00.14 /System/Library/PrivateFrameworks/DeviceCheckInternal.framework/devicecheckd
+30445     1   0:01.21 /System/Library/PrivateFrameworks/JetCore.framework/Support/jetpackassetd
+30446     1   0:01.17 /System/Library/PrivateFrameworks/OnDeviceStorage.framework/Support/amsondevicestoraged
+30447     1   0:00.07 /usr/libexec/frauddefensed
+30449     1   0:00.04 /usr/sbin/cfprefsd
+30450     1   0:00.03 /usr/sbin/cfprefsd
+30454     1   0:00.10 /System/Library/PrivateFrameworks/TextToSpeechVoiceBankingSupport.framework/Support/voicebankingd
+30456     1   0:00.34 /usr/libexec/dbtelemetryd
+30457     1   0:00.06 /System/Library/PrivateFrameworks/AppleAccountTransparency.framework/Versions/A/Resources/appleaccounttransparencyd
+30458     1   0:00.04 /usr/sbin/cfprefsd
+30459     1   0:00.03 /usr/sbin/cfprefsd
+30460     1   0:00.11 /System/Library/PrivateFrameworks/IntelligencePlatformCompute.framework/Versions/A/XPCServices/IntelligencePlatformComputeService.xpc/Contents/MacOS/IntelligencePlatformComputeService
+30463     1   0:00.24 /System/Library/Frameworks/FinanceKit.framework/financed
+30464     1   0:00.36 /usr/libexec/hybridsearchd
+30465     1   0:00.07 /System/Library/PrivateFrameworks/HomeKitEvents.framework/Support/homeeventsd
+30468     1   0:00.26 /System/Library/PrivateFrameworks/AppleIntelligenceReportingProcessing.framework/Versions/A/XPCServices/AppleIntelligenceReportingProcessingService.xpc/Contents/MacOS/AppleIntelligenceReportingProcessingService
+30477     1   0:08.77 /usr/libexec/ValidUpdater
+30481     1   0:00.04 /usr/sbin/cfprefsd
+30482     1   0:00.04 /usr/sbin/cfprefsd
+30483     1   0:00.08 /System/Library/PrivateFrameworks/AgentSessionKitRuntime.framework/Versions/A/agentstored
+30484     1   0:00.04 /usr/sbin/cfprefsd
+30486     1   0:00.03 /usr/sbin/cfprefsd
+30487     1   0:00.07 /System/Library/Frameworks/Speech.framework/Versions/A/XPCServices/localspeechrecognition.xpc/Contents/MacOS/localspeechrecognition
+30508     1   0:00.03 /usr/sbin/cfprefsd
+30509     1   0:00.03 /usr/sbin/cfprefsd
+30510     1   0:00.03 /usr/sbin/cfprefsd
+30521     1   0:00.03 /System/Library/CoreServices/iconservicesagent
+30549     1   0:00.09 /usr/libexec/intelligentroutingd
+30628     1   0:00.04 /System/Library/PrivateFrameworks/AppPredictionFoundation.framework/Versions/A/XPCServices/AppPredictionIntentsHelperService.xpc/Contents/MacOS/AppPredictionIntentsHelperService
+30657     1   1:16.18 /usr/sbin/distnoted
+31150     1   0:00.52 /System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Support/BackgroundTaskManagementAgent.app/Contents/MacOS/BackgroundTaskManagementAgent
+32549     1   0:00.04 /usr/sbin/cfprefsd
+33268 93779   0:00.05 /bin/zsh
+33269 33268   0:03.24 bash
+33297     1   0:00.17 /System/Library/PrivateFrameworks/TrialServer.framework/Versions/A/XPCServices/TrialArchivingService.xpc/Contents/MacOS/TrialArchivingService
+35639     1   0:00.04 /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+35868     1   0:19.56 /usr/libexec/tipsd
+36269     1   0:02.67 /Users/mmcky/miniconda3/envs/qe/bin/python
+36274     1   0:02.77 /Users/mmcky/miniconda3/envs/qe/bin/python
+36279     1   0:02.82 /Users/mmcky/miniconda3/envs/qe/bin/python
+36421     1   0:00.19 /System/Library/PrivateFrameworks/CommerceKit.framework/Versions/A/Resources/commerce
+36451     1   0:00.20 /usr/libexec/historicalaudiod
+36488     1   0:00.13 /usr/libexec/assessmentagent
+36542     1   0:00.76 /System/Library/PrivateFrameworks/EmailDaemon.framework/Versions/A/maild
+36812     1   0:00.10 /usr/sbin/WirelessRadioManagerd
+36906     1   0:00.07 /usr/libexec/AirPlayXPCHelper
+37425     1   0:43.63 /Library/Apple/System/Library/CoreServices/XProtect.app/Contents/XPCServices/XProtectPluginService.xpc/Contents/MacOS/XProtectPluginService
+37502 92760   0:01.46 /bin/zsh
+37504 92760   0:01.45 /bin/zsh
+37738     1   0:00.06 /System/Library/PrivateFrameworks/CoreADI.framework/adid
+38075     1   0:00.12 /System/Cryptexes/App/usr/libexec/com.apple.Safari.History
+38153     1   0:51.02 /Library/Apple/System/Library/CoreServices/XProtect.app/Contents/XPCServices/XProtectPluginService.xpc/Contents/MacOS/XProtectPluginService
+38248     1   0:00.20 /System/Library/PrivateFrameworks/DataAccess.framework/Support/dataaccessd
+38336     1   0:00.10 /usr/libexec/feedbackd
+38514     1   0:00.18 /usr/libexec/nfcd
+38515     1   0:00.03 /System/Library/PrivateFrameworks/NearFieldPrivateServices.framework/Versions/A/XPCServices/NFStorageServer.xpc/Contents/MacOS/NFStorageServer
+38517     1   0:06.80 /System/Library/PrivateFrameworks/IntelligenceFlowRuntime.framework/Versions/A/intelligenceflowd
+38532     1   0:00.05 /System/Library/PrivateFrameworks/SiriAppIntentsRuntime.framework/siriappintentsd
+38538     1   0:01.19 /System/Library/Frameworks/CoreTelephony.framework/Support/CommCenter
+38652     1   0:00.22 /System/Library/CoreServices/Keychain Circle Notification.app/Contents/MacOS/Keychain Circle Notification
+39112     1   0:02.36 /usr/libexec/replayd
+39122     1   0:13.21 /System/Library/PrivateFrameworks/IntelligencePlatformCore.framework/Versions/A/knowledgeconstructiond
+39304     1   0:15.03 /usr/libexec/amfid
+39481     1   0:00.13 /System/Library/CoreServices/talagentd
+39482     1   0:00.01 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/XPCServices/com.apple.hiservices-xpcservice.xpc/Contents/MacOS/com.apple.hiservices-xpcservice
+40214     1   0:22.38 /System/Applications/TextEdit.app/Contents/MacOS/TextEdit
+41317     1   0:00.06 /usr/libexec/DataDetectorsSourceAccess
+41318     1   0:00.68 /System/Library/PrivateFrameworks/ScreenTimeSettingsFoundation.framework/Versions/A/ScreenTimeSettingsAgent
+41322     1   0:00.07 /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.privileged.xpc/Contents/MacOS/com.apple.StreamingUnzipService.privileged
+41323     1   0:00.01 /usr/libexec/dirhelper
+41324     1   0:00.03 /System/Library/Frameworks/FamilyControls.framework/Versions/A/FamilyControlsAgent
+41325     1   0:00.11 /usr/libexec/dmd
+41327     1   0:00.41 /System/Volumes/Update/MobileAsset/MobileAssetBrain/4D43C65A-5DED-413C-857A-CDF78644D6E5/.graft/System/Library/CoreServices/com.apple.MobileAsset.DownloadService.Backported.xpc/Contents/MacOS/com.apple.MobileAsset.DownloadService.Backported
+41454     1   0:03.93 /Users/mmcky/miniconda3/envs/qe/bin/python
+41521     1   0:03.88 /Users/mmcky/miniconda3/envs/qe/bin/python
+41797     1   0:00.49 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+41823     1   0:03.31 /Users/mmcky/miniconda3/envs/qe/bin/python
+41963     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+41997     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+42041     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+42160     1   0:00.44 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+42444     1   0:03.99 /Users/mmcky/miniconda3/envs/qe/bin/python
+43856     1   0:00.27 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+43897     1  11:41.08 /System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XprotectService.xpc/Contents/MacOS/XprotectService
+45099     1   0:00.49 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+46456     1   0:00.46 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+46648     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+46689     1   0:00.48 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+47514     1   0:00.47 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+47553     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+47584     1   0:00.44 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+47612     1   0:00.33 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+47666     1   0:00.44 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+47695     1   0:00.44 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+47724     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+50570     1   1:22.95 /usr/libexec/audioanalyticsd
+53761     1   0:00.16 /usr/libexec/countryd
+54263     1   0:00.38 /usr/libexec/applekeystored
+56545     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+56740     1   0:07.47 /bin/bash
+57952     1   0:00.44 /System/Library/PrivateFrameworks/CoreFP.framework/Versions/A/fairplayd
+59840     1   0:00.12 /usr/libexec/mmaintenanced
+60781     1   0:00.23 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+61510     1   0:00.69 /private/tmp/claude-501/imgtest2/core/bin/python
+61511     1   0:00.66 /private/tmp/claude-501/imgtest2/core/bin/python
+61524     1   0:00.66 /private/tmp/claude-501/imgtest2/core/bin/python
+61612 91186   0:00.00 sleep
+61621     1   0:00.04 /System/Library/PrivateFrameworks/SystemStatusServer.framework/Support/systemstatusd
+61622     1   0:00.04 /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+61623     1   0:00.05 /System/Library/PrivateFrameworks/IntlPreferences.framework/Support/localizationswitcherd
+62146     1   0:00.13 /System/Library/PrivateFrameworks/Stickers.framework/Support/stickersd
+62147     1   0:00.09 /usr/libexec/ciphermld
+62148     1   0:00.04 cloudphotod
+62149     1   0:00.35 /usr/libexec/swtransparencyd
+62150     1   0:00.74 /usr/libexec/promotedcontentd
+62152     1   0:00.81 /usr/libexec/fairplaydeviceidentityd
+62153     1   0:00.12 /System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheLocatorService.xpc/Contents/MacOS/AssetCacheLocatorService
+62171     1   0:00.06 /System/Library/Frameworks/GSS.framework/Helpers/GSSCred
+62172     1   0:00.09 /System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSOAgent.app/Contents/MacOS/AppSSOAgent
+62173     1   0:00.16 /System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSODaemon
+62174     1   0:00.02 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/XPCServices/com.apple.hiservices-xpcservice.xpc/Contents/MacOS/com.apple.hiservices-xpcservice
+63528     1   0:00.46 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+63780     1   0:01.26 /System/Cryptexes/App/usr/libexec/SafariBookmarksSyncAgent
+64127     1   1:20.06 /System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XProtectBridgeService.xpc/Contents/MacOS/XProtectBridgeService
+64235     1   0:00.10 /System/Library/PrivateFrameworks/CoreParsec.framework/parsec-fbf
+64902 56740   0:00.00 sleep
+65136     1   0:00.27 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+65234     1   0:00.47 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+65427     1   0:00.28 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+65432     1   0:00.43 node
+65823     1   0:00.15 /System/Library/PrivateFrameworks/PhotoAnalysis.framework/Versions/A/Support/photoanalysisd
+66162     1   0:00.02 /usr/libexec/peakpowermanagerd
+66385 33269   0:00.00 sleep
+66390  5284   0:00.00 sleep
+66402 37502   0:00.00 sleep
+66404 37504   0:00.00 sleep
+66533     1   0:00.10 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+66534     1   0:00.08 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+66574 92760   0:00.00 /bin/zsh
+66576 66574   0:00.01 bash
+66577 66574   0:00.00 sleep
+66578 66576   0:00.01 caffeinate
+66600 66576   0:00.00 ps
+68191     1   0:00.00 (mediaanalysisd)
+69538     1   0:00.52 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+69607     1   0:01.25 /System/Cryptexes/App/usr/libexec/PasswordBreachAgent
+70909     1   0:00.36 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+72388     1   0:00.95 /System/Library/PrivateFrameworks/People.framework/peopled
+74126     1   0:01.19 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/6bafe54c-5c64-4a9b-b649-cebeea23433f/scratchpad/venv-execute/bin/python
+74128     1   0:01.17 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/6bafe54c-5c64-4a9b-b649-cebeea23433f/scratchpad/venv-execute/bin/python
+78092     1   0:00.01 /System/Library/CoreServices/uncd
+79763 27514   0:00.04 /bin/zsh
+79767 79763   0:00.00 /bin/zsh
+79768 79767   1:06.98 bfs
+80420     1   0:18.95 /Users/mmcky/.vscode-server/code-69047191fc427f2f92828279aae1d90d8eeda7ab
+80595     1   0:02.66 /System/Library/CoreServices/UserNotificationCenter.app/Contents/MacOS/UserNotificationCenter
+81507     1   0:00.17 /usr/libexec/powerexperienced
+81762     1   0:00.31 /System/Library/Frameworks/AudioToolbox.framework/AudioComponentRegistrar
+81831     1   0:00.09 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdwrite
+83005     1   0:09.52 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+83007     1   0:00.12 /System/Library/Frameworks/MediaAccessibility.framework/Versions/A/XPCServices/com.apple.accessibility.mediaaccessibilityd.xpc/Contents/MacOS/com.apple.accessibility.mediaaccessibilityd
+85051     1   0:00.83 /System/Library/CoreServices/diagnosticservicesd
+89898     1   0:00.10 /usr/libexec/inputanalyticsd
+89899     1   0:00.04 /usr/libexec/betaenrollmentagent
+89900     1   0:00.04 /usr/libexec/betaenrollmentd
+90223     1   9:15.66 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
+90227     1   0:08.73 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+90229     1   0:19.68 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+90621     1   0:00.25 /usr/libexec/adprivacyd
+91182 93779   0:00.05 /bin/zsh
+91186 91182   0:00.14 bash
+91373     1   3:19.57 /opt/homebrew/opt/tailscale/bin/tailscaled
+91485     1   0:00.03 /usr/sbin/systemsoundserverd
+93314     1   0:00.05 /usr/libexec/ASPCarryLog
+94564     1   0:00.55 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/6bafe54c-5c64-4a9b-b649-cebeea23433f/scratchpad/venv-execute/bin/python
+94571     1   0:00.50 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/6bafe54c-5c64-4a9b-b649-cebeea23433f/scratchpad/venv-execute/bin/python
+96118     1   0:00.27 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+97876     1   0:00.09 /System/Library/PrivateFrameworks/ContactsDonation.framework/Versions/A/Support/contactsdonationagent
+97877     1   0:00.14 /System/Library/PrivateFrameworks/AvatarPersistence.framework/Support/avatarsd
+99303     1   0:00.11 /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/UARPUpdaterServiceUSBPD.xpc/Contents/MacOS/UARPUpdaterServiceUSBPD
+96919  1590 160:55.20 claude
+92453  1590  94:01.75 /opt/homebrew/bin/claude
+92598  1590 112:02.03 claude
+92963  1590 112:40.75 claude
+66424 92760   0:00.00 caffeinate
+92760  1590  90:52.05 claude
+93181  1590 115:17.88 /opt/homebrew/bin/claude
+38873  1590  16:14.79 claude
+65767 38873   0:00.00 caffeinate
+93418  1590 103:00.23 claude
+93779  1590 210:50.79 claude
+86616  1590  13:39.52 /opt/homebrew/bin/claude
+94174  1590 162:12.29 claude
+66457 92293   0:00.00 caffeinate
+92293  1590 241:19.85 /opt/homebrew/bin/claude
+94829  1590 114:59.71 /opt/homebrew/bin/claude
+94573  1590 184:13.20 /opt/homebrew/bin/claude
+27514  1590  57:06.05 claude
+94416  1590 108:25.00 claude
+93341  1590  85:45.44 claude
+44873  1590 194:19.43 /opt/homebrew/bin/claude
+== end: 2026-12-18T12:38:05Z
+  PID  PPID      TIME COMM
+    1     0 376:14.76 /sbin/launchd
+  509     1   0:00.03 /usr/libexec/amfid
+  546     1  56:37.99 /usr/libexec/logd
+  549     1   1:39.18 /usr/libexec/UserEventAgent
+  551     1 184:36.94 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  552     1   0:21.28 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+  556     1   2:37.01 /usr/sbin/systemstats
+  560     1  21:26.57 /usr/libexec/configd
+  562     1   4:39.75 /System/Library/CoreServices/powerd.bundle/powerd
+  563     1   0:00.01 /usr/libexec/IOMFB_bics_daemon
+  567     1   0:00.45 /usr/libexec/remoted
+  571     1   0:00.09 /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd_system
+  573     1   1:57.91 /usr/libexec/watchdogd
+  576     1  92:57.98 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+  578     1   0:00.78 /usr/libexec/kernelmanagerd
+  579     1   2:09.28 /usr/libexec/diskarbitrationd
+  583     1   1:50.20 /usr/sbin/syslogd
+  585     1   7:20.17 /usr/libexec/thermalmonitord
+  586     1   5:12.90 /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/contextstored
+  587     1   0:00.44 /usr/libexec/xprotectd
+  588     1  76:58.83 /usr/libexec/opendirectoryd
+  590     1   1:39.76 /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+  591     1  29:26.93 /System/Library/CoreServices/launchservicesd
+  592     1   0:14.50 /usr/libexec/timed
+  593     1   0:00.92 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd
+  594     1   0:27.88 /usr/sbin/securityd
+  596     1   7:05.21 /usr/libexec/locationd
+  599     1   0:00.03 autofsd
+  600     1  27:47.31 /usr/libexec/dasd
+  604     1   8:52.93 /usr/sbin/distnoted
+  607     1   0:01.04 /System/Library/CoreServices/logind
+  608     1   0:00.67 /System/Library/PrivateFrameworks/GenerationalStorage.framework/Versions/A/Support/revisiond
+  609     1   0:00.02 /usr/sbin/KernelEventAgent
+  613     1  11:14.73 /usr/sbin/bluetoothd
+  614     1  41:06.87 /usr/sbin/notifyd
+  616     1   0:00.60 /usr/libexec/corebrightnessd
+  617     1   0:01.41 /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/com.apple.cmio.registerassistantservice
+  620     1 186:25.85 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  622     1  32:04.19 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+  623     1  18:19.17 /usr/sbin/cfprefsd
+  624     1 164:55.62 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  625     1  36:24.00 /usr/libexec/runningboardd
+  647     1   1:35.68 /System/Library/CoreServices/coreservicesd
+  667     1  35:44.75 /usr/libexec/clocksyncd
+  671     1   1:50.74 /usr/libexec/lsd
+  673     1   0:00.04 /usr/libexec/PowerUIAgent
+  674     1   3:24.72 /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsd
+  676     1  61:54.82 /usr/sbin/mDNSResponder
+  682     1   0:00.49 /usr/libexec/apfsd
+  690     1  75:28.01 /usr/libexec/airportd
+  693     1  29:13.28 /usr/libexec/symptomsd
+  699     1   1:57.20 /usr/libexec/eligibilityd
+  701     1  62:31.20 /usr/libexec/syspolicyd
+  709     1   1:31.15 /usr/sbin/distnoted
+  710     1   2:25.50 /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
+  717     1   1:31.76 /usr/sbin/distnoted
+  728     1   4:18.97 /usr/libexec/gamepolicyd
+  731     1   0:00.04 /System/Library/DriverExtensions/com.apple.DriverKit-IOUserDockChannelSerial.dext/com.apple.DriverKit-IOUserDockChannelSerial
+  735     1   0:00.34 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+  739     1   0:04.98 /System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Resources/backgroundtaskmanagementd
+  742     1   1:30.79 /usr/sbin/mDNSResponderHelper
+  743     1   0:00.03 /usr/libexec/ApplicationFirewall/socketfilterfw
+  750     1   1:30.23 /usr/sbin/distnoted
+  752     1   0:54.57 /usr/libexec/searchpartyd
+  753     1   0:01.85 /System/Library/CoreServices/Software Update.app/Contents/Resources/suhelperd
+  755     1   1:31.36 /usr/sbin/distnoted
+  774     1   0:00.42 /usr/libexec/com.apple.cmio.videodriverkithostextension.systemextension/Contents/MacOS/com.apple.cmio.videodriverkithostextension
+  777     1   1:29.35 /usr/sbin/distnoted
+  779     1   0:00.33 /usr/libexec/cameracaptured
+  780     1   0:00.43 /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/UVCAssistant.systemextension/Contents/MacOS/UVCAssistant
+  782     1  10:04.14 /usr/sbin/coreaudiod
+  789     1   1:23.61 /usr/sbin/distnoted
+  805     1   1:22.80 /usr/sbin/distnoted
+  811     1  47:07.67 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha
+  812     1   0:01.22 /System/Library/DriverExtensions/AppleCentauriControl.dext/AppleCentauriControl
+  813     1   0:20.68 /System/Library/DriverExtensions/AppleCentauriBeta.dext/AppleCentauriBeta
+  815     1   1:21.69 /usr/sbin/distnoted
+  821   556   0:01.26 /usr/sbin/systemstats
+  824     1   0:08.30 /usr/libexec/audiomxd
+  831     1   1:23.96 /usr/sbin/distnoted
+  837     1   8:46.22 /usr/libexec/wifip2pd
+  842     1   0:00.81 /usr/sbin/BTLEServer
+  844     1   0:19.37 /System/Library/CoreServices/appleeventsd
+  883     1 140:42.83 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+  914     1   1:21.54 /usr/sbin/distnoted
+  919     1   1:18.38 /usr/sbin/distnoted
+  923     1  12:10.90 /usr/sbin/distnoted
+  935     1  24:56.98 /usr/libexec/secd
+  936     1  18:22.57 /usr/sbin/cfprefsd
+  937     1   1:43.40 /usr/libexec/UserEventAgent
+  943     1   0:03.58 /System/Library/CoreServices/audioaccessoryd
+  945     1   0:01.14 /usr/libexec/ContinuityCaptureAgent
+  948     1   1:31.83 /usr/sbin/universalaccessd
+  951     1   0:21.60 /usr/libexec/pboard
+  952     1   1:12.25 /usr/libexec/lsd
+  954     1   1:02.38 /usr/libexec/containermanagerd
+  958     1   3:41.28 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+  959     1   0:05.50 /System/Library/PrivateFrameworks/UserNotificationsCore.framework/Support/usernotificationsd
+  963     1   0:45.09 /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/ContextStoreAgent
+  964     1   1:00.23 /usr/libexec/rapportd
+  965     1   0:06.79 /usr/sbin/usernoted
+  972     1  20:08.80 /System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
+  984     1   0:06.37 /System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/Support/akd
+  985     1   0:14.91 /System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/Support/assistantd
+  986     1   0:10.53 /System/Library/Frameworks/Accounts.framework/Versions/A/Support/accountsd
+  991     1   2:20.52 /System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/Contents/MacOS/identityservicesd
+  995     1   1:06.21 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+  998     1   1:17.57 /System/Library/PrivateFrameworks/IMCore.framework/imagent.app/Contents/MacOS/imagent
+  999     1   0:32.41 /usr/libexec/sharingd
+ 1003     1   3:35.04 /usr/libexec/nearbyd
+ 1017     1   0:02.71 /System/Library/CoreServices/sharedfilelistd
+ 1018     1   0:00.59 /System/Library/PrivateFrameworks/CommunicationsFilter.framework/CMFSyncAgent
+ 1024     1   0:11.43 /usr/sbin/filecoordinationd
+ 1038     1   0:00.57 /System/Library/PrivateFrameworks/Heimdal.framework/Helpers/kdc
+ 1043     1   1:20.61 /usr/sbin/distnoted
+ 1045     1   1:19.57 /usr/sbin/distnoted
+ 1046     1   0:06.33 /System/Library/PrivateFrameworks/PassKitCore.framework/passd
+ 1049     1   3:38.41 /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
+ 1055     1   0:53.34 /System/Library/PrivateFrameworks/AmbientDisplay.framework/Versions/A/XPCServices/com.apple.AmbientDisplayAgent.xpc/Contents/MacOS/com.apple.AmbientDisplayAgent
+ 1056     1   1:50.90 /System/Library/CoreServices/WindowManager.app/Contents/MacOS/WindowManager
+ 1058     1   0:03.11 /System/Library/CoreServices/WallpaperAgent.app/Contents/MacOS/WallpaperAgent
+ 1069     1   1:19.81 /usr/sbin/distnoted
+ 1077     1   0:00.09 /System/Library/Frameworks/CryptoTokenKit.framework/ctkd
+ 1079     1   0:01.31 /System/Library/CoreServices/AccessibilityUIServer.app/Contents/MacOS/AccessibilityUIServer
+ 1084     1   0:02.69 /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd
+ 1088     1   0:00.00 /System/Library/DriverExtensions/IOUserBluetoothSerialDriver.dext/IOUserBluetoothSerialDriver
+ 1095     1  18:05.71 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/corespotlightd
+ 1101     1   1:28.49 /System/Library/CoreServices/MenuBarAgent.app/Contents/MacOS/MenuBarAgent
+ 1103     1   0:00.01 /System/Library/PrivateFrameworks/SystemMigrationNetwork.framework/Resources/migrationhelper
+ 1110     1  78:38.37 /System/Library/Frameworks/ApplicationServices.framework/Frameworks/ATS.framework/Support/fontd
+ 1111     1   1:19.86 /usr/sbin/distnoted
+ 1114     1   0:00.65 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/Support/fontworker
+ 1118     1   0:52.22 /System/Library/PrivateFrameworks/ChronoCore.framework/Support/chronod
+ 1120     1   0:00.04 /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/CVMServer
+ 1122     1   0:03.64 /System/Library/PrivateFrameworks/UserActivity.framework/Agents/useractivityd
+ 1128     1   2:14.21 /System/Library/CoreServices/NotificationCenter.app/Contents/MacOS/NotificationCenter
+ 1132     1   0:01.27 /System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/XPCServices/ViewBridgeAuxiliary.xpc/Contents/MacOS/ViewBridgeAuxiliary
+ 1137     1   0:00.60 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoteagent
+ 1138     1  50:16.90 /usr/libexec/avconferenced
+ 1157     1   0:07.18 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdbulkimport
+ 1165     1  26:20.56 /usr/libexec/duetexpertd
+ 1178     1   0:51.64 /System/Library/CoreServices/diagnostics_agent
+ 1183     1   0:01.77 /System/Applications/Stocks.app/Contents/PlugIns/StocksWidget.appex/Contents/MacOS/StocksWidget
+ 1188     1   0:00.12 /System/Applications/FindMy.app/Contents/PlugIns/FindMyWidgetPeople.appex/Contents/MacOS/FindMyWidgetPeople
+ 1192     1   0:00.09 /System/Applications/FindMy.app/Contents/PlugIns/FindMyWidgetItems.appex/Contents/MacOS/FindMyWidgetItems
+ 1195     1   0:00.15 /System/Library/CoreServices/Screen Time.app/Contents/PlugIns/ScreenTimeWidgetExtension.appex/Contents/MacOS/ScreenTimeWidgetExtension
+ 1200     1   0:00.15 /System/Library/ExtensionKit/Extensions/WallpaperAerialsExtension.appex/Contents/MacOS/WallpaperAerialsExtension
+ 1201     1   0:00.31 /System/Library/ExtensionKit/Extensions/WallpaperGradientExtension.appex/Contents/MacOS/WallpaperGradientExtension
+ 1214     1   0:07.59 /System/Applications/Calendar.app/Contents/PlugIns/CalendarWidgetExtension.appex/Contents/MacOS/CalendarWidgetExtension
+ 1215     1   0:37.56 /System/Applications/Photos.app/Contents/PlugIns/PhotosReliveWidget.appex/Contents/MacOS/PhotosReliveWidget
+ 1216     1   0:00.24 /System/Applications/News.app/Contents/PlugIns/NewsToday2.appex/Contents/MacOS/NewsToday2
+ 1220     1   0:00.43 /System/Applications/Clock.app/Contents/PlugIns/WorldClockWidget.appex/Contents/MacOS/WorldClockWidget
+ 1222     1   0:00.03 /System/Applications/Weather.app/Contents/PlugIns/WeatherIntents.appex/Contents/MacOS/WeatherIntents
+ 1228     1   0:24.26 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+ 1230     1   0:46.21 /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock
+ 1231     1   0:00.65 /System/Library/CoreServices/SystemUIServer.app/Contents/MacOS/SystemUIServer
+ 1232     1  31:56.56 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+ 1238     1   1:16.66 /System/Applications/Siri AI.app/Contents/MacOS/Siri AI
+ 1239     1   0:00.50 automountd
+ 1241     1   0:04.58 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent
+ 1246     1   0:00.15 /System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp
+ 1247     1   0:22.15 /System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIViewService.xpc/Contents/MacOS/CursorUIViewService
+ 1249     1   0:00.30 /System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.extra.xpc/Contents/MacOS/com.apple.dock.extra
+ 1270     1   0:00.07 /System/Library/CoreServices/Batteries.app/Contents/PlugIns/BatteriesAvocadoWidgetExtension.appex/Contents/MacOS/BatteriesAvocadoWidgetExtension
+ 1273     1   0:00.03 /System/Library/PrivateFrameworks/MobileTimer.framework/PlugIns/MobileTimerIntents.appex/Contents/MacOS/MobileTimerIntents
+ 1275     1   0:00.10 /System/Applications/Journal.app/Contents/PlugIns/JournalWidgetsSecure.appex/Contents/MacOS/JournalWidgetsSecure
+ 1277     1   0:00.03 /System/Applications/VoiceMemos.app/Contents/PlugIns/RecordWidgetExtension.appex/Contents/MacOS/RecordWidgetExtension
+ 1279     1   0:00.19 /System/Applications/Home.app/Contents/PlugIns/HomeEnergyWidgetsExtension.appex/Contents/MacOS/HomeEnergyWidgetsExtension
+ 1281     1   0:00.11 /System/Applications/Home.app/Contents/PlugIns/HomeWidget.appex/Contents/MacOS/HomeWidget
+ 1282     1   0:09.49 /System/Library/PrivateFrameworks/HearingCore.framework/heard
+ 1285     1   0:00.58 /System/Library/Frameworks/InputMethodKit.framework/Resources/imklaunchagent
+ 1287     1   0:00.57 /System/Library/Image Capture/Support/icdd
+ 1291     1   0:00.34 /System/Library/CoreServices/AirPlayUIAgent.app/Contents/MacOS/AirPlayUIAgent
+ 1292     1   0:00.95 /System/Library/CoreServices/TextInputMenuAgent.app/Contents/MacOS/TextInputMenuAgent
+ 1297     1   0:00.28 /System/Applications/News.app/Contents/PlugIns/NewsTag.appex/Contents/MacOS/NewsTag
+ 1298     1   0:00.47 /System/Applications/Podcasts.app/Contents/PlugIns/PodcastsWidget.appex/Contents/MacOS/PodcastsWidget
+ 1301     1   0:00.14 /System/Applications/Notes.app/Contents/PlugIns/com.apple.Notes.WidgetExtension.appex/Contents/MacOS/com.apple.Notes.WidgetExtension
+ 1305     1   0:00.07 /System/Applications/Shortcuts.app/Contents/PlugIns/ShortcutsWidgetExtension.appex/Contents/MacOS/ShortcutsWidgetExtension
+ 1306     1   0:00.09 /System/Library/CoreServices/PeopleViewService.app/Contents/PlugIns/PeopleWidget_macOSExtension.appex/Contents/MacOS/PeopleWidget_macOSExtension
+ 1307     1   0:00.07 /System/Applications/News.app/Contents/PlugIns/NewsTodayIntents.appex/Contents/MacOS/NewsTodayIntents
+ 1310     1   0:46.98 /System/Library/PrivateFrameworks/FamilyControls.framework/Resources/parentalcontrolsd
+ 1311     1   0:00.12 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/Extensions/SafariWidgetExtension.appex/Contents/MacOS/SafariWidgetExtension
+ 1312     1   0:00.13 /System/Applications/Journal.app/Contents/PlugIns/JournalWidgets.appex/Contents/MacOS/JournalWidgets
+ 1315     1   0:00.05 /System/Applications/Tips.app/Contents/PlugIns/TipsWidgetExtension.appex/Contents/MacOS/TipsWidgetExtension
+ 1316     1   0:00.10 /System/Applications/Reminders.app/Contents/PlugIns/RemindersWidgetExtension.appex/Contents/MacOS/RemindersWidgetExtension
+ 1323     1   0:08.90 /System/Library/CoreServices/SubmitDiagInfo
+ 1329     1   0:00.02 /System/Applications/System Settings.app/Contents/PlugIns/SettingsImportExtension.appex/Contents/MacOS/SettingsImportExtension
+ 1336     1   0:00.03 /System/Library/ExtensionKit/Extensions/BatterySettingsIntentsExtension.appex/Contents/MacOS/BatterySettingsIntentsExtension
+ 1339     1   0:00.07 /System/Library/ExtensionKit/Extensions/DesktopSettingsIntents.appex/Contents/MacOS/DesktopSettingsIntents
+ 1348     1   0:00.04 /System/Library/ExtensionKit/Extensions/DateTimeIntentsExtension.appex/Contents/MacOS/DateTimeIntentsExtension
+ 1350     1   0:00.04 /System/Library/ExtensionKit/Extensions/SoundIntentsExtension.appex/Contents/MacOS/SoundIntentsExtension
+ 1353     1   0:00.09 /System/Library/CoreServices/CrashReporterSupportHelper
+ 1355     1   0:00.10 /System/Library/ExtensionKit/Extensions/NotificationsSettingsIntents.appex/Contents/MacOS/NotificationsSettingsIntents
+ 1360     1   0:00.06 /System/Library/ExtensionKit/Extensions/ControlCenterSettingsIntents.appex/Contents/MacOS/ControlCenterSettingsIntents
+ 1365     1   0:00.80 /System/Library/ExtensionKit/Extensions/MouseIntentsExtension.appex/Contents/MacOS/MouseIntentsExtension
+ 1371     1   0:00.03 /System/Library/ExtensionKit/Extensions/TrackpadIntentsExtension.appex/Contents/MacOS/TrackpadIntentsExtension
+ 1378     1   0:00.03 /System/Library/ExtensionKit/Extensions/BluetoothSettingsAppIntentsWidgetExtension.appex/Contents/MacOS/BluetoothSettingsAppIntentsWidgetExtension
+ 1379     1   0:00.02 /System/Library/ExtensionKit/Extensions/WallpaperSettingsIntents.appex/Contents/MacOS/WallpaperSettingsIntents
+ 1397     1   0:00.02 /System/Library/ExtensionKit/Extensions/TimeMachineSettingsIntents.appex/Contents/MacOS/TimeMachineSettingsIntents
+ 1399     1   0:00.02 /System/Library/ExtensionKit/Extensions/AirDropHandoffIntentsExtension.appex/Contents/MacOS/AirDropHandoffIntentsExtension
+ 1447     1   0:00.02 /System/Library/ExtensionKit/Extensions/WallpaperSequoiaExtension.appex/Contents/MacOS/WallpaperSequoiaExtension
+ 1448     1   0:00.02 /System/Library/ExtensionKit/Extensions/NeptuneOneWallpaper.appex/Contents/MacOS/NeptuneOneWallpaper
+ 1449     1   0:00.02 /System/Library/ExtensionKit/Extensions/WallpaperMacintoshExtension.appex/Contents/MacOS/WallpaperMacintoshExtension
+ 1450     1   0:00.04 /System/Library/ExtensionKit/Extensions/WallpaperDynamicExtension.appex/Contents/MacOS/WallpaperDynamicExtension
+ 1451     1   0:00.04 /System/Library/ExtensionKit/Extensions/WallpaperLegacyExtension.appex/Contents/MacOS/WallpaperLegacyExtension
+ 1452     1   0:00.01 /System/Library/ExtensionKit/Extensions/WallpaperSonomaExtension.appex/Contents/MacOS/WallpaperSonomaExtension
+ 1453     1   0:00.05 /System/Library/ExtensionKit/Extensions/WallpaperImageExtension.appex/Contents/MacOS/WallpaperImageExtension
+ 1524     1   1:20.85 /usr/sbin/distnoted
+ 1590     1  21:48.31 /opt/homebrew/bin/tmux
+ 1879     1   0:01.11 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+ 3006     1 367:53.01 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+ 3369     1   1:19.50 /usr/sbin/distnoted
+ 4774     1   1:34.75 /usr/libexec/spotlightknowledged.importer
+ 5278 38873   0:00.06 /bin/zsh
+ 5284  5278   0:00.18 /bin/bash
+ 9224     1   0:00.27 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+ 9428     1   0:00.88 /usr/sbin/netbiosd
+13690     1   0:23.09 /usr/libexec/PerfPowerServices
+13807     1   0:02.18 /usr/libexec/usermanagerd
+15723     1   0:00.41 node
+15725     1   0:00.44 node
+15870     1   1:04.31 /usr/libexec/nsurlsessiond
+16071     1   2:35.98 /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/BiomeAgent
+16313     1   0:22.58 /System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/suggestd
+16669     1   0:00.13 /System/Library/Frameworks/CryptoTokenKit.framework/ctkd
+16691     1   0:02.06 /System/Library/CoreServices/ControlCenter.app/Contents/PlugIns/DisplayControls.appex/Contents/MacOS/DisplayControls
+17435     1   0:00.90 /System/Library/PrivateFrameworks/SiriInference.framework/Versions/A/siriinferenced
+17539     1  15:04.65 /usr/libexec/trustd
+17561     1   3:02.91 /usr/libexec/trustd
+17949     1 524:45.27 /usr/libexec/sysmond
+18255     1   1:39.67 /System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/com.apple.Safari.SafeBrowsing.Service
+19027     1   0:00.46 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+19060     1   0:03.47 /Users/mmcky/miniconda3/envs/qe/bin/python
+19073     1   0:03.42 /Users/mmcky/miniconda3/envs/qe/bin/python
+19088     1   0:03.56 /Users/mmcky/miniconda3/envs/qe/bin/python
+19313     1   0:00.34 /usr/libexec/routined
+19314     1   0:00.09 /System/Library/PrivateFrameworks/Stickers.framework/Support/stickersd
+20270     1   0:32.24 /System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget
+20579     1   0:02.07 /System/Library/PrivateFrameworks/SuggestedImage.framework/Support/imageplaygroundd
+25797     1   0:00.01 /Library/Apple/System/Library/CoreServices/XProtect.app/Contents/MacOS/XProtect
+25798     1   0:00.22 /Library/Apple/System/Library/CoreServices/XProtect.app/Contents/XPCServices/XProtectPluginService.xpc/Contents/MacOS/XProtectPluginService
+26834     1   0:00.05 /System/Library/CoreServices/Setup Assistant.app/Contents/Resources/mbuseragent
+27511     1   0:00.25 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+28190     1   0:00.31 /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated
+28197     1   0:00.06 /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Support/softwareupdated
+28207     1   0:00.08 /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Versions/A/XPCServices/com.apple.MobileSoftwareUpdate.CleanupPreparePathService.xpc/Contents/MacOS/com.apple.MobileSoftwareUpdate.CleanupPreparePathService
+28229     1   0:00.01 /usr/libexec/smd
+28263     1   0:00.81 /System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.privileged.xpc/Contents/MacOS/com.apple.StreamingUnzipService.privileged
+28352     1   0:00.08 /System/Library/PrivateFrameworks/SoftwareUpdateCore.framework/Versions/A/XPCServices/SUCoreHelperService.xpc/Contents/MacOS/SUCoreHelperService
+28810     1   0:00.27 /System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/XPCServices/nsattributedstringagent.xpc/Contents/MacOS/nsattributedstringagent
+28813     1   0:00.03 /System/Library/Frameworks/MediaAccessibility.framework/Versions/A/XPCServices/com.apple.accessibility.mediaaccessibilityd.xpc/Contents/MacOS/com.apple.accessibility.mediaaccessibilityd
+28815     1   0:00.03 /usr/sbin/cfprefsd
+28816     1   0:00.01 /System/Library/CoreServices/ReportCrash
+28818     1   0:00.13 /System/Library/PrivateFrameworks/CoreSymbolication.framework/coresymbolicationd
+28841     1   0:00.11 /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager
+28842     1   0:00.25 /System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/XPCServices/nsattributedstringagent.xpc/Contents/MacOS/nsattributedstringagent
+28845     1   0:00.03 /System/Library/Frameworks/MediaAccessibility.framework/Versions/A/XPCServices/com.apple.accessibility.mediaaccessibilityd.xpc/Contents/MacOS/com.apple.accessibility.mediaaccessibilityd
+28849     1   0:00.18 /System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/XPCServices/nsattributedstringagent.xpc/Contents/MacOS/nsattributedstringagent
+28855     1   0:00.04 /System/Library/CoreServices/diagnosticservicesd
+30397     1   0:02.71 /Users/mmcky/miniconda3/envs/qe/bin/python
+30398     1   0:02.82 /Users/mmcky/miniconda3/envs/qe/bin/python
+30406     1   0:02.75 /Users/mmcky/miniconda3/envs/qe/bin/python
+30657     1   1:16.31 /usr/sbin/distnoted
+31774     1   0:00.07 /usr/libexec/symptomsd-diag
+34632     1   0:00.16 /usr/libexec/tipsd
+35320     1   0:00.06 /usr/libexec/dprivacyd
+36269     1   0:02.72 /Users/mmcky/miniconda3/envs/qe/bin/python
+36274     1   0:02.83 /Users/mmcky/miniconda3/envs/qe/bin/python
+36279     1   0:02.87 /Users/mmcky/miniconda3/envs/qe/bin/python
+39122     1   0:13.27 /System/Library/PrivateFrameworks/IntelligencePlatformCore.framework/Versions/A/knowledgeconstructiond
+39481     1   0:00.14 /System/Library/CoreServices/talagentd
+41375     1   0:00.10 /System/Library/PrivateFrameworks/CoreParsec.framework/parsec-fbf
+41454     1   0:03.93 /Users/mmcky/miniconda3/envs/qe/bin/python
+41521     1   0:03.89 /Users/mmcky/miniconda3/envs/qe/bin/python
+41797     1   0:00.49 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+41823     1   0:03.31 /Users/mmcky/miniconda3/envs/qe/bin/python
+41963     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+41997     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+42041     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+42160     1   0:00.44 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+42444     1   0:04.00 /Users/mmcky/miniconda3/envs/qe/bin/python
+43856     1   0:00.27 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+45099     1   0:00.49 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+46456     1   0:00.46 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+46481     1   0:00.79 /System/Library/PrivateFrameworks/IntelligenceFlowRuntime.framework/Versions/A/intelligenceflowd
+46500     1   0:00.07 /System/Library/PrivateFrameworks/IntelligenceFlowContextRuntime.framework/Versions/A/intelligencecontextd
+46501     1   0:00.05 /System/Library/PrivateFrameworks/SiriAppIntentsRuntime.framework/siriappintentsd
+46516     1   0:00.06 /System/Cryptexes/App/usr/libexec/com.apple.Safari.History
+46530     1   0:00.06 /System/Library/PrivateFrameworks/CommerceKit.framework/Versions/A/Resources/commerce
+46577     1   0:00.17 /usr/libexec/historicalaudiod
+46592     1   0:00.05 /usr/libexec/assessmentagent
+46606     1   0:00.04 /usr/sbin/WirelessRadioManagerd
+46648     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+46689     1   0:00.48 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+47514     1   0:00.47 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+47553     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+47584     1   0:00.44 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+47612     1   0:00.33 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+47666     1   0:00.44 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+47695     1   0:00.44 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+47724     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+52493     1   0:00.20 /usr/libexec/transparencyd
+55980     1   0:00.04 /usr/libexec/countryd
+56545     1   0:00.45 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+56740     1   0:07.50 /bin/bash
+57952     1   0:00.45 /System/Library/PrivateFrameworks/CoreFP.framework/Versions/A/fairplayd
+60781     1   0:00.23 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+61510     1   0:00.69 /private/tmp/claude-501/imgtest2/core/bin/python
+61511     1   0:00.66 /private/tmp/claude-501/imgtest2/core/bin/python
+61524     1   0:00.66 /private/tmp/claude-501/imgtest2/core/bin/python
+63528     1   0:00.46 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+64441  5284   0:00.00 sleep
+65136     1   0:00.27 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+65234     1   0:00.47 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+65427     1   0:00.28 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+65432     1   0:00.46 node
+66576     1   0:00.01 bash
+66578 66576   0:00.01 caffeinate
+68191     1   0:00.00 (mediaanalysisd)
+68235     1   0:00.11 /System/Library/PrivateFrameworks/PhotoAnalysis.framework/Versions/A/Support/photoanalysisd
+68609 56740   0:00.00 sleep
+69112     1   0:00.00 sleep
+69404 86292   0:00.00 sleep
+69538     1   0:00.52 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/84e72207-e2b5-4c90-a7ba-af7c9ae732b1/scratchpad/pyenv/bin/python
+69607     1   0:01.25 /System/Cryptexes/App/usr/libexec/PasswordBreachAgent
+69675     1   0:00.04 /System/Library/PrivateFrameworks/EmailDaemon.framework/Versions/A/maild
+69693     1   0:00.00 sleep
+69699 79365   0:00.00 sleep
+69706 66576   0:00.00 ps
+70909     1   0:00.36 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+72388     1   0:00.97 /System/Library/PrivateFrameworks/People.framework/peopled
+74126     1   0:01.19 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/6bafe54c-5c64-4a9b-b649-cebeea23433f/scratchpad/venv-execute/bin/python
+74128     1   0:01.17 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/6bafe54c-5c64-4a9b-b649-cebeea23433f/scratchpad/venv-execute/bin/python
+76836     1   0:00.11 /usr/libexec/nehelper
+76987     1   0:00.07 /usr/libexec/containermanagerd
+77036     1   0:00.09 /usr/libexec/containermanagerd_system
+77496     1   0:00.08 /System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework/FeatureAccessAgent
+77536     1   0:00.49 /usr/libexec/linkd
+77537     1   0:00.05 /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/com.apple.CodeSigningHelper.xpc/Contents/MacOS/com.apple.CodeSigningHelper
+77586     1   0:00.05 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+77588     1   0:00.04 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+77655     1   0:01.75 /usr/libexec/spotlightknowledged.updater
+78005     1   0:00.63 /usr/libexec/searchpartyuseragent
+78006     1   0:02.30 /usr/libexec/triald
+78021     1   0:00.16 /usr/libexec/findmylocateagent
+78028     1   0:00.59 /System/Library/Frameworks/Contacts.framework/Support/contactsd
+78036     1   0:00.04 /usr/libexec/logd_helper
+78037     1   0:00.07 /usr/libexec/securityd_system
+78042     1   0:00.53 /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+78044     1   0:00.42 /usr/libexec/secinitd
+78052     1   0:02.90 /usr/libexec/taskgated
+78077     1   0:00.27 /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+78078     1   0:13.66 /usr/libexec/mobileassetd
+78083     1   0:00.13 /usr/libexec/aned
+78091     1   0:00.20 /usr/libexec/trustd
+78092     1   0:00.01 /System/Library/CoreServices/uncd
+78096     1   0:00.19 /System/Volumes/Update/MobileAsset/MobileAssetBrain/4D43C65A-5DED-413C-857A-CDF78644D6E5/.graft/System/Library/CoreServices/com.apple.MobileAsset.DownloadService.Backported.xpc/Contents/MacOS/com.apple.MobileAsset.DownloadService.Backported
+78100     1   0:00.06 /System/Library/PrivateFrameworks/PowerLog.framework/Versions/A/XPCServices/PerfPowerTelemetryClientRegistrationService.xpc/Contents/MacOS/PerfPowerTelemetryClientRegistrationService
+78102     1   0:00.23 /System/Library/PrivateFrameworks/GenerativeExperiencesRuntime.framework/Versions/A/generativeexperiencesd
+78103     1   0:04.20 /System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/Versions/A/modelcatalogd
+78125     1   0:00.07 /usr/libexec/mobileactivationd
+78164     1   0:00.10 /System/Library/CoreServices/TimeMachine/backupd-helper
+78220     1   0:00.08 /System/Library/PrivateFrameworks/DeviceConfiguration.framework/Versions/A/DeviceConfigurationAgent
+78221     1   0:00.06 /System/Library/PrivateFrameworks/DeviceConfiguration.framework/Versions/A/deviceconfigurationd
+78222     1   0:00.13 /System/Library/PrivateFrameworks/FamilyCircle.framework/Versions/A/Resources/familycircled
+78225     1   0:00.02 /System/Library/PrivateFrameworks/CoreFollowUp.framework/Versions/A/Support/followupd
+78240     1   0:00.05 /usr/libexec/ospredictiond
+78241     1   0:00.10 /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/biomed
+78285     1   0:00.09 /System/Cryptexes/App/usr/libexec/SafariBookmarksSyncAgent
+78286     1   0:00.07 /System/Library/PrivateFrameworks/SocialLayer.framework/sociallayerd.app/Contents/MacOS/sociallayerd
+78352     1   0:00.22 /System/Library/Frameworks/CoreTelephony.framework/Support/CommCenter
+78353     1   0:00.09 /System/Library/CoreServices/CoreLocationAgent.app/Contents/MacOS/CoreLocationAgent
+78354     1   0:00.80 /System/Library/PrivateFrameworks/TelephonyUtilities.framework/callservicesd
+78355     1   0:00.16 /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd
+78357     1   0:00.12 /System/Library/PrivateFrameworks/SkyLight.framework//Versions/A/Resources/AquaAppearanceHelper.app/Contents/MacOS/AquaAppearanceHelper
+78358     1   0:00.01 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/XPCServices/com.apple.hiservices-xpcservice.xpc/Contents/MacOS/com.apple.hiservices-xpcservice
+78359     1   0:00.15 /System/Library/CoreServices/UIKitSystem.app/Contents/MacOS/UIKitSystem
+78361     1   0:00.34 /usr/libexec/networkserviceproxy
+78362     1   0:00.11 /System/Library/PrivateFrameworks/SiriTTSService.framework/sirittsd
+78364     1   0:00.22 /System/Library/Frameworks/Translation.framework/translationd
+78366     1   0:00.05 /usr/libexec/neagent
+78369     1   0:00.10 /usr/libexec/dmd
+78370     1   0:00.13 /System/Library/PrivateFrameworks/ScreenTimeCore.framework/Versions/A/ScreenTimeAgent
+78371     1   0:00.07 /System/Library/Frameworks/Speech.framework/Versions/A/XPCServices/localspeechrecognition.xpc/Contents/MacOS/localspeechrecognition
+78372     1   0:00.25 /System/Library/PrivateFrameworks/ScreenTimeSettingsFoundation.framework/Versions/A/ScreenTimeSettingsAgent
+78374     1   0:00.12 /System/Library/Frameworks/ManagedSettings.framework/Versions/A/ManagedSettingsAgent
+78375     1   0:00.28 /usr/libexec/knowledge-agent
+78377     1   0:00.08 /System/Library/Frameworks/AudioToolbox.framework/AudioComponentRegistrar
+78380     1   0:00.07 /usr/libexec/swtransparencyd
+78381     1   0:00.04 /System/Library/Frameworks/FamilyControls.framework/Versions/A/FamilyControlsAgent
+78383     1   0:00.06 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Support/cloudtelemetryd
+78384     1   0:00.11 /System/Library/PrivateFrameworks/UsageTracking.framework/Versions/A/UsageTrackingAgent
+78386     1   0:00.05 /usr/libexec/AirPlayXPCHelper
+78387     1   0:00.26 /System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd
+78394     1   0:00.07 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+78398     1   0:00.03 /usr/libexec/feedbackd
+78403     1   0:00.11 /usr/libexec/pkd
+78405     1   0:00.56 /usr/libexec/remindd
+78406     1   0:00.34 /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd
+78407     1   0:00.04 /usr/libexec/sandboxd
+78408     1   0:00.14 /System/Library/PrivateFrameworks/CommunicationTrust.framework/Support/communicationtrustd
+78425     1   0:00.08 /usr/libexec/rtcreportingd
+78426     1   0:00.08 /System/Library/CoreServices/Keychain Circle Notification.app/Contents/MacOS/Keychain Circle Notification
+78441     1   0:00.08 /usr/libexec/nfcd
+78442     1   0:00.01 /System/Library/PrivateFrameworks/NearFieldPrivateServices.framework/Versions/A/XPCServices/NFStorageServer.xpc/Contents/MacOS/NFStorageServer
+78496     1   0:00.59 /usr/libexec/replayd
+79130     1   0:00.04 /System/Library/PrivateFrameworks/CoreRecents.framework/Versions/A/Support/recentsd
+79365     1   0:05.46 bash
+80220     1   0:00.66 /System/Library/PrivateFrameworks/PhotoLibraryServices.framework/Versions/A/Support/photolibraryd
+80221     1   0:00.06 /System/Library/CoreServices/ScopedBookmarkAgent
+80420     1   0:18.96 /Users/mmcky/.vscode-server/code-69047191fc427f2f92828279aae1d90d8eeda7ab
+80595     1   0:02.70 /System/Library/CoreServices/UserNotificationCenter.app/Contents/MacOS/UserNotificationCenter
+81382     1   0:00.08 /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsagent
+81647     1   0:00.05 /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+81831     1   0:00.09 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdwrite
+82098     1   0:00.33 /System/Library/PrivateFrameworks/VoiceShortcuts.framework/Versions/A/Support/siriactionsd
+82099     1   0:00.12 /System/Library/PrivateFrameworks/iCloudDriveCore.framework/Versions/A/Support/bird
+82112     1   0:00.22 /System/Library/PrivateFrameworks/FileProvider.framework/Support/fileproviderd
+82113     1   0:00.29 /usr/libexec/nsurlsessiond
+82128     1   0:00.15 /System/Library/PrivateFrameworks/MobileTimer.framework/Executables/mobiletimerd
+82987     1   0:00.09 /System/Library/PrivateFrameworks/TrialServer.framework/Versions/A/XPCServices/TrialArchivingService.xpc/Contents/MacOS/TrialArchivingService
+83005     1   0:09.58 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+84691     1   0:00.41 /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstoreagent
+84692     1   0:00.06 /usr/libexec/centaurid
+84693     1   0:00.01 /usr/libexec/online-auth-agent
+84694     1   0:00.01 /usr/libexec/seputil
+84695     1   0:00.09 /usr/libexec/coreduetd
+84696     1   0:00.10 /System/Library/CoreServices/TimeMachine/backupd
+84697     1   0:00.19 /System/Library/PrivateFrameworks/AppleMediaServices.framework/Resources/amsaccountsd
+84698     1   0:00.36 /usr/libexec/storagekitd
+84699     1   0:01.69 /System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed
+84700     1   0:00.04 /System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd
+84701     1   0:00.03 /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Versions/A/XPCServices/com.apple.AppStoreDaemon.StorePrivilegedODRService.xpc/Contents/MacOS/com.apple.AppStoreDaemon.StorePrivilegedODRService
+84702     1   0:00.16 /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstored
+84703     1   0:00.04 /usr/libexec/fskitd
+84704     1   0:01.18 /System/Library/PrivateFrameworks/CacheDelete.framework/deleted
+84705     1   0:00.02 /System/Library/PrivateFrameworks/CacheDelete.framework/deleted_helper
+84706     1   0:00.56 /usr/libexec/triald_system
+84707     1   0:00.07 /usr/libexec/AssetCache/AssetCache
+84708     1   0:00.32 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+84709     1   0:00.08 /System/Library/Frameworks/QuickLookThumbnailing.framework/Support/com.apple.quicklook.ThumbnailsAgent
+84710     1   0:00.03 /System/Library/PrivateFrameworks/PackageKit.framework/Resources/installd
+84711     1   0:00.01 /System/Library/PrivateFrameworks/GeoServices.framework/geodMachServiceBridge
+84712     1   0:00.03 /System/Library/PrivateFrameworks/PackageKit.framework/Resources/system_installd
+84715     1   0:00.05 /System/Library/PrivateFrameworks/TrialServer.framework/Versions/A/XPCServices/TrialArchivingService.xpc/Contents/MacOS/TrialArchivingService
+84716     1   0:00.05 /System/Library/PrivateFrameworks/AssetCacheServicesExtensions.framework/XPCServices/AssetCacheTetheratorService.xpc/Contents/MacOS/AssetCacheTetheratorService
+84719     1   0:00.05 /System/Library/PrivateFrameworks/WebPrivacy.framework/webprivacyd
+84720     1   0:00.04 /System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheLocatorService.xpc/Contents/MacOS/AssetCacheLocatorService
+84735     1   0:00.05 /System/Library/PrivateFrameworks/CoreThreadCommissionerService.framework/CoreThreadCommissionerServiced
+84736     1   0:00.03 /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+84737     1   0:00.10 /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/accessoryupdaterd
+84738     1   0:00.03 /System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheLocatorService.xpc/Contents/MacOS/AssetCacheLocatorService
+86292 92760   0:00.17 /bin/zsh
+86571     1   0:00.25 /usr/libexec/mlhostd
+86577     1   0:00.06 /System/Library/CoreServices/CoreServicesUIAgent.app/Contents/MacOS/CoreServicesUIAgent
+87427     1   0:00.09 /usr/libexec/findmydevice-user-agent
+90223     1   9:19.77 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
+90227     1   0:08.78 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+90229     1   0:19.81 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+91373     1   3:20.56 /opt/homebrew/opt/tailscale/bin/tailscaled
+92532     1   0:00.01 /usr/libexec/peakpowermanagerd
+92761     1   0:00.05 /System/Library/CoreServices/osanalyticshelper
+94564     1   0:00.55 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/6bafe54c-5c64-4a9b-b649-cebeea23433f/scratchpad/venv-execute/bin/python
+94571     1   0:00.50 /private/tmp/claude-501/-Users-mmcky-work-quantecon-mystmd/6bafe54c-5c64-4a9b-b649-cebeea23433f/scratchpad/venv-execute/bin/python
+95344     1   0:00.03 /usr/libexec/aneuserd
+95814     1   0:00.05 /System/Library/PrivateFrameworks/IntelligenceTasksEngine.framework/Support/intelligencetasksd
+95859     1   0:00.07 /System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/ShortcutsViewService.xpc/Contents/MacOS/ShortcutsViewService
+95860     1   0:00.08 /System/Library/PrivateFrameworks/SessionCore.framework/Support/liveactivitiesd
+95861     1   0:00.09 /System/Library/PrivateFrameworks/ReplicatorCore.framework/Support/replicatord
+95862     1   0:00.10 /System/Library/PrivateFrameworks/StatusKit.framework/StatusKitAgent
+96118     1   0:00.27 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+99728     1   0:00.01 /usr/libexec/keybagd
+96919  1590 161:42.13 claude
+92453  1590  94:28.05 /opt/homebrew/bin/claude
+92598  1590 112:31.59 claude
+92963  1590 113:26.35 claude
+92760  1590  91:35.90 claude
+93181  1590 115:48.74 /opt/homebrew/bin/claude
+38873  1590  17:03.30 claude
+93418  1590 103:27.11 claude
+93779  1590 211:50.76 claude
+86616  1590  14:30.94 /opt/homebrew/bin/claude
+94174  1590 162:55.76 claude
+92293  1590 242:22.05 /opt/homebrew/bin/claude
+94829  1590 115:28.76 /opt/homebrew/bin/claude
+94573  1590 185:19.58 /opt/homebrew/bin/claude
+27514  1590  57:44.01 claude
+94416  1590 109:09.36 claude
+93341  1590  86:10.53 claude
+44873  1590 195:10.48 /opt/homebrew/bin/claude

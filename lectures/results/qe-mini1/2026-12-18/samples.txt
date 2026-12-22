@@ -1,0 +1,1248 @@
+== 10:01:47
+21:01  up 38 days, 12:17, 1 user, load averages: 2.87 1.76 1.44
+67505 501.8 .venv/bin/python
+96919  17.8 claude
+38873   4.7 claude
+92760   2.0 claude
+93181   1.1 /opt/homebrew/bin/claude
+17949   0.8 /usr/libexec/sysmond
+== 10:02:47
+21:02  up 38 days, 12:18, 1 user, load averages: 3.83 2.24 1.64
+68027 179.7 .venv/bin/python
+38873   0.8 claude
+96919   0.4 claude
+27514   0.1 claude
+86616   0.1 /opt/homebrew/bin/claude
+94573   0.1 /opt/homebrew/bin/claude
+== 10:03:47
+21:03  up 38 days, 12:19, 2 users, load averages: 2.81 2.20 1.67
+68803  99.8 .venv/bin/python
+ 3006   1.2 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+94174   0.5 claude
+94573   0.5 /opt/homebrew/bin/claude
+68647   0.4 macmon
+38873   0.1 claude
+== 10:04:47
+21:04  up 38 days, 12:20, 2 users, load averages: 1.90 2.04 1.64
+68803 100.0 .venv/bin/python
+96919   2.5 claude
+ 3006   2.2 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+93181   0.3 /opt/homebrew/bin/claude
+17949   0.3 /usr/libexec/sysmond
+86616   0.2 /opt/homebrew/bin/claude
+== 10:05:48
+21:05  up 38 days, 12:21, 2 users, load averages: 2.28 2.09 1.68
+69860 293.3 .venv/bin/python
+94573   4.3 /opt/homebrew/bin/claude
+93181   0.6 /opt/homebrew/bin/claude
+94174   0.3 claude
+17949   0.2 /usr/libexec/sysmond
+27514   0.2 claude
+== 10:06:48
+21:06  up 38 days, 12:22, 2 users, load averages: 2.73 2.30 1.79
+70450 100.0 .venv/bin/python
+68647   3.1 macmon
+92963   1.4 claude
+  588   0.9 /usr/libexec/opendirectoryd
+ 3006   0.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+  546   0.3 /usr/libexec/logd
+== 10:07:48
+21:07  up 38 days, 12:23, 1 user, load averages: 2.94 2.52 1.91
+  690   6.0 /usr/libexec/airportd
+  676   4.0 /usr/sbin/mDNSResponder
+  560   1.7 /usr/libexec/configd
+17949   1.2 /usr/libexec/sysmond
+92453   1.2 /opt/homebrew/bin/claude
+27514   1.1 claude
+== 10:08:48
+21:08  up 38 days, 12:24, 1 user, load averages: 2.16 2.41 1.91
+71427 100.0 .venv/bin/python
+92963   0.6 claude
+38873   0.6 claude
+86616   0.2 /opt/homebrew/bin/claude
+94829   0.2 /opt/homebrew/bin/claude
+ 3006   0.2 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+== 10:09:48
+21:09  up 38 days, 12:25, 1 user, load averages: 1.92 2.29 1.90
+72034 100.0 .venv/bin/python
+17949   1.8 /usr/libexec/sysmond
+ 1232   0.9 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+ 3006   0.6 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92963   0.3 claude
+86616   0.2 /opt/homebrew/bin/claude
+== 10:10:48
+21:10  up 38 days, 12:26, 1 user, load averages: 3.95 2.75 2.09
+72559 454.4 .venv/bin/python
+ 1232   2.8 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+94416   2.0 claude
+92963   0.5 claude
+94573   0.4 /opt/homebrew/bin/claude
+94174   0.4 claude
+== 10:11:49
+21:11  up 38 days, 12:27, 1 user, load averages: 5.20 3.32 2.35
+73080 548.2 .venv/bin/python
+17949   2.2 /usr/libexec/sysmond
+ 3006   0.8 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+86616   0.5 /opt/homebrew/bin/claude
+66608   0.4 bash
+93181   0.4 /opt/homebrew/bin/claude
+== 10:12:49
+21:12  up 38 days, 12:28, 1 user, load averages: 4.86 3.60 2.52
+73833 338.5 .venv/bin/python
+93779   2.0 claude
+17949   0.7 /usr/libexec/sysmond
+86616   0.7 /opt/homebrew/bin/claude
+94573   0.5 /opt/homebrew/bin/claude
+92963   0.2 claude
+== 10:13:49
+21:13  up 38 days, 12:29, 1 user, load averages: 6.92 4.33 2.86
+74042 437.8 .venv/bin/python
+86616   1.3 /opt/homebrew/bin/claude
+92963   1.0 claude
+17949   0.8 /usr/libexec/sysmond
+94573   0.4 /opt/homebrew/bin/claude
+94174   0.3 claude
+== 10:14:49
+21:14  up 38 days, 12:30, 1 user, load averages: 4.78 4.24 2.93
+74418 113.6 .venv/bin/python
+44873   3.2 /opt/homebrew/bin/claude
+93181   2.7 /opt/homebrew/bin/claude
+92963   1.3 claude
+27514   1.1 claude
+92293   0.9 /opt/homebrew/bin/claude
+== 10:15:49
+21:15  up 38 days, 12:31, 1 user, load averages: 5.77 4.54 3.12
+74418 135.6 .venv/bin/python
+93181   6.5 /opt/homebrew/bin/claude
+27514   5.6 claude
+17949   1.0 /usr/libexec/sysmond
+  951   0.7 /usr/libexec/pboard
+  995   0.7 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+== 10:16:49
+21:16  up 38 days, 12:32, 1 user, load averages: 5.58 4.67 3.27
+13690  85.2 /usr/libexec/PerfPowerServices
+74418  75.0 .venv/bin/python
+  625  27.8 /usr/libexec/runningboardd
+27514   2.2 claude
+    1   2.1 /sbin/launchd
+  693   1.7 /usr/libexec/symptomsd
+== 10:17:50
+21:17  up 38 days, 12:33, 1 user, load averages: 4.64 4.58 3.33
+74418  93.9 .venv/bin/python
+27514   2.9 claude
+93341   2.5 claude
+86616   1.5 /opt/homebrew/bin/claude
+93779   1.2 claude
+  596   0.8 /usr/libexec/locationd
+== 10:18:50
+21:18  up 38 days, 12:34, 1 user, load averages: 4.71 4.63 3.43
+74418  85.2 .venv/bin/python
+93181   7.0 /opt/homebrew/bin/claude
+94416   2.5 claude
+ 3006   2.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+  576   2.4 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+19342   2.3 /usr/libexec/routined
+== 10:19:50
+21:19  up 38 days, 12:35, 1 user, load averages: 4.63 4.58 3.49
+74418  38.2 .venv/bin/python
+16264  28.1 /System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/Versions/A/modelcatalogd
+  551  22.0 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+76969  19.5 /usr/libexec/mobileassetd
+  588   7.5 /usr/libexec/opendirectoryd
+17949   7.4 /usr/libexec/sysmond
+== 10:20:52
+21:20  up 38 days, 12:36, 1 user, load averages: 6.04 5.30 3.85
+74418 113.7 .venv/bin/python
+  551  33.4 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+    1  20.7 /sbin/launchd
+94829  11.9 /opt/homebrew/bin/claude
+  588   4.2 /usr/libexec/opendirectoryd
+93341   3.4 claude
+== 10:21:52
+21:21  up 38 days, 12:37, 1 user, load averages: 5.04 5.13 3.89
+74418  27.4 .venv/bin/python
+17949  13.8 /usr/libexec/sysmond
+    1  11.5 /sbin/launchd
+94829   6.5 /opt/homebrew/bin/claude
+ 3006   3.1 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92598   2.1 claude
+== 10:22:52
+21:22  up 38 days, 12:38, 1 user, load averages: 6.69 5.50 4.10
+78290  26.1 .venv/bin/python
+    1   4.3 /sbin/launchd
+ 3006   3.3 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92760   2.5 claude
+94174   1.7 claude
+17949   1.5 /usr/libexec/sysmond
+== 10:23:52
+21:23  up 38 days, 12:39, 1 user, load averages: 7.22 5.78 4.29
+79179 1157.5 .venv/bin/python
+94573   2.3 /opt/homebrew/bin/claude
+    1   1.9 /sbin/launchd
+92760   1.9 claude
+17949   1.5 /usr/libexec/sysmond
+44873   0.9 /opt/homebrew/bin/claude
+== 10:24:52
+21:24  up 38 days, 12:40, 1 user, load averages: 11.35 7.17 4.91
+79179 1143.8 .venv/bin/python
+92293  19.0 /opt/homebrew/bin/claude
+38873   5.2 claude
+  883   3.8 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+44873   2.4 /opt/homebrew/bin/claude
+ 3006   0.7 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+== 10:25:53
+21:25  up 38 days, 12:41, 1 user, load averages: 13.12 8.44 5.54
+79179 1088.6 .venv/bin/python
+  551  65.6 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  588   6.6 /usr/libexec/opendirectoryd
+38873   3.1 claude
+44873   1.2 /opt/homebrew/bin/claude
+17949   0.6 /usr/libexec/sysmond
+== 10:26:53
+21:26  up 38 days, 12:42, 1 user, load averages: 13.25 9.32 6.06
+79179 1156.2 .venv/bin/python
+17949   6.4 /usr/libexec/sysmond
+ 3006   1.0 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+66608   0.4 bash
+94416   0.4 claude
+66607   0.3 bash
+== 10:27:53
+21:27  up 38 days, 12:43, 1 user, load averages: 13.01 9.96 6.52
+79179 1178.0 .venv/bin/python
+94416   1.3 claude
+86616   0.8 /opt/homebrew/bin/claude
+ 3006   0.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+94174   0.3 claude
+27514   0.2 claude
+== 10:28:53
+21:28  up 38 days, 12:44, 1 user, load averages: 13.37 10.64 7.01
+79179 1169.3 .venv/bin/python
+38873   1.3 claude
+92598   0.8 claude
+94174   0.2 claude
+94573   0.2 /opt/homebrew/bin/claude
+94416   0.2 claude
+== 10:29:53
+21:29  up 38 days, 12:45, 1 user, load averages: 13.60 11.15 7.44
+79179 1150.5 .venv/bin/python
+94174   1.3 claude
+38873   0.9 claude
+93779   0.6 claude
+17949   0.4 /usr/libexec/sysmond
+ 3006   0.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+== 10:30:53
+21:30  up 38 days, 12:46, 1 user, load averages: 13.44 11.53 7.83
+79179 1163.7 .venv/bin/python
+92293   1.6 /opt/homebrew/bin/claude
+93779   1.5 claude
+94573   1.4 /opt/homebrew/bin/claude
+38873   0.5 claude
+27514   0.4 claude
+== 10:31:54
+21:31  up 38 days, 12:47, 1 user, load averages: 13.30 11.83 8.19
+79179 1166.5 .venv/bin/python
+17949   3.7 /usr/libexec/sysmond
+38873   1.6 claude
+94573   1.2 /opt/homebrew/bin/claude
+92293   1.0 /opt/homebrew/bin/claude
+ 3006   0.6 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+== 10:32:54
+21:32  up 38 days, 12:48, 1 user, load averages: 7.08 10.31 7.87
+84547 325.0 .venv/bin/python
+17949   1.5 /usr/libexec/sysmond
+94573   1.1 /opt/homebrew/bin/claude
+93779   0.9 claude
+92293   0.6 /opt/homebrew/bin/claude
+66608   0.3 bash
+== 10:33:54
+21:33  up 38 days, 12:49, 1 user, load averages: 8.85 10.14 7.97
+85632 1194.4 .venv/bin/python
+94573   0.9 /opt/homebrew/bin/claude
+92293   0.6 /opt/homebrew/bin/claude
+38873   0.4 claude
+93779   0.3 claude
+  972   0.2 /System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
+== 10:34:54
+21:34  up 38 days, 12:50, 1 user, load averages: 4.89 8.80 7.61
+85632 340.1 .venv/bin/python
+92293   4.6 /opt/homebrew/bin/claude
+38873   0.4 claude
+94416   0.3 claude
+92963   0.3 claude
+93779   0.3 claude
+== 10:35:54
+21:35  up 38 days, 12:51, 1 user, load averages: 7.11 8.56 7.59
+85632 548.2 .venv/bin/python
+  600   7.7 /usr/libexec/dasd
+  623   1.4 /usr/sbin/cfprefsd
+  546   0.2 /usr/libexec/logd
+92293   0.2 /opt/homebrew/bin/claude
+  586   0.1 /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/contextstored
+== 10:36:54
+21:36  up 38 days, 12:52, 1 user, load averages: 5.60 7.74 7.34
+85632 515.6 .venv/bin/python
+17949   3.4 /usr/libexec/sysmond
+92963   1.4 claude
+92293   0.6 /opt/homebrew/bin/claude
+ 3006   0.5 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+93181   0.1 /opt/homebrew/bin/claude
+== 10:37:54
+21:37  up 38 days, 12:53, 1 user, load averages: 8.69 8.06 7.48
+85632 1114.2 .venv/bin/python
+93341   1.8 claude
+93418   1.0 claude
+93779   0.9 claude
+92293   0.7 /opt/homebrew/bin/claude
+92963   0.5 claude
+== 10:38:55
+21:38  up 38 days, 12:54, 1 user, load averages: 11.47 8.98 7.86
+85632 1114.4 .venv/bin/python
+92963   1.1 claude
+94573   0.9 /opt/homebrew/bin/claude
+96919   0.6 claude
+ 3006   0.5 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92293   0.4 /opt/homebrew/bin/claude
+== 10:39:55
+21:39  up 38 days, 12:55, 1 user, load averages: 12.80 9.83 8.25
+85632 1098.8 .venv/bin/python
+92963   1.4 claude
+38873   0.7 claude
+93181   0.4 /opt/homebrew/bin/claude
+94573   0.4 /opt/homebrew/bin/claude
+92293   0.2 /opt/homebrew/bin/claude
+== 10:40:55
+21:40  up 38 days, 12:56, 1 user, load averages: 13.08 10.44 8.58
+85632 1024.3 .venv/bin/python
+17949   3.3 /usr/libexec/sysmond
+94174   1.8 claude
+94573   1.0 /opt/homebrew/bin/claude
+92963   1.0 claude
+92293   0.7 /opt/homebrew/bin/claude
+== 10:41:55
+21:41  up 38 days, 12:57, 1 user, load averages: 12.63 10.79 8.84
+85632 177.0 .venv/bin/python
+17949  13.9 /usr/libexec/sysmond
+ 3006   7.5 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+96919   2.3 claude
+94829   2.1 /opt/homebrew/bin/claude
+94573   0.6 /opt/homebrew/bin/claude
+== 10:42:55
+21:42  up 38 days, 12:58, 1 user, load averages: 13.26 11.25 9.14
+85632 1052.5 .venv/bin/python
+92963   4.2 claude
+96919   0.6 claude
+17949   0.5 /usr/libexec/sysmond
+94573   0.5 /opt/homebrew/bin/claude
+92760   0.3 claude
+== 10:43:56
+21:43  up 38 days, 12:59, 1 user, load averages: 12.52 11.38 9.33
+85632 1062.2 .venv/bin/python
+ 3006   0.9 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+96919   0.8 claude
+92963   0.6 claude
+94573   0.6 /opt/homebrew/bin/claude
+38873   0.6 claude
+== 10:44:56
+21:44  up 38 days, 13 hrs, 1 user, load averages: 11.90 11.46 9.50
+85632 1044.6 .venv/bin/python
+27514   2.2 claude
+78006   1.3 /usr/libexec/triald
+86616   1.1 /opt/homebrew/bin/claude
+92760   0.8 claude
+92293   0.3 /opt/homebrew/bin/claude
+== 10:45:56
+21:45  up 38 days, 13:01, 1 user, load averages: 11.96 11.66 9.72
+85632 1130.8 .venv/bin/python
+93418   3.4 claude
+27514   2.4 claude
+93341   0.7 claude
+ 3006   0.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+86616   0.4 /opt/homebrew/bin/claude
+== 10:46:56
+21:46  up 38 days, 13:02, 1 user, load averages: 13.95 12.27 10.07
+85632 1048.1 .venv/bin/python
+92963   1.5 claude
+44873   0.5 /opt/homebrew/bin/claude
+86616   0.4 /opt/homebrew/bin/claude
+92760   0.3 claude
+27514   0.1 claude
+== 10:47:56
+21:47  up 38 days, 13:03, 1 user, load averages: 13.38 12.36 10.25
+85632 1038.2 .venv/bin/python
+86616   2.6 /opt/homebrew/bin/claude
+17949   2.5 /usr/libexec/sysmond
+66608   0.6 bash
+94573   0.6 /opt/homebrew/bin/claude
+44873   0.4 /opt/homebrew/bin/claude
+== 10:48:56
+21:48  up 38 days, 13:04, 1 user, load averages: 12.36 12.24 10.35
+85632 1056.6 .venv/bin/python
+44873   0.4 /opt/homebrew/bin/claude
+86616   0.3 /opt/homebrew/bin/claude
+94573   0.3 /opt/homebrew/bin/claude
+96919   0.2 claude
+38873   0.1 claude
+== 10:49:56
+21:49  up 38 days, 13:05, 1 user, load averages: 9.86 11.66 10.27
+96140 1178.3 .venv/bin/python
+17949   1.5 /usr/libexec/sysmond
+44873   0.4 /opt/homebrew/bin/claude
+86616   0.3 /opt/homebrew/bin/claude
+93418   0.3 claude
+92963   0.3 claude
+== 10:50:57
+21:50  up 38 days, 13:06, 1 user, load averages: 6.76 10.64 9.99
+96140 174.5 .venv/bin/python
+ 3006   1.0 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+38873   1.0 claude
+86616   0.6 /opt/homebrew/bin/claude
+27514   0.6 claude
+  588   0.2 /usr/libexec/opendirectoryd
+== 10:51:57
+21:51  up 38 days, 13:07, 1 user, load averages: 4.29 9.20 9.49
+96140 174.6 .venv/bin/python
+17949   7.0 /usr/libexec/sysmond
+92453   1.3 /opt/homebrew/bin/claude
+44873   0.8 /opt/homebrew/bin/claude
+92963   0.6 claude
+66608   0.3 bash
+== 10:52:57
+21:52  up 38 days, 13:08, 1 user, load averages: 7.89 9.18 9.45
+96140 1056.0 .venv/bin/python
+93181   1.2 /opt/homebrew/bin/claude
+94416   0.3 claude
+94174   0.2 claude
+66607   0.2 bash
+92293   0.1 /opt/homebrew/bin/claude
+== 10:53:57
+21:53  up 38 days, 13:09, 1 user, load averages: 11.24 9.94 9.72
+96140 1079.5 .venv/bin/python
+92760   0.7 claude
+93779   0.4 claude
+94416   0.2 claude
+94174   0.2 claude
+38873   0.1 claude
+== 10:54:57
+21:54  up 38 days, 13:10, 1 user, load averages: 11.90 10.39 9.90
+96140 1036.6 .venv/bin/python
+17949   4.7 /usr/libexec/sysmond
+93779   0.6 claude
+92293   0.5 /opt/homebrew/bin/claude
+78052   0.4 /usr/libexec/taskgated
+79365   0.4 bash
+== 10:55:58
+21:55  up 38 days, 13:11, 1 user, load averages: 12.02 10.70 10.05
+96140 1092.6 .venv/bin/python
+94573   2.4 /opt/homebrew/bin/claude
+93341   2.3 claude
+86616   2.2 /opt/homebrew/bin/claude
+92760   0.6 claude
+93779   0.3 claude
+== 10:56:58
+21:56  up 38 days, 13:12, 1 user, load averages: 12.12 10.91 10.17
+96140 1067.1 .venv/bin/python
+17949   9.1 /usr/libexec/sysmond
+93779   2.0 claude
+ 3006   1.0 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+66608   0.6 bash
+86616   0.4 /opt/homebrew/bin/claude
+== 10:57:58
+21:57  up 38 days, 13:13, 1 user, load averages: 11.92 11.09 10.29
+96140 100.0 .venv/bin/python
+17949   1.5 /usr/libexec/sysmond
+79365   0.4 bash
+94573   0.2 /opt/homebrew/bin/claude
+  588   0.1 /usr/libexec/opendirectoryd
+ 3006   0.1 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+== 10:58:58
+21:58  up 38 days, 13:14, 1 user, load averages: 9.07 10.61 10.17
+ 2400 219.0 .venv/bin/python
+17949   0.3 /usr/libexec/sysmond
+92293   0.2 /opt/homebrew/bin/claude
+93779   0.2 claude
+ 3006   0.2 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92963   0.1 claude
+== 10:59:58
+21:59  up 38 days, 13:15, 1 user, load averages: 5.58 9.34 9.73
+ 3041 514.4 .venv/bin/python
+94573   0.7 /opt/homebrew/bin/claude
+92293   0.7 /opt/homebrew/bin/claude
+ 3006   0.7 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+17949   0.7 /usr/libexec/sysmond
+93779   0.3 claude
+== 11:00:58
+22:00  up 38 days, 13:16, 1 user, load averages: 4.16 8.19 9.26
+ 4054 152.1 .venv/bin/python
+92293   4.9 /opt/homebrew/bin/claude
+ 3006   0.8 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+17949   0.6 /usr/libexec/sysmond
+93779   0.4 claude
+66608   0.3 bash
+== 11:01:59
+22:01  up 38 days, 13:17, 1 user, load averages: 2.75 7.04 8.76
+ 4656 100.0 .venv/bin/python
+86616   2.2 /opt/homebrew/bin/claude
+ 3006   1.2 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+17949   0.9 /usr/libexec/sysmond
+94573   0.2 /opt/homebrew/bin/claude
+93181   0.1 /opt/homebrew/bin/claude
+== 11:02:59
+22:02  up 38 days, 13:18, 1 user, load averages: 1.98 6.02 8.26
+ 4656 100.0 .venv/bin/python
+78006  12.9 /usr/libexec/triald
+  600   5.1 /usr/libexec/dasd
+17949   0.8 /usr/libexec/sysmond
+  937   0.2 /usr/libexec/UserEventAgent
+94573   0.2 /opt/homebrew/bin/claude
+== 11:03:59
+22:03  up 38 days, 13:19, 1 user, load averages: 2.72 5.48 7.91
+ 6191 265.3 .venv/bin/python
+94573   0.6 /opt/homebrew/bin/claude
+ 3006   0.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92453   0.2 /opt/homebrew/bin/claude
+93181   0.1 /opt/homebrew/bin/claude
+38873   0.1 claude
+== 11:04:59
+22:04  up 38 days, 13:20, 1 user, load averages: 2.37 4.88 7.51
+ 6835 100.0 .venv/bin/python
+38873   1.5 claude
+ 3006   1.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+17949   0.5 /usr/libexec/sysmond
+92598   0.3 claude
+94573   0.2 /opt/homebrew/bin/claude
+== 11:05:59
+22:05  up 38 days, 13:21, 1 user, load averages: 2.53 4.56 7.22
+ 7985 150.4 .venv/bin/python
+94573   2.5 /opt/homebrew/bin/claude
+94416   0.4 claude
+96919   0.2 claude
+ 1232   0.1 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+92293   0.1 /opt/homebrew/bin/claude
+== 11:06:59
+22:06  up 38 days, 13:22, 1 user, load averages: 2.79 4.35 6.96
+ 8168  99.9 .venv/bin/python
+ 3006   0.7 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+94573   0.1 /opt/homebrew/bin/claude
+27514   0.1 claude
+ 8458   0.0 sleep
+ 8336   0.0 sleep
+== 11:07:59
+22:07  up 38 days, 13:23, 1 user, load averages: 1.81 3.77 6.57
+ 9021 100.0 .venv/bin/python
+92760   1.5 claude
+ 3006   0.8 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+38873   0.3 claude
+66607   0.1 bash
+92963   0.1 claude
+== 11:08:59
+22:08  up 38 days, 13:24, 1 user, load averages: 2.50 3.55 6.29
+ 9735 449.1 .venv/bin/python
+94416   3.6 claude
+94174   0.9 claude
+94573   0.7 /opt/homebrew/bin/claude
+93181   0.2 /opt/homebrew/bin/claude
+ 3006   0.2 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+== 11:10:00
+22:10  up 38 days, 13:25, 1 user, load averages: 3.57 3.72 6.17
+10611 548.0 .venv/bin/python
+  624   3.7 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   0.7 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+17949   0.5 /usr/libexec/sysmond
+44873   0.3 /opt/homebrew/bin/claude
+ 3006   0.3 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+== 11:11:00
+22:11  up 38 days, 13:26, 1 user, load averages: 4.28 3.90 6.07
+10611 545.8 .venv/bin/python
+  624   2.9 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   1.3 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+17949   0.7 /usr/libexec/sysmond
+44873   0.4 /opt/homebrew/bin/claude
+86616   0.4 /opt/homebrew/bin/claude
+== 11:12:00
+22:12  up 38 days, 13:27, 1 user, load averages: 5.97 4.38 6.09
+12127 358.8 .venv/bin/python
+17949  11.5 /usr/libexec/sysmond
+ 3006   4.6 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+  624   4.3 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+92453   3.6 /opt/homebrew/bin/claude
+  620   2.2 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+== 11:13:00
+22:13  up 38 days, 13:28, 1 user, load averages: 8.44 5.29 6.31
+12906 940.5 .venv/bin/python
+  624   4.2 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+44873   3.0 /opt/homebrew/bin/claude
+  620   2.6 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+94573   1.0 /opt/homebrew/bin/claude
+ 3006   0.6 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+== 11:14:00
+22:14  up 38 days, 13:29, 1 user, load averages: 9.73 6.10 6.54
+13429 1168.2 .venv/bin/python
+  624   3.1 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   2.2 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+94174   0.5 claude
+94416   0.3 claude
+86616   0.3 /opt/homebrew/bin/claude
+== 11:15:00
+22:15  up 38 days, 13:30, 1 user, load averages: 11.98 7.40 6.99
+13429 1174.6 .venv/bin/python
+  624   2.8 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   2.2 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+96919   1.7 claude
+17949   1.0 /usr/libexec/sysmond
+94174   0.5 claude
+== 11:16:01
+22:16  up 38 days, 13:31, 1 user, load averages: 12.40 8.35 7.37
+13429 1168.6 .venv/bin/python
+  624   2.8 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   2.3 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+ 3006   0.7 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+94174   0.5 claude
+94416   0.4 claude
+== 11:17:01
+22:17  up 38 days, 13:32, 1 user, load averages: 13.16 9.32 7.80
+13429 1181.1 .venv/bin/python
+  624   2.9 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   2.2 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+93779   1.5 claude
+44873   1.1 /opt/homebrew/bin/claude
+94416   0.4 claude
+== 11:18:01
+22:18  up 38 days, 13:33, 1 user, load averages: 12.89 9.94 8.13
+13429 1159.1 .venv/bin/python
+17949   3.1 /usr/libexec/sysmond
+  624   2.8 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   2.5 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+93779   0.9 claude
+66608   0.6 bash
+== 11:19:01
+22:19  up 38 days, 13:34, 1 user, load averages: 12.62 10.40 8.43
+13429 1163.3 .venv/bin/python
+38873   3.9 claude
+  624   2.8 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   2.3 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  600   2.1 /usr/libexec/dasd
+92293   1.8 /opt/homebrew/bin/claude
+== 11:20:01
+22:20  up 38 days, 13:35, 1 user, load averages: 13.01 10.93 8.76
+13429 1124.1 .venv/bin/python
+92598   4.4 claude
+  624   3.7 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   3.0 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+38873   2.5 claude
+17949   2.2 /usr/libexec/sysmond
+== 11:21:02
+22:21  up 38 days, 13:36, 1 user, load averages: 12.26 11.12 8.98
+13429 1172.8 .venv/bin/python
+  624   2.6 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   1.7 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+86616   0.6 /opt/homebrew/bin/claude
+93181   0.4 /opt/homebrew/bin/claude
+44873   0.4 /opt/homebrew/bin/claude
+== 11:22:02
+22:22  up 38 days, 13:37, 1 user, load averages: 9.04 10.62 8.95
+18815 346.2 .venv/bin/python
+  624   2.8 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   2.1 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  600   1.7 /usr/libexec/dasd
+92293   1.0 /opt/homebrew/bin/claude
+  623   0.7 /usr/sbin/cfprefsd
+== 11:23:02
+22:23  up 38 days, 13:38, 1 user, load averages: 5.27 9.18 8.52
+18815 239.7 .venv/bin/python
+ 3006   1.6 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+  624   1.4 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   1.1 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+92963   0.3 claude
+93779   0.2 claude
+== 11:24:02
+22:24  up 38 days, 13:39, 1 user, load averages: 5.58 8.69 8.38
+19910 284.6 .venv/bin/python
+96919   1.2 claude
+  624   0.8 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  620   0.5 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+92293   0.5 /opt/homebrew/bin/claude
+92963   0.2 claude
+== 11:25:02
+22:25  up 38 days, 13:40, 1 user, load averages: 4.69 7.76 8.05
+19910 621.7 .venv/bin/python
+  676   0.9 /usr/sbin/mDNSResponder
+  690   0.8 /usr/libexec/airportd
+94416   0.6 claude
+94573   0.3 /opt/homebrew/bin/claude
+  811   0.3 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha
+== 11:26:02
+22:26  up 38 days, 13:41, 1 user, load averages: 6.19 7.60 7.97
+19910 607.6 .venv/bin/python
+ 3006   0.7 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+96919   0.6 claude
+44873   0.4 /opt/homebrew/bin/claude
+92453   0.4 /opt/homebrew/bin/claude
+92963   0.2 claude
+== 11:27:03
+22:27  up 38 days, 13:42, 1 user, load averages: 7.40 7.61 7.94
+19910 1086.5 .venv/bin/python
+17949   4.4 /usr/libexec/sysmond
+93341   1.6 claude
+ 3006   1.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92293   0.5 /opt/homebrew/bin/claude
+66607   0.4 bash
+== 11:28:03
+22:28  up 38 days, 13:43, 1 user, load averages: 12.06 8.92 8.41
+19910 1130.6 .venv/bin/python
+17949   0.8 /usr/libexec/sysmond
+94573   0.4 /opt/homebrew/bin/claude
+94829   0.3 /opt/homebrew/bin/claude
+92453   0.2 /opt/homebrew/bin/claude
+38873   0.1 claude
+== 11:29:03
+22:29  up 38 days, 13:44, 1 user, load averages: 12.83 9.71 8.73
+19910 1110.3 .venv/bin/python
+93418   3.3 claude
+92963   1.0 claude
+94573   0.5 /opt/homebrew/bin/claude
+38873   0.4 claude
+44873   0.3 /opt/homebrew/bin/claude
+== 11:30:03
+22:30  up 38 days, 13:45, 1 user, load averages: 12.98 10.29 9.02
+19910 1113.3 .venv/bin/python
+17949   2.9 /usr/libexec/sysmond
+94573   0.7 /opt/homebrew/bin/claude
+ 3006   0.3 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+96919   0.3 claude
+92963   0.2 claude
+== 11:31:03
+22:31  up 38 days, 13:46, 1 user, load averages: 13.30 10.90 9.33
+19910 1061.6 .venv/bin/python
+38873   8.5 claude
+44873   0.5 /opt/homebrew/bin/claude
+94573   0.4 /opt/homebrew/bin/claude
+96919   0.3 claude
+27514   0.1 claude
+== 11:32:03
+22:32  up 38 days, 13:47, 1 user, load averages: 12.99 11.24 9.56
+19910 1047.9 .venv/bin/python
+17949   5.9 /usr/libexec/sysmond
+ 3006   1.3 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+93779   1.2 claude
+92760   0.7 claude
+44873   0.7 /opt/homebrew/bin/claude
+== 11:33:04
+22:33  up 38 days, 13:48, 1 user, load averages: 12.26 11.39 9.73
+19910 1108.9 .venv/bin/python
+94573   2.1 /opt/homebrew/bin/claude
+27514   1.5 claude
+44873   0.8 /opt/homebrew/bin/claude
+17949   0.5 /usr/libexec/sysmond
+86616   0.3 /opt/homebrew/bin/claude
+== 11:34:04
+22:34  up 38 days, 13:49, 1 user, load averages: 14.22 12.11 10.11
+19910 1071.1 .venv/bin/python
+17949   2.4 /usr/libexec/sysmond
+94573   2.0 /opt/homebrew/bin/claude
+44873   0.9 /opt/homebrew/bin/claude
+86616   0.5 /opt/homebrew/bin/claude
+94416   0.4 claude
+== 11:35:04
+22:35  up 38 days, 13:50, 1 user, load averages: 12.96 12.06 10.22
+19910 1132.6 .venv/bin/python
+92760   1.4 claude
+ 3006   1.0 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+44873   0.5 /opt/homebrew/bin/claude
+86616   0.4 /opt/homebrew/bin/claude
+93418   0.3 claude
+== 11:36:04
+22:36  up 38 days, 13:51, 1 user, load averages: 12.46 12.04 10.34
+19910 1085.9 .venv/bin/python
+92760  18.2 claude
+44873   1.6 /opt/homebrew/bin/claude
+94174   1.0 claude
+94416   0.5 claude
+17949   0.3 /usr/libexec/sysmond
+== 11:37:04
+22:37  up 38 days, 13:52, 1 user, load averages: 12.79 12.26 10.54
+19910 1078.1 .venv/bin/python
+44873   2.6 /opt/homebrew/bin/claude
+17949   2.1 /usr/libexec/sysmond
+94829   1.9 /opt/homebrew/bin/claude
+93341   1.7 claude
+94416   1.4 claude
+== 11:38:04
+22:38  up 38 days, 13:53, 1 user, load averages: 11.42 12.11 10.61
+19910  99.1 .venv/bin/python
+92453  13.4 /opt/homebrew/bin/claude
+17949   1.0 /usr/libexec/sysmond
+  546   0.4 /usr/libexec/logd
+66608   0.3 bash
+  676   0.3 /usr/sbin/mDNSResponder
+== 11:39:04
+22:39  up 38 days, 13:54, 1 user, load averages: 12.82 12.45 10.84
+19910 1045.1 .venv/bin/python
+44873   0.9 /opt/homebrew/bin/claude
+96919   0.7 claude
+92963   0.6 claude
+94174   0.5 claude
+94416   0.5 claude
+== 11:40:04
+22:40  up 38 days, 13:55, 1 user, load averages: 10.67 11.81 10.70
+30428 215.8 .venv/bin/python
+17949   4.2 /usr/libexec/sysmond
+ 3006   2.3 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+94174   0.7 claude
+94573   0.5 /opt/homebrew/bin/claude
+94416   0.5 claude
+== 11:41:05
+22:41  up 38 days, 13:56, 1 user, load averages: 5.73 10.21 10.18
+30428 174.5 .venv/bin/python
+17949   1.6 /usr/libexec/sysmond
+ 3006   0.5 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+  935   0.4 /usr/libexec/secd
+  972   0.3 /System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
+66607   0.2 bash
+== 11:42:05
+22:42  up 38 days, 13:57, 1 user, load averages: 3.94 8.88 9.68
+30428 100.0 .venv/bin/python
+17949   2.7 /usr/libexec/sysmond
+94416   0.9 claude
+79365   0.4 bash
+93779   0.3 claude
+38873   0.3 claude
+== 11:43:05
+22:43  up 38 days, 13:58, 1 user, load averages: 9.72 9.63 9.91
+30428 1042.3 .venv/bin/python
+44873   2.7 /opt/homebrew/bin/claude
+94829   1.9 /opt/homebrew/bin/claude
+93341   1.6 claude
+93779   1.5 claude
+ 3006   1.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+== 11:44:05
+22:44  up 38 days, 13:59, 1 user, load averages: 11.92 10.25 10.11
+30428 1049.0 .venv/bin/python
+27514   5.1 claude
+94829   3.9 /opt/homebrew/bin/claude
+92963   3.5 claude
+93779   1.6 claude
+92293   1.4 /opt/homebrew/bin/claude
+== 11:45:05
+22:45  up 38 days, 14 hrs, 1 user, load averages: 12.17 10.71 10.30
+30428 100.0 .venv/bin/python
+93779   1.7 claude
+ 3006   1.5 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+94416   0.5 claude
+94573   0.3 /opt/homebrew/bin/claude
+38873   0.1 claude
+== 11:46:05
+22:46  up 38 days, 14:01, 1 user, load averages: 12.72 11.14 10.49
+30428 1033.3 .venv/bin/python
+93779   8.7 claude
+17949   3.9 /usr/libexec/sysmond
+94573   1.2 /opt/homebrew/bin/claude
+44873   0.8 /opt/homebrew/bin/claude
+92760   0.8 claude
+== 11:47:06
+22:47  up 38 days, 14:02, 1 user, load averages: 11.75 11.17 10.54
+30428 1069.1 .venv/bin/python
+93779   0.6 claude
+92963   0.3 claude
+66607   0.2 bash
+17949   0.2 /usr/libexec/sysmond
+93418   0.1 claude
+== 11:48:06
+22:48  up 38 days, 14:03, 1 user, load averages: 12.90 11.61 10.75
+30428 1108.7 .venv/bin/python
+ 3006   0.9 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+94174   0.8 claude
+92293   0.5 /opt/homebrew/bin/claude
+93779   0.2 claude
+86616   0.2 /opt/homebrew/bin/claude
+== 11:49:06
+22:49  up 38 days, 14:04, 1 user, load averages: 7.87 10.33 10.32
+36621 919.1 .venv/bin/python
+93779   0.7 claude
+94174   0.4 claude
+92963   0.4 claude
+92293   0.3 /opt/homebrew/bin/claude
+17949   0.2 /usr/libexec/sysmond
+== 11:50:06
+22:50  up 38 days, 14:05, 1 user, load averages: 4.81 8.99 9.82
+37428 204.0 .venv/bin/python
+92293   1.5 /opt/homebrew/bin/claude
+17949   1.0 /usr/libexec/sysmond
+93418   0.4 claude
+  676   0.3 /usr/sbin/mDNSResponder
+93779   0.3 claude
+== 11:51:06
+22:51  up 38 days, 14:06, 1 user, load averages: 2.97 7.78 9.32
+37919 100.0 .venv/bin/python
+93418   1.8 claude
+38873   0.9 claude
+17949   0.2 /usr/libexec/sysmond
+ 3006   0.2 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+37275   0.0 sleep
+== 11:52:06
+22:52  up 38 days, 14:07, 1 user, load averages: 1.93 6.60 8.77
+38440 100.0 .venv/bin/python
+92598   0.7 claude
+ 3006   0.7 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+17949   0.4 /usr/libexec/sysmond
+92760   0.3 claude
+38379   0.0 sleep
+== 11:53:06
+22:53  up 38 days, 14:08, 1 user, load averages: 1.45 5.61 8.25
+39553  22.1 .venv/bin/python
+92293   1.3 /opt/homebrew/bin/claude
+17949   0.6 /usr/libexec/sysmond
+ 3006   0.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+66619   0.3 bash
+  701   0.3 /usr/libexec/syspolicyd
+== 11:54:07
+22:54  up 38 days, 14:09, 1 user, load averages: 3.17 5.42 8.00
+40540 300.4 .venv/bin/python
+17949   0.9 /usr/libexec/sysmond
+92453   0.7 /opt/homebrew/bin/claude
+40621   0.6 /System/Library/PrivateFrameworks/PhotoAnalysis.framework/Versions/A/Support/photoanalysisd
+ 3006   0.5 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+93779   0.3 claude
+== 11:55:07
+22:55  up 38 days, 14:10, 1 user, load averages: 3.79 5.15 7.72
+41315  99.1 .venv/bin/python
+17949   4.7 /usr/libexec/sysmond
+ 3006   1.5 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92293   1.0 /opt/homebrew/bin/claude
+86616   1.0 /opt/homebrew/bin/claude
+94573   0.3 /opt/homebrew/bin/claude
+== 11:56:07
+22:56  up 38 days, 14:11, 1 user, load averages: 3.77 4.86 7.43
+41886 100.0 .venv/bin/python
+ 3006   2.2 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+  600   1.1 /usr/libexec/dasd
+92963   0.4 claude
+94573   0.3 /opt/homebrew/bin/claude
+78217   0.2 /System/Library/PrivateFrameworks/IntelligenceFlowRuntime.framework/Versions/A/intelligenceflowd
+== 11:57:07
+22:57  up 38 days, 14:12, 1 user, load averages: 2.88 4.36 7.07
+42758 100.0 .venv/bin/python
+92293   0.6 /opt/homebrew/bin/claude
+93341   0.4 claude
+44873   0.2 /opt/homebrew/bin/claude
+92963   0.1 claude
+94573   0.1 /opt/homebrew/bin/claude
+== 11:58:07
+22:58  up 38 days, 14:13, 1 user, load averages: 2.13 3.86 6.69
+43456 469.2 .venv/bin/python
+44873   0.4 /opt/homebrew/bin/claude
+96919   0.4 claude
+94573   0.4 /opt/homebrew/bin/claude
+92598   0.3 claude
+27514   0.3 claude
+== 11:59:07
+22:59  up 38 days, 14:14, 1 user, load averages: 3.56 3.97 6.54
+43456 447.6 .venv/bin/python
+27514   1.1 claude
+44873   0.2 /opt/homebrew/bin/claude
+96919   0.2 claude
+92760   0.1 claude
+94573   0.1 /opt/homebrew/bin/claude
+== 12:00:07
+23:00  up 38 days, 14:15, 1 user, load averages: 5.52 4.41 6.52
+44318 547.7 .venv/bin/python
+86616   1.0 /opt/homebrew/bin/claude
+92293   0.7 /opt/homebrew/bin/claude
+27514   0.7 claude
+96919   0.5 claude
+17949   0.5 /usr/libexec/sysmond
+== 12:01:08
+23:01  up 38 days, 14:16, 1 user, load averages: 6.06 4.74 6.50
+45444 353.4 .venv/bin/python
+    1   4.4 /sbin/launchd
+  625   3.3 /usr/libexec/runningboardd
+  600   3.2 /usr/libexec/dasd
+13690   2.4 /usr/libexec/PerfPowerServices
+  623   1.9 /usr/sbin/cfprefsd
+== 12:02:08
+23:02  up 38 days, 14:17, 1 user, load averages: 6.41 4.99 6.47
+45814 476.8 .venv/bin/python
+17949   3.2 /usr/libexec/sysmond
+ 3006   1.2 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92598   0.6 claude
+92760   0.5 claude
+92293   0.4 /opt/homebrew/bin/claude
+== 12:03:08
+23:03  up 38 days, 14:18, 1 user, load averages: 7.97 5.71 6.64
+47122 1168.5 .venv/bin/python
+17949   1.3 /usr/libexec/sysmond
+44873   0.7 /opt/homebrew/bin/claude
+47318   0.6 ps
+ 3006   0.5 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+66607   0.4 bash
+== 12:04:08
+23:04  up 38 days, 14:19, 1 user, load averages: 11.36 7.04 7.06
+47122 1174.5 .venv/bin/python
+96919   5.9 claude
+86616   1.4 /opt/homebrew/bin/claude
+27514   0.9 claude
+93779   0.3 claude
+92760   0.3 claude
+== 12:05:08
+23:05  up 38 days, 14:20, 1 user, load averages: 11.73 7.95 7.40
+47122 1174.8 .venv/bin/python
+93341   1.0 claude
+27514   0.8 claude
+17949   0.6 /usr/libexec/sysmond
+94416   0.5 claude
+94174   0.5 claude
+== 12:06:08
+23:06  up 38 days, 14:21, 1 user, load averages: 13.08 9.06 7.86
+47122 1151.1 .venv/bin/python
+92598   6.9 claude
+17949   3.2 /usr/libexec/sysmond
+94573   2.9 /opt/homebrew/bin/claude
+ 3006   0.8 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+66608   0.4 bash
+== 12:07:09
+23:07  up 38 days, 14:22, 1 user, load averages: 12.74 9.70 8.18
+47122 1159.8 .venv/bin/python
+92293   7.3 /opt/homebrew/bin/claude
+17949   1.3 /usr/libexec/sysmond
+94174   0.5 claude
+94416   0.5 claude
+86616   0.4 /opt/homebrew/bin/claude
+== 12:08:09
+23:08  up 38 days, 14:23, 1 user, load averages: 12.99 10.35 8.52
+47122 1166.8 .venv/bin/python
+94174   0.7 claude
+93779   0.5 claude
+17949   0.3 /usr/libexec/sysmond
+94573   0.2 /opt/homebrew/bin/claude
+94416   0.2 claude
+== 12:09:09
+23:09  up 38 days, 14:24, 1 user, load averages: 12.64 10.70 8.78
+47122 1168.7 .venv/bin/python
+94573   2.0 /opt/homebrew/bin/claude
+17949   1.0 /usr/libexec/sysmond
+ 3006   0.7 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+  676   0.6 /usr/sbin/mDNSResponder
+  690   0.5 /usr/libexec/airportd
+== 12:10:09
+23:10  up 38 days, 14:25, 1 user, load averages: 11.62 10.74 8.92
+47122 1174.7 .venv/bin/python
+86616   2.1 /opt/homebrew/bin/claude
+93341   0.7 claude
+92598   0.5 claude
+93779   0.5 claude
+ 3006   0.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+== 12:11:09
+23:11  up 38 days, 14:26, 1 user, load averages: 11.13 10.87 9.10
+52342 348.9 .venv/bin/python
+17949   0.6 /usr/libexec/sysmond
+94416   0.4 claude
+92598   0.3 claude
+93779   0.1 claude
+86616   0.1 /opt/homebrew/bin/claude
+== 12:12:09
+23:12  up 38 days, 14:27, 1 user, load averages: 6.33 9.57 8.73
+52342 310.8 .venv/bin/python
+93779   2.7 claude
+17949   1.5 /usr/libexec/sysmond
+94416   0.4 claude
+93418   0.4 claude
+66608   0.3 bash
+== 12:13:10
+23:13  up 38 days, 14:28, 1 user, load averages: 7.66 9.27 8.67
+53436 315.6 .venv/bin/python
+ 3006   1.2 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+93341   0.9 claude
+38873   0.9 claude
+93779   0.7 claude
+93418   0.2 claude
+== 12:14:10
+23:14  up 38 days, 14:29, 1 user, load averages: 5.26 8.30 8.34
+53436 478.9 .venv/bin/python
+17949   4.2 /usr/libexec/sysmond
+ 3006   1.2 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92453   0.4 /opt/homebrew/bin/claude
+93779   0.2 claude
+93181   0.1 /opt/homebrew/bin/claude
+== 12:15:10
+23:15  up 38 days, 14:30, 1 user, load averages: 6.83 8.09 8.25
+53436 584.8 .venv/bin/python
+17949   1.0 /usr/libexec/sysmond
+92453   0.4 /opt/homebrew/bin/claude
+66608   0.3 bash
+93779   0.2 claude
+94416   0.2 claude
+== 12:16:10
+23:16  up 38 days, 14:31, 1 user, load averages: 5.08 7.42 7.99
+53436 578.1 .venv/bin/python
+94174   3.9 claude
+92293   1.7 /opt/homebrew/bin/claude
+94573   0.6 /opt/homebrew/bin/claude
+94829   0.5 /opt/homebrew/bin/claude
+ 3006   0.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+== 12:17:10
+23:17  up 38 days, 14:32, 1 user, load averages: 10.02 8.34 8.29
+53436 1058.8 .venv/bin/python
+94829   5.0 /opt/homebrew/bin/claude
+94174   2.5 claude
+92963   2.2 claude
+92293   1.4 /opt/homebrew/bin/claude
+92598   1.1 claude
+== 12:18:10
+23:18  up 38 days, 14:33, 1 user, load averages: 11.83 9.20 8.61
+53436 1110.6 .venv/bin/python
+ 3006   1.0 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92293   0.9 /opt/homebrew/bin/claude
+94573   0.3 /opt/homebrew/bin/claude
+92963   0.1 claude
+92453   0.1 /opt/homebrew/bin/claude
+== 12:19:11
+23:19  up 38 days, 14:34, 1 user, load averages: 12.14 9.76 8.86
+53436 1115.1 .venv/bin/python
+17949   5.7 /usr/libexec/sysmond
+38873   2.5 claude
+94174   1.6 claude
+ 3006   0.9 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92293   0.8 /opt/homebrew/bin/claude
+== 12:20:11
+23:20  up 38 days, 14:35, 1 user, load averages: 13.21 10.53 9.21
+53436 1055.4 .venv/bin/python
+27514   4.0 claude
+17949   3.9 /usr/libexec/sysmond
+92293   2.0 /opt/homebrew/bin/claude
+ 3006   0.6 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92963   0.2 claude
+== 12:21:11
+23:21  up 38 days, 14:36, 1 user, load averages: 11.78 10.71 9.37
+53436 1099.1 .venv/bin/python
+93341   2.0 claude
+92963   2.0 claude
+17949   1.3 /usr/libexec/sysmond
+94573   0.5 /opt/homebrew/bin/claude
+44873   0.4 /opt/homebrew/bin/claude
+== 12:22:11
+23:22  up 38 days, 14:37, 1 user, load averages: 12.67 11.17 9.63
+53436 1108.3 .venv/bin/python
+93779   4.5 claude
+92293   0.7 /opt/homebrew/bin/claude
+94573   0.7 /opt/homebrew/bin/claude
+27514   0.6 claude
+44873   0.4 /opt/homebrew/bin/claude
+== 12:23:11
+23:23  up 38 days, 14:38, 1 user, load averages: 12.61 11.36 9.80
+53436 1081.1 .venv/bin/python
+17949   4.3 /usr/libexec/sysmond
+96919   4.2 claude
+94573   0.4 /opt/homebrew/bin/claude
+44873   0.3 /opt/homebrew/bin/claude
+79365   0.3 bash
+== 12:24:11
+23:24  up 38 days, 14:39, 1 user, load averages: 12.25 11.48 9.95
+53436 1108.9 .venv/bin/python
+17949   4.9 /usr/libexec/sysmond
+ 3006   1.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92963   1.0 claude
+86616   0.4 /opt/homebrew/bin/claude
+94573   0.4 /opt/homebrew/bin/claude
+== 12:25:12
+23:25  up 38 days, 14:40, 1 user, load averages: 11.71 11.48 10.06
+53436 1066.8 .venv/bin/python
+86616   1.9 /opt/homebrew/bin/claude
+94416   1.3 claude
+92963   0.9 claude
+93779   0.4 claude
+44873   0.3 /opt/homebrew/bin/claude
+== 12:26:12
+23:26  up 38 days, 14:41, 1 user, load averages: 11.72 11.62 10.21
+53436 106.6 .venv/bin/python
+92760   1.5 claude
+17949   1.0 /usr/libexec/sysmond
+93341   0.7 claude
+92963   0.3 claude
+79365   0.3 bash
+== 12:27:12
+23:27  up 38 days, 14:42, 1 user, load averages: 15.07 12.41 10.59
+53436 1073.8 .venv/bin/python
+ 3006   0.9 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92963   0.7 claude
+94416   0.7 claude
+92293   0.2 /opt/homebrew/bin/claude
+94174   0.2 claude
+== 12:28:12
+23:28  up 38 days, 14:43, 1 user, load averages: 14.14 12.69 10.82
+53436 1037.1 .venv/bin/python
+17949   1.5 /usr/libexec/sysmond
+92598   0.7 claude
+92963   0.5 claude
+94416   0.5 claude
+66607   0.4 bash
+== 12:29:12
+23:29  up 38 days, 14:44, 1 user, load averages: 10.68 12.02 10.70
+63905 1188.3 .venv/bin/python
+94416   3.3 claude
+17949   1.4 /usr/libexec/sysmond
+94573   0.8 /opt/homebrew/bin/claude
+96919   0.2 claude
+38873   0.2 claude
+== 12:30:13
+23:30  up 38 days, 14:45, 1 user, load averages: 6.97 10.86 10.36
+63905 176.0 .venv/bin/python
+92293   5.0 /opt/homebrew/bin/claude
+17949   2.2 /usr/libexec/sysmond
+93779   1.0 claude
+79365   0.5 bash
+94573   0.3 /opt/homebrew/bin/claude
+== 12:31:13
+23:31  up 38 days, 14:46, 1 user, load averages: 4.67 9.50 9.89
+63905 189.2 .venv/bin/python
+94416   1.9 claude
+ 3006   0.4 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+94573   0.3 /opt/homebrew/bin/claude
+13690   0.3 /usr/libexec/PerfPowerServices
+94174   0.2 claude
+== 12:32:13
+23:32  up 38 days, 14:47, 1 user, load averages: 8.37 9.53 9.86
+63905 1109.6 .venv/bin/python
+93779   2.8 claude
+94829   1.8 /opt/homebrew/bin/claude
+94174   0.6 claude
+93418   0.2 claude
+92598   0.1 claude
+== 12:33:13
+23:33  up 38 days, 14:48, 1 user, load averages: 11.49 10.24 10.10
+63905 1040.5 .venv/bin/python
+17949   2.1 /usr/libexec/sysmond
+93181   0.4 /opt/homebrew/bin/claude
+66608   0.4 bash
+66607   0.4 bash
+92963   0.1 claude
+== 12:34:13
+23:34  up 38 days, 14:49, 1 user, load averages: 11.82 10.57 10.23
+63905 1147.3 .venv/bin/python
+17949   0.3 /usr/libexec/sysmond
+92453   0.2 /opt/homebrew/bin/claude
+38873   0.2 claude
+94174   0.2 claude
+93779   0.1 claude
+== 12:35:14
+23:35  up 38 days, 14:50, 1 user, load averages: 12.27 11.03 10.43
+63905 100.0 .venv/bin/python
+93181   2.4 /opt/homebrew/bin/claude
+94573   1.5 /opt/homebrew/bin/claude
+ 3006   0.8 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92760   0.1 claude
+38873   0.1 claude
+== 12:36:14
+23:36  up 38 days, 14:51, 1 user, load averages: 13.57 11.63 10.70
+63905 1044.3 .venv/bin/python
+17949   2.5 /usr/libexec/sysmond
+92760   1.2 claude
+ 3006   0.8 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+92453   0.5 /opt/homebrew/bin/claude
+94416   0.3 claude
+== 12:37:14
+23:37  up 38 days, 14:52, 1 user, load averages: 11.45 11.39 10.67
+63905 1077.7 .venv/bin/python
+92760   0.7 claude
+38873   0.3 claude
+92293   0.1 /opt/homebrew/bin/claude
+93418   0.1 claude
+27514   0.1 claude

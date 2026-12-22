@@ -1,0 +1,10 @@
+== start 2026-12-17T06:39:33Z
+benchmarks e47cd588e91c4ea7c7790e82088993ddf2438fdc
+lecture-jax e28bac4af9f88ff7f40b736952e666ae99634f23
+ProductName:		macOS ProductVersion:		27.2.1 BuildVersion:		26B131 
+jax 0.12.1
+17:39  up 37 days,  8:55, 2 users, load averages: 2.17 2.85 3.49
+== resume 2026-12-17T07:16:46Z, memory cap 8 GB a lecture
+== end 2026-12-17T08:14:42Z
+== schelling_shocks float64 figures rerun end 2026-12-17T08:22:12Z
+== schelling_shocks float64 reruns at 2220 s end 2026-12-17T08:39:31Z

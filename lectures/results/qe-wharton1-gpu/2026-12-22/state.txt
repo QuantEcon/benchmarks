@@ -1,0 +1,376 @@
+== before: 2026-12-21 23:50:28 EST (04:50:28 UTC)
+ 23:50:28 up 13:56,  1 user,  load average: 0.11, 0.16, 0.21
+0, 00000000:0B:00.0, 300 MHz, 405 MHz, 31, 20.73 W, 0 %, 1 MiB, 0x0000000000000004
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 37, 29.51 W, 0 %, 1 MiB, 0x0000000000000001
+               total        used        free      shared  buff/cache   available
+Mem:             125           2         117           0           6         123
+    PID USER     STAT %CPU   RSS COMMAND
+   8636 mamckay  R     400  4692 ps
+   8348 mamckay  Ss    1.8 12148 systemd
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   8365 mamckay  Ssl   0.8  6092 user-session-he
+   8367 mamckay  Ssl   0.4 15620 wireplumber
+   8369 mamckay  Ssl   0.1 10684 pipewire-pulse
+   6718 root     I<    0.1     0 kworker/u267:2-rb_allocator
+== timed start 2026-12-22T04:50:32Z: 3 passes within 18000 s
+== sample: 2026-12-22 00:00:29 EST (05:00:29 UTC)
+ 00:00:29 up 14:06,  2 users,  load average: 1.42, 1.21, 0.76
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 45, 72.93 W, 31 %, 18214 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 41, 29.10 W, 0 %, 1 MiB, 0x0000000000000001
+9592, .venv/bin/python, 18210 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         116           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+  10747 mamckay  R     500  4696 ps
+   9592 mamckay  Sl    105 1811084 python
+   9916 mamckay  Sl+   2.3 28156 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+  10652 cups-br+ Ssl   0.0 20044 cups-browsed
+  10649 root     Ss    0.0 12400 cupsd
+   6718 root     I<    0.0     0 kworker/u267:2-rb_allocator
+== sample: 2026-12-22 00:10:29 EST (05:10:29 UTC)
+ 00:10:29 up 14:16,  2 users,  load average: 1.28, 1.36, 1.06
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 46, 70.75 W, 0 %, 18192 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 43, 29.32 W, 0 %, 1 MiB, 0x0000000000000001
+13626, .venv/bin/python, 18188 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         116           0           6         121
+    PID USER     STAT %CPU   RSS COMMAND
+  13626 mamckay  Rl    236 1692204 python
+   9916 mamckay  Sl+   2.2 28292 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 66444 tailscaled
+   6718 root     I<    0.0     0 kworker/u267:2-rb_allocator
+   1645 root     Ssl   0.0 20392 NetworkManager
+   1276 root     S     0.0     0 irq/210-iwlwifi
+== sample: 2026-12-22 00:20:29 EST (05:20:29 UTC)
+ 00:20:29 up 14:26,  2 users,  load average: 1.08, 1.15, 1.08
+0, 00000000:0B:00.0, 300 MHz, 405 MHz, 36, 20.01 W, 0 %, 18192 MiB, 0x0000000000000001
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 41, 30.01 W, 0 %, 1 MiB, 0x0000000000000001
+17196, .venv/bin/python, 18188 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         116           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+  17196 mamckay  Rl    104 1894884 python
+   9916 mamckay  Sl+   2.3 28388 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 67596 tailscaled
+   6718 root     I<    0.0     0 kworker/u267:2-rb_allocator
+   1645 root     Ssl   0.0 20392 NetworkManager
+   9901 mamckay  S     0.0  7384 sshd
+== sample: 2026-12-22 00:30:29 EST (05:30:29 UTC)
+ 00:30:29 up 14:36,  2 users,  load average: 6.12, 2.44, 1.56
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 43, 69.86 W, 1 %, 18188 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 41, 29.01 W, 0 %, 1 MiB, 0x0000000000000001
+25615, .venv/bin/python, 18184 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         115           0           6         121
+    PID USER     STAT %CPU   RSS COMMAND
+  25615 mamckay  Rl    359 1821544 python
+   9916 mamckay  Sl+   2.3 28448 btop
+     12 root     I     1.5     0 kworker/u256:0-ipv6_addrconf
+   1955 root     Ssl   0.0 68108 tailscaled
+   6718 root     I<    0.0     0 kworker/u267:2-rb_allocator
+   1645 root     Ssl   0.0 20392 NetworkManager
+   9901 mamckay  S     0.0  7384 sshd
+== sample: 2026-12-22 00:40:30 EST (05:40:30 UTC)
+ 00:40:30 up 14:46,  2 users,  load average: 1.26, 1.34, 1.35
+0, 00000000:0B:00.0, 1920 MHz, 7000 MHz, 47, 96.46 W, 12 %, 1 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 42, 28.68 W, 0 %, 1 MiB, 0x0000000000000001
+               total        used        free      shared  buff/cache   available
+Mem:             125           2         116           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+  32566 mamckay  Rl   1420 67900 python
+  32640 mamckay  R     300  4700 ps
+   9916 mamckay  Sl+   2.3 28556 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 68160 tailscaled
+   1645 root     Ssl   0.0 20392 NetworkManager
+   9901 mamckay  S     0.0  7384 sshd
+== sample: 2026-12-22 00:50:30 EST (05:50:30 UTC)
+ 00:50:30 up 14:56,  2 users,  load average: 1.92, 2.58, 2.18
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 50, 74.67 W, 33 %, 18214 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 48, 29.91 W, 0 %, 1 MiB, 0x0000000000000001
+36978, .venv/bin/python, 18210 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         115           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+  37700 mamckay  R     500  4708 ps
+  36978 mamckay  Sl    107 1760720 python
+   9916 mamckay  Sl+   2.3 28640 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 68616 tailscaled
+   1645 root     Ssl   0.0 20392 NetworkManager
+   9901 mamckay  S     0.0  7384 sshd
+== sample: 2026-12-22 01:00:30 EST (06:00:30 UTC)
+ 01:00:30 up 15:06,  2 users,  load average: 1.16, 1.53, 1.79
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 47, 73.48 W, 34 %, 18214 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 45, 29.43 W, 0 %, 1 MiB, 0x0000000000000001
+36978, .venv/bin/python, 18210 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         115           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+  36978 mamckay  Rl    106 1821204 python
+   9916 mamckay  Sl+   2.3 28696 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 68656 tailscaled
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   1645 root     Ssl   0.0 20392 NetworkManager
+   9901 mamckay  S     0.0  7384 sshd
+== sample: 2026-12-22 01:10:30 EST (06:10:30 UTC)
+ 01:10:30 up 15:16,  2 users,  load average: 1.08, 1.38, 1.60
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 44, 70.66 W, 0 %, 18192 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 44, 29.39 W, 0 %, 1 MiB, 0x0000000000000001
+44573, .venv/bin/python, 18188 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         115           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+  44573 mamckay  Rl    111 1887308 python
+   9916 mamckay  Sl+   2.3 28768 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 68672 tailscaled
+  43779 root     I     0.0     0 kworker/u258:2-flush-259:1
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   9901 mamckay  S     0.0  7384 sshd
+== sample: 2026-12-22 01:20:31 EST (06:20:31 UTC)
+ 01:20:31 up 15:26,  2 users,  load average: 1.14, 1.16, 1.36
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 40, 68.61 W, 1 %, 18214 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 40, 29.00 W, 0 %, 1 MiB, 0x0000000000000001
+48387, .venv/bin/python, 18210 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         114           0           6         121
+    PID USER     STAT %CPU   RSS COMMAND
+  48387 mamckay  Sl    129 1786432 python
+   9916 mamckay  Sl+   2.3 28832 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 68960 tailscaled
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   1645 root     Ssl   0.0 20392 NetworkManager
+   9901 mamckay  S     0.0  7384 sshd
+== sample: 2026-12-22 01:30:31 EST (06:30:31 UTC)
+ 01:30:31 up 15:36,  2 users,  load average: 1.22, 2.18, 1.93
+0, 00000000:0B:00.0, 300 MHz, 405 MHz, 38, 20.94 W, 0 %, 18214 MiB, 0x0000000000000001
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 42, 30.08 W, 0 %, 1 MiB, 0x0000000000000001
+55502, .venv/bin/python, 18210 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           4         113           0           6         121
+    PID USER     STAT %CPU   RSS COMMAND
+  55502 mamckay  Rl    111 2348020 python
+   9916 mamckay  Sl+   2.3 28924 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 69548 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   9901 mamckay  S     0.0  7384 sshd
+== sample: 2026-12-22 01:40:31 EST (06:40:31 UTC)
+ 01:40:31 up 15:46,  2 users,  load average: 1.03, 2.04, 1.90
+0, 00000000:0B:00.0, 1800 MHz, 6500 MHz, 79, 279.50 W, 100 %, 18192 MiB, 0x0000000000000004
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 45, 29.37 W, 0 %, 1 MiB, 0x0000000000000001
+62327, .venv/bin/python, 18188 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           4         113           0           6         121
+    PID USER     STAT %CPU   RSS COMMAND
+  62327 mamckay  Sl    420 2684264 python
+  63241 mamckay  R     400  4708 ps
+   9916 mamckay  Sl+   2.3 29008 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 69588 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+== sample: 2026-12-22 01:50:31 EST (06:50:31 UTC)
+ 01:50:31 up 15:56,  2 users,  load average: 1.31, 1.97, 2.20
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 47, 73.50 W, 38 %, 18214 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 46, 29.71 W, 0 %, 1 MiB, 0x0000000000000001
+64758, .venv/bin/python, 18210 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         114           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+  64758 mamckay  Sl    108 1801868 python
+   9916 mamckay  Sl+   2.3 29072 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 69736 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   9901 mamckay  S     0.0  7384 sshd
+== sample: 2026-12-22 02:00:32 EST (07:00:32 UTC)
+ 02:00:32 up 16:06,  2 users,  load average: 1.47, 1.56, 1.86
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 47, 73.44 W, 5 %, 18192 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 44, 29.50 W, 0 %, 1 MiB, 0x0000000000000001
+68617, .venv/bin/python, 18188 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         114           0           6         121
+    PID USER     STAT %CPU   RSS COMMAND
+  68882 mamckay  R     400  4696 ps
+  68617 mamckay  Rl    244 1873196 python
+   9916 mamckay  Sl+   2.3 29140 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 69744 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+== sample: 2026-12-22 02:10:32 EST (07:10:32 UTC)
+ 02:10:32 up 16:16,  2 users,  load average: 1.44, 1.29, 1.55
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 38, 65.97 W, 0 %, 18192 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 42, 29.64 W, 0 %, 1 MiB, 0x0000000000000001
+72470, .venv/bin/python, 18188 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         114           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+  73569 mamckay  R     400  4688 ps
+  72470 mamckay  Rl    104 1900560 python
+   9916 mamckay  Sl+   2.3 29204 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 69764 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+== sample: 2026-12-22 02:20:32 EST (07:20:32 UTC)
+ 02:20:32 up 16:26,  2 users,  load average: 1.39, 1.54, 1.52
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 43, 70.00 W, 1 %, 18190 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 41, 29.36 W, 0 %, 1 MiB, 0x0000000000000001
+80709, .venv/bin/python, 18186 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         113           0           6         121
+    PID USER     STAT %CPU   RSS COMMAND
+  80709 mamckay  Rl    340 1825996 python
+  80941 mamckay  R     300  4692 ps
+   9916 mamckay  Sl+   2.3 29280 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 69772 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+== sample: 2026-12-22 02:30:32 EST (07:30:32 UTC)
+ 02:30:32 up 16:36,  2 users,  load average: 2.90, 2.18, 1.73
+0, 00000000:0B:00.0, 300 MHz, 405 MHz, 45, 21.68 W, 0 %, 1 MiB, 0x0000000000000001
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 42, 29.85 W, 0 %, 1 MiB, 0x0000000000000001
+               total        used        free      shared  buff/cache   available
+Mem:             125           2         114           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+  87552 mamckay  Rl    232 638808 python
+   9916 mamckay  Sl+   2.3 29372 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 70424 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   1645 root     Ssl   0.0 20392 NetworkManager
+== timed end 2026-12-22T07:35:57Z, exit 0
+== untimed start 2026-12-22T07:35:57Z: within 9000 s
+== sample: 2026-12-22 02:40:33 EST (07:40:33 UTC)
+ 02:40:33 up 16:46,  2 users,  load average: 1.51, 2.42, 2.27
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 49, 74.57 W, 35 %, 18214 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 47, 30.04 W, 0 %, 1 MiB, 0x0000000000000001
+91773, .venv/bin/python, 18210 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         113           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+  91773 mamckay  Rl    110 1764816 python
+   9916 mamckay  Sl+   2.3 29456 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 70432 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   1645 root     Ssl   0.0 20392 NetworkManager
+== sample: 2026-12-22 02:50:33 EST (07:50:33 UTC)
+ 02:50:33 up 16:56,  2 users,  load average: 1.54, 1.56, 1.85
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 46, 73.76 W, 36 %, 18214 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 44, 29.52 W, 0 %, 1 MiB, 0x0000000000000001
+91773, .venv/bin/python, 18210 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         113           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+  91773 mamckay  Rl    107 1831544 python
+   9916 mamckay  Sl+   2.3 29508 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 70436 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   1645 root     Ssl   0.0 20392 NetworkManager
+== sample: 2026-12-22 03:00:33 EST (08:00:33 UTC)
+ 03:00:33 up 17:06,  2 users,  load average: 1.58, 1.57, 1.67
+0, 00000000:0B:00.0, 1350 MHz, 6500 MHz, 44, 70.52 W, 0 %, 18192 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 44, 29.58 W, 0 %, 1 MiB, 0x0000000000000001
+98921, .venv/bin/python, 18188 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           3         113           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+  98921 mamckay  Rl    111 1890440 python
+   9916 mamckay  Sl+   2.3 29588 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 70464 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   1645 root     Ssl   0.0 20392 NetworkManager
+== sample: 2026-12-22 03:10:33 EST (08:10:33 UTC)
+ 03:10:33 up 17:16,  2 users,  load average: 1.35, 1.25, 1.45
+0, 00000000:0B:00.0, 1935 MHz, 7000 MHz, 41, 93.65 W, 35 %, 1 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 40, 28.61 W, 0 %, 1 MiB, 0x0000000000000001
+               total        used        free      shared  buff/cache   available
+Mem:             125           2         114           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+ 103395 mamckay  R     681 174572 python
+   9916 mamckay  Sl+   2.3 29652 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 70168 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   1645 root     Ssl   0.0 20392 NetworkManager
+== sample: 2026-12-22 03:20:33 EST (08:20:33 UTC)
+ 03:20:33 up 17:26,  2 users,  load average: 1.10, 1.26, 1.40
+0, 00000000:0B:00.0, 300 MHz, 405 MHz, 37, 21.86 W, 0 %, 18214 MiB, 0x0000000000000001
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 41, 29.89 W, 0 %, 1 MiB, 0x0000000000000001
+110238, .venv/bin/python, 18210 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           4         112           0           6         121
+    PID USER     STAT %CPU   RSS COMMAND
+ 110238 mamckay  Rl    110 2360196 python
+   9916 mamckay  Sl+   2.3 29768 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 70172 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   1645 root     Ssl   0.0 20392 NetworkManager
+== sample: 2026-12-22 03:30:34 EST (08:30:34 UTC)
+ 03:30:34 up 17:36,  2 users,  load average: 1.13, 2.22, 1.80
+0, 00000000:0B:00.0, 510 MHz, 810 MHz, 69, 38.76 W, 0 %, 1 MiB, 0x0000000000000001
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 45, 29.60 W, 0 %, 1 MiB, 0x0000000000000001
+               total        used        free      shared  buff/cache   available
+Mem:             125           2         113           0           6         122
+    PID USER     STAT %CPU   RSS COMMAND
+ 118028 mamckay  Rl    652 414560 python
+   9916 mamckay  Sl+   2.3 29872 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 70184 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   1645 root     Ssl   0.0 20392 NetworkManager
+== figures end 2026-12-22T08:31:33Z, exit 0
+== sample: 2026-12-22 03:40:34 EST (08:40:34 UTC)
+ 03:40:34 up 17:46,  2 users,  load average: 11.09, 4.66, 2.95
+0, 00000000:0B:00.0, 1875 MHz, 6500 MHz, 63, 278.37 W, 100 %, 18192 MiB, 0x0000000000000004
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 46, 29.19 W, 0 %, 1 MiB, 0x0000000000000001
+125219, .venv/bin/python, 18188 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             125           4         112           0           6         121
+    PID USER     STAT %CPU   RSS COMMAND
+ 125219 mamckay  Sl   2144 2384704 python
+ 125708 mamckay  R     300  4708 ps
+   9916 mamckay  Sl+   2.3 29940 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 70268 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+== same-sample end 2026-12-22T08:42:38Z, exit 0
+ALLDONE
+== after: 2026-12-22 03:42:39 EST (08:42:39 UTC)
+ 03:42:39 up 17:48,  2 users,  load average: 1.55, 3.19, 2.62
+0, 00000000:0B:00.0, 1845 MHz, 7000 MHz, 74, 113.90 W, 42 %, 1 MiB, 0x0000000000000000
+1, 00000000:43:00.0, 300 MHz, 405 MHz, 47, 29.92 W, 0 %, 1 MiB, 0x0000000000000001
+               total        used        free      shared  buff/cache   available
+Mem:             125           2         113           0           6         123
+    PID USER     STAT %CPU   RSS COMMAND
+   9916 mamckay  Sl+   2.3 29944 btop
+     12 root     I     1.5     0 kworker/u256:0-atlantic
+   1955 root     Ssl   0.0 70324 tailscaled
+   1332 root     S     0.0     0 nvidia-modeset/kthread_q
+   1276 root     S     0.0     0 irq/210-iwlwifi
+   1645 root     Ssl   0.0 20392 NetworkManager
+   9901 mamckay  S     0.0  7388 sshd
+== locks released 2026-12-22T08:42:39Z

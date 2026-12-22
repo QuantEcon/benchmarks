@@ -1,0 +1,19 @@
+18:49:06 arellano_jax cpu float64-same-sample rep 1: exit 0, 7.5 s, cells ok True, float64
+18:49:08 autodiff cpu float64-same-sample rep 1: exit 0, 1.5 s, cells ok True, float64
+18:49:39 hopenhayn cpu float64-same-sample rep 1: exit 0, 29.8 s, cells ok True, float64
+18:49:43 ifp_dl cpu float64-same-sample rep 1: exit 0, 4.2 s, cells ok True, float64
+18:49:47 inventory_dynamics_jax cpu float64-same-sample rep 1: exit 0, 3.2 s, cells ok True, float64
+18:49:56 jax_intro_jax cpu float64-same-sample rep 1: exit 0, 8.5 s, cells ok True, float64
+18:50:02 jax_nn cpu float64-same-sample rep 1: exit 0, 5.3 s, cells ok True, float64
+18:50:30 kesten_processes_jax cpu float64-same-sample rep 1: exit 0, 28.2 s, cells ok True, float64
+18:50:41 lucas_model_jax cpu float64-same-sample rep 1: exit 0, 9.8 s, cells ok True, float64
+18:50:46 markov_asset_jax cpu float64-same-sample rep 1: exit 0, 4.4 s, cells ok False, float64
+18:50:50 mle_jax cpu float64-same-sample rep 1: exit 0, 3.2 s, cells ok True, float64
+18:52:06 newtons_method cpu float64-same-sample rep 1: exit 0, 76.1 s, cells ok True, float64
+18:52:09 schelling_jax cpu float64-same-sample rep 1: exit 0, 2.4 s, cells ok True, float64
+18:52:12 schelling_jax_parallel cpu float64-same-sample rep 1: exit 0, 2.4 s, cells ok True, float64
+18:59:32 schelling_shocks cpu float64-same-sample rep 1: exit 142, no result
+19:14:42 wealth_dynamics_jax cpu float64-same-sample rep 1: exit 0, 909.0 s, cells ok True, float64
+ALLDONE
+19:39:31 schelling_shocks cpu float64-same-sample rep 1: exit 0, 491.3 s, cells ok True, float64
+ALLDONE

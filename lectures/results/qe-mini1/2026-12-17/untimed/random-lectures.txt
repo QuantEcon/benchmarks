@@ -1,0 +1,16 @@
+arellano_jax
+autodiff
+hopenhayn
+ifp_dl
+inventory_dynamics_jax
+jax_intro_jax
+jax_nn
+kesten_processes_jax
+lucas_model_jax
+markov_asset_jax
+mle_jax
+newtons_method
+schelling_jax
+schelling_jax_parallel
+schelling_shocks
+wealth_dynamics_jax
