@@ -4,6 +4,8 @@ Every lecture in [lecture-jax](https://github.com/QuantEcon/lecture-jax), run as
 
 The second part, lecture-python.myst's 33 JAX lectures on the same four devices and on the CI runner, is [below](#lecture-pythonmyst-on-the-same-devices-and-the-ci-runner).
 
+Every lecture-jax lecture run wholly in float32 and wholly in float64, on the M6 and the TITAN RTX, for [#86](https://github.com/QuantEcon/benchmarks/issues/86), is [below](#every-lecture-in-float32-and-in-float64-86).
+
 ## Results
 
 Lecture time is the sum of the cell times, compile included, as a reader or a CI build pays it: the median of three runs, in seconds. The card is the TITAN RTX at `0b:00.0` in `qe-wharton1-gpu`; the Threadripper 2990WX is the CPU beside it; the M6 is `qe-mini1`'s CPU, and the M5 Pro is `qe-wharton2`'s. The last column is the cell that carries the most time on the slower of the card and the M6.
@@ -138,6 +140,68 @@ What the table shows:
 - **Mostly the same cells change on every device.** Where a lecture's printed numbers move in float32, the card, the Threadripper and both Macs flag largely the same cells.
 
 A flagged cell marks where to look, not an error: the comparison counts every number a cell prints that is the same in all three float64 runs, convergence diagnostics among them. `summarise_precision.py` skips cells that run a shell command, such as `!nvidia-smi`, which print the machine's state.
+
+## Every lecture in float32 and in float64 (#86)
+
+[#86](https://github.com/QuantEcon/benchmarks/issues/86) asks whether lecture-jax's lectures need float64. Every one of its 29 lectures ran wholly in float64 and wholly in float32, three times each, on the M6 (`qe-mini1`'s CPU) and on the TITAN RTX at `0b:00.0` in `qe-wharton1-gpu`, under JAX 0.12.1, with lecture-jax at `e28bac4` (2026-12-07). `overborrowing` gave no result on the M6. One untimed run of each lecture in each precision saved its figures. The 16 lectures that draw from `jax.random` also ran in float64 on float32's sample (`--same-sample`), which tells a change caused by the sample from one caused by the arithmetic.
+
+Times are each device's medians, float64 then float32, in seconds, with float64's over float32's in brackets: above 1× float32 is faster. The last column says what float32 changes in what the lecture prints, from `summarise_precision.py` and from reading the outputs side by side, the same-sample runs among them. As in the section above, a number counts as changed when all three float64 runs print it alike and float32 moves it by more than 0.1%; numbers that vary from run to run in either precision are named where they matter. The order is the card's ratio.
+
+| Lecture | Written in | TITAN RTX: float64 / float32, s | M6: float64 / float32, s | What float32 changes in what the lecture prints |
+|---|---|---|---|---|
+| `wealth_dynamics_jax` | float32 | 164.4 / 54.8 (3.00×) | 990.1 / 529.5 (1.87×) | Timings, and its Gini coefficients, which vary from run to run in either precision (0.755 to 0.770). Its figures plot random simulations |
+| `ifp_dl` | float32 | 77.3 / 27.9 (2.78×) | 4.3 / 4.1 (1.06×) | The training's best values, -42.9578 against -42.9857, and the solver's last error, 6.8e-6 against 9.0e-6, after the same 38 iterations. On float32's sample, float64 gives -42.9579 and 6.95e-6, so both follow the sample, the error nearly so |
+| `schelling_shocks` | float32 | 30.4 / 11.8 (2.59×) | 489.8 / 89.4 (5.48×) | The counts of unhappy agents, which follow the random sample |
+| `overborrowing` | float32 | 41.1 / 17.9 (2.29×) | stopped | Iteration errors, by 1% to 3% in iterations 1 to 4 and by 10% at iteration 15, and statistics in the third significant figure, after the same 23 iterations. The policy figure's curves are rougher in float32. On the M6 every run passed its memory cap |
+| `jax_nn` | float32 | 57.3 / 45.0 (1.27×) | 5.4 / 4.7 (1.15×) | The validation errors, which follow the random initial weights |
+| `kesten_processes_jax` | float32 | 13.5 / 11.1 (1.22×) | 42.3 / 23.7 (1.79×) | Nothing printed changes |
+| `arellano_jax` | float64 | 21.0 / 17.9 (1.17×) | 7.1 / 4.0 (1.78×) | Value iteration stops at iteration 342 on the card and 358 on the M6, against 399 |
+| `hopenhayn` | float64 | 17.9 / 15.3 (1.17×) | 53.4 / 27.6 (1.93×) | The equilibrium price, 1.528 against 1.364, and the prices across fixed costs, which follow the random sample |
+| `mle_jax` | float64 | 10.4 / 8.9 (1.17×) | 2.3 / 2.0 (1.15×) | Newton–Raphson ends at NaN after 2 iterations. On float32's sample, float64 doesn't overflow |
+| `newtons_method` | float64 | 150.5 / 132.7 (1.13×) | 75.8 / 63.5 (1.19×) | Where float64's Newton iterations reach errors of 1e-12 to 1e-16, float32's stop at 1e-5 to 1e-7, and the arrays the lecture asks for in float64 are truncated to float32 |
+| `inventory_dynamics_jax` | float32 | 9.8 / 8.9 (1.10×) | 4.0 / 2.9 (1.37×) | The stock-out frequency, 0.4477 against 0.4469, which follows the random sample |
+| `inventory_ssd` | float64 | 7.2 / 6.7 (1.08×) | 4.5 / 4.9 (0.92×) | Nothing printed changes |
+| `schelling_jax_parallel` | float32 | 4.9 / 4.6 (1.06×) | 3.0 / 1.6 (1.88×) | The iterations to converge, 12 against 15, which follow the random sample |
+| `short_path_jax` | float32 | 3.2 / 3.1 (1.04×) | 0.7 / 0.6 (1.10×) | Nothing printed changes |
+| `opt_savings_1` | float64 | 36.1 / 34.9 (1.04×) | 6.4 / 5.7 (1.11×) | Nothing printed changes |
+| `keras` | float32 | 37.5 / 36.5 (1.03×) | 2.5 / 2.4 (1.00×) | Only a timing. Its validation loss varies from run to run in either precision (0.041 to 0.044) |
+| `lucas_model_jax` | float32 | 25.4 / 24.9 (1.02×) | 9.7 / 9.5 (1.03×) | Nothing printed changes |
+| `jax_intro_jax` | float64 | 24.1 / 23.6 (1.02×) | 9.4 / 7.2 (1.31×) | Random draws, which follow the sample; byte counts, which halve; and a large sum in its seventh digit |
+| `job_search` | float64 | 8.8 / 8.8 (1.00×) | 1.0 / 1.0 (1.03×) | Nothing printed changes |
+| `schelling_python` | float32 | 18.3 / 18.3 (1.00×) | 5.2 / 5.2 (1.01×) | Nothing: the lecture is pure Python |
+| `schelling_numpy` | float32 | 3.2 / 3.2 (0.99×) | 1.5 / 1.5 (1.01×) | Nothing: the lecture is NumPy only |
+| `autodiff` | float32 | 12.1 / 12.5 (0.97×) | 1.6 / 1.5 (1.05×) | A regression's estimates, which follow the random sample, and an exercise's fit by gradient descent |
+| `opt_savings_2` | float64 | 12.7 / 13.9 (0.92×) | 29.6 / 53.5 (0.55×) | Howard policy iteration runs to its 250-loop cap, against 10 loops |
+| `schelling_jax` | float32 | 35.1 / 38.4 (0.92×) | 2.6 / 1.2 (2.24×) | Nothing printed changes |
+| `opt_invest` | float64 | 13.7 / 15.3 (0.89×) | 77.8 / 81.5 (0.95×) | Howard policy iteration runs to its 250-loop cap on the card, against 12 loops. On the M6 it stops after 16 |
+| `ifp_egm_jax` | float64 | 166.3 / 473.4 (0.35×) | 42.7 / 102.3 (0.42×) | The Numba solve, on the CPU, takes 245 s against 76 s beside the card and 50 s against 20 s on the M6. The JAX solve takes 2,209 and 2,208 iterations, against 2,192 |
+| `aiyagari_jax` | float64 | 87.9 / 1,056.5 (0.08×) | 5.7 / 25.3 (0.23×) | Equilibrium capital is 8.092 on the card and 8.0919 on the M6, against 8.0918. The household's solver iterates much longer at some prices: the sweep over β takes 688 s on the card, against 24 s |
+| `markov_asset_jax` | float64 | 8.9 / fails | 4.0 / fails | Its spectral-radius check fails at 1.0257 in every run. Float64 on float32's sample fails it at the same radius |
+| `about_jax` | float32 | 0 / 0 | 0 / 0 | No code |
+| **The 27 that ran in both, on both devices** | | **1,049 / 2,109 s (0.50×)** | **1,878 / 1,056 s (1.78×)** | |
+
+What the table shows:
+
+- **Over the set, float32 is faster on the M6 and slower on the card.** On the card, `aiyagari_jax`'s float32 run takes 1,057 s against 88 s, and `ifp_egm_jax`'s Numba solve, which runs on the CPU beside the card, 245 s against 76 s. Without those two, float32 is faster on the card too: 579 s against 795 s.
+- **Float64 costs the card at most 3× on these lectures** (`wealth_dynamics_jax`), although the TITAN RTX does float64 arithmetic at 1/32 of its float32 rate.
+- **Many changes come from the random sample, not the arithmetic.** `jax.random` draws a different sample in float32 from the same key, and float64 on float32's sample reproduces float32's printed numbers in `autodiff`'s regression, `hopenhayn`, `ifp_dl`, `inventory_dynamics_jax`, `jax_nn`, `jax_intro_jax`'s draws, `schelling_jax_parallel` and `schelling_shocks`, and float32's failure in `markov_asset_jax`. In `mle_jax`, float64 on float32's sample doesn't overflow, though it needs more than its 100 iterations.
+- **`opt_invest` differs from October's runs on the M6.** In October's float32 pass, on JAX 0.12.0.1 and lecture-jax at `4b939ec` (and, on the M6, macOS 27.0.1), its policy iteration ran to the 250-loop cap on every device. Here it does on the card, but stops after 16 loops on the M6. This isn't diagnosed.
+- **`arellano_jax`'s solution changes more than its printout.** The figures of its solution look alike in both precisions, and its simulated time series follows the random sample, but October's check of the full solution, on an M1 Pro ([`checks/float32.txt`](checks/float32.txt)), found float32's borrowing policy different at 4,222 of 12,801 states and its default region at 34.
+- **`overborrowing` has no M6 result.** Every run was stopped for its memory use. In the timed passes its memory footprint, as macOS's `footprint` counts it, reached 25 to 45 GB against a cap of 20 GB, while its peak resident memory was 2.2 to 10.8 GB, under the resident-memory watchdog's 20 GB. The first run was stopped by hand at 45 GB, after 9 minutes, and `footprint_guard.sh`, which reads `footprint`, stopped the other five within 25 seconds each. Of its untimed figure runs, the first attempt was stopped by hand when the Mac ran short of memory, the next pair by an 8 GB cap on resident memory, at 10 and 17 GB, and the last pair, after the timed passes, by `footprint_guard.sh`, at 21 and 22 GB. In October, run as written with no memory cap, it took 443 s on the M6.
+
+### How it ran
+
+- **The runner:** [`../run_lecture.py`](../run_lecture.py) at `e47cd58` (#87), with `--dtype float64` and `--dtype float32`. It sets `JAX_ENABLE_X64` before the lecture first imports JAX, and in float32 rewrites a lecture's `jax_enable_x64` line to `False`. [`lectures_set.sh`](lectures_set.sh) runs each lecture in float64 and then in float32 before the next, and every lecture once before any twice, with a cap on each lecture (`CAPS`). `FIGURES=1` saves each run's figures and `SAME_SAMPLE=1` adds `--same-sample`, and each tags its runs' file names.
+- **Environments:** JAX 0.12.1 (with `jax-cuda13-plugin` and `jax-cuda13-pjrt` 0.12.1 on the card), and otherwise each machine's packages from its October lecture runs. `environment.txt` beside the results lists every package.
+- **`qe-mini1`, timed:** [`m6_audit86_timed.sh`](../results/qe-mini1/2026-12-18/m6_audit86_timed.sh), on 2026-12-18 from 10:00:48 to 12:37:54 UTC, on macOS 27.2.1, in a quiet window agreed with the machine's Claude sessions, which kept running. The animated wallpaper wasn't playing and Photos analysis wasn't busy at the start, so nothing was paused. The three passes had 5.5 hours in all and used 2 hours 37 minutes. Each lecture's cap is in `caps-m6.txt`: at least 300 s, and three times October's slower time for a float64 lecture or five times for a float32 one, with `schelling_shocks`'s raised to 2,220 s after the untimed runs. `watchdog.sh` stopped any lecture whose resident memory passed 8 GB, or 20 GB for `overborrowing` (`memcaps-m6.txt`), and from 10:23 UTC `footprint_guard.sh` stopped `overborrowing` when its footprint passed 20 GB, and from 10:24 UTC any other lecture past 12 GB.
+    - **The first `overborrowing` run made the Mac swap.** From 10:13:59 UTC until it was stopped at 10:22:51 UTC, the swap file grew from 3 GB to 49 GB, with 47.7 GB in use at its peak, and by 10:24:20 UTC, after the next `overborrowing` run had been stopped too, 3.7 GB was in use (`memory.txt`). Some lectures that ran before it in the first pass took 4% to 16% longer in the second and third, among them `opt_savings_2`'s float64 run (25.5 s, against 29.7 s and 29.6 s), `opt_invest` in both precisions (13% to 15%) and `arellano_jax` in float32 (3.5 s, against 4.0 s and 4.0 s), and a few took less, such as `mle_jax`'s float64 run (17% less). The medians come from the later passes.
+- **`qe-mini1`, untimed:** [`m6_audit86_untimed.sh`](../results/qe-mini1/2026-12-17/untimed/m6_audit86_untimed.sh), on 2026-12-17 from 06:39 to 08:15 UTC. It was stopped at about 06:58 UTC, when the Mac ran short of memory during `overborrowing`, and resumed at 07:16 UTC under an 8 GB memory cap ([`m6_audit86_untimed_resume.sh`](../results/qe-mini1/2026-12-17/untimed/m6_audit86_untimed_resume.sh)). `schelling_shocks`'s float64 runs ran again, to 08:40 UTC, at a 2,220 s cap, after its first cap, 440 s, stopped them. `overborrowing`'s figure runs ran again after the timed passes, under the 20 GB cap, and were stopped again.
+- **`qe-wharton1-gpu`:** [`titan_audit86.sh`](../results/qe-wharton1-gpu/2026-12-22/titan_audit86.sh), on 2026-12-22, under both cards' locks, on Ubuntu's kernel 7.0.0-44, NVIDIA driver 595.112.07 and Ubuntu's Python 3.12.3. Nothing else used either card: the card at `43:00.0` was at 0% and 1 MiB in all 25 of `state.txt`'s samples. The timed passes ran from 04:50:32 to 07:35:57 UTC, within a budget of 5 hours, and the untimed runs from 07:35:57 to 08:42:38 UTC, within 2.5 hours. [`titan_setup.sh`](../results/qe-wharton1-gpu/2026-12-22/titan_setup.sh) built the environment. Each lecture's cap, from [`caps_titan.py`](../results/qe-wharton1-gpu/2026-12-22/caps_titan.py), is at least 300 s and three times October's slower card time for a float64 lecture, or at least 600 s and 20 times October's card time for a float32 one, since float64 is slower on the card. No run reached its cap. Ubuntu's `apt-daily` timer fired at 06:06:45 UTC and had downloaded its packages by 06:07:43 UTC ([`apt-daily.txt`](../results/qe-wharton1-gpu/2026-12-22/apt-daily.txt)), during `hopenhayn`'s second float32 run and `ifp_dl`'s second float64 run: 15.5 s and 77.9 s, against 15.1 s and 15.3 s, and 77.0 s and 77.3 s. A `btop` monitor used about 2% of one core throughout. `state.txt` samples both cards every ten minutes.
+- **Results files:** `lectures/results/<host>/<date>/whole/<lecture>/<platform>-<float64|float32>-<run>.json` for the timed runs, and `<date>/untimed/whole/<lecture>/` for the untimed ones, `-figures` or `-same-sample` in their names, with the figures as PNGs under `figures/`. The untimed runs are in a folder of their own so that `summarise_precision.py`, which reads `*-float64-*.json`, sees only the timed ones. Its totals cover every lecture that ran in both precisions on a device, so on the card they include `overborrowing`, unlike the table's last row:
+
+```bash
+python lectures/whole/summarise_precision.py lectures/results/qe-mini1/2026-12-18/whole lectures/results/qe-wharton1-gpu/2026-12-22/whole --lectures <lecture-jax's lectures/>
+```
 
 ## lecture-python.myst, on the same devices and the CI runner
 

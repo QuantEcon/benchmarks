@@ -1,0 +1,1 @@
+/Users/mmcky/bench/benchmarks/lectures/whole/lectures_set.sh: line 18: 74418 Terminated: 15          perl -e 'alarm shift; exec @ARGV' "$@"

@@ -1,0 +1,17 @@
+03:31:54 arellano_jax cuda float64-same-sample rep 1: exit 0, 18.1 s, cells ok True, float64
+03:32:07 autodiff cuda float64-same-sample rep 1: exit 0, 9.8 s, cells ok True, float64
+03:32:24 hopenhayn cuda float64-same-sample rep 1: exit 0, 13.5 s, cells ok True, float64
+03:33:43 ifp_dl cuda float64-same-sample rep 1: exit 0, 76.7 s, cells ok True, float64
+03:33:54 inventory_dynamics_jax cuda float64-same-sample rep 1: exit 0, 7.4 s, cells ok True, float64
+03:34:18 jax_intro_jax cuda float64-same-sample rep 1: exit 0, 20.6 s, cells ok True, float64
+03:35:10 jax_nn cuda float64-same-sample rep 1: exit 0, 49.0 s, cells ok True, float64
+03:35:23 kesten_processes_jax cuda float64-same-sample rep 1: exit 0, 9.8 s, cells ok True, float64
+03:35:50 lucas_model_jax cuda float64-same-sample rep 1: exit 0, 23.7 s, cells ok True, float64
+03:36:01 markov_asset_jax cuda float64-same-sample rep 1: exit 0, 7.2 s, cells ok False, float64
+03:36:14 mle_jax cuda float64-same-sample rep 1: exit 0, 10.0 s, cells ok True, float64
+03:38:46 newtons_method cuda float64-same-sample rep 1: exit 0, 148.6 s, cells ok True, float64
+03:39:24 schelling_jax cuda float64-same-sample rep 1: exit 0, 34.4 s, cells ok True, float64
+03:39:30 schelling_jax_parallel cuda float64-same-sample rep 1: exit 0, 3.2 s, cells ok True, float64
+03:40:02 schelling_shocks cuda float64-same-sample rep 1: exit 0, 28.8 s, cells ok True, float64
+03:42:38 wealth_dynamics_jax cuda float64-same-sample rep 1: exit 0, 152.4 s, cells ok True, float64
+ALLDONE

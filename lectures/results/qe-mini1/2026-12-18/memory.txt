@@ -1,0 +1,486 @@
+10:00:49 pid 66646: lectures/about_jax.md --dtype float32 --out, swapouts 718680919
+10:00:51 pid 66690: lectures/aiyagari_jax.md --dtype float64 --out, swapouts 718680919
+10:00:51 pid 66646 ended, peak 147 MB, swapouts 718680919
+10:00:55 pid 66763: lectures/aiyagari_jax.md --dtype float32 --out, swapouts 718680919
+10:00:55 pid 66690 ended, peak 292 MB, swapouts 718680919
+10:01:21 pid 67016: lectures/arellano_jax.md --dtype float64 --out, swapouts 718680919
+10:01:21 pid 66763 ended, peak 310 MB, swapouts 718680919
+10:01:28 pid 67269: lectures/arellano_jax.md --dtype float32 --out, swapouts 718680919
+10:01:28 pid 67016 ended, peak 392 MB, swapouts 718680919
+10:01:32 pid 67396: lectures/autodiff.md --dtype float64 --out, swapouts 718680919
+10:01:32 pid 67269 ended, peak 364 MB, swapouts 718680919
+10:01:34 pid 67453: lectures/autodiff.md --dtype float32 --out, swapouts 718680919
+10:01:34 pid 67396 ended, peak 300 MB, swapouts 718680919
+10:01:36 pid 67505: lectures/hopenhayn.md --dtype float64 --out, swapouts 718680919
+10:01:36 pid 67453 ended, peak 318 MB, swapouts 718680919
+10:01:52 machine: System-wide memory free percentage: 85%; swapouts 718680919; total = 3072.00M  used = 1878.31M  free = 1193.69M  (encrypted)
+10:02:26 pid 68027: lectures/hopenhayn.md --dtype float32 --out, swapouts 718680919
+10:02:26 pid 67505 ended, peak 502 MB, swapouts 718680919
+10:02:52 pid 68264: lectures/ifp_dl.md --dtype float64 --out, swapouts 718680919
+10:02:52 pid 68027 ended, peak 491 MB, swapouts 718680919
+10:02:56 pid 68332: lectures/ifp_dl.md --dtype float32 --out, swapouts 718680919
+10:02:56 pid 68264 ended, peak 392 MB, swapouts 718680919
+10:02:56 machine: System-wide memory free percentage: 85%; swapouts 718680919; total = 3072.00M  used = 1878.31M  free = 1193.69M  (encrypted)
+10:03:01 pid 68404: lectures/ifp_egm_jax.md --dtype float64 --out, swapouts 718680919
+10:03:01 pid 68332 ended, peak 382 MB, swapouts 718680919
+10:03:44 pid 68803: lectures/ifp_egm_jax.md --dtype float32 --out, swapouts 718680919
+10:03:44 pid 68404 ended, peak 369 MB, swapouts 718680919
+10:04:01 machine: System-wide memory free percentage: 85%; swapouts 718680919; total = 3072.00M  used = 1878.31M  free = 1193.69M  (encrypted)
+10:05:06 machine: System-wide memory free percentage: 85%; swapouts 718680919; total = 3072.00M  used = 1878.31M  free = 1193.69M  (encrypted)
+10:05:27 pid 69611: lectures/inventory_dynamics_jax.md --dtype float64 --out, swapouts 718680919
+10:05:27 pid 68803 ended, peak 370 MB, swapouts 718680919
+10:05:32 pid 69677: lectures/inventory_dynamics_jax.md --dtype float32 --out, swapouts 718680919
+10:05:32 pid 69611 ended, peak 1111 MB, swapouts 718680919
+10:05:34 pid 69729: lectures/inventory_ssd.md --dtype float64 --out, swapouts 718680919
+10:05:34 pid 69677 ended, peak 244 MB, swapouts 718680919
+10:05:38 pid 69793: lectures/inventory_ssd.md --dtype float32 --out, swapouts 718680919
+10:05:38 pid 69729 ended, peak 457 MB, swapouts 718680919
+10:05:42 pid 69860: lectures/jax_intro_jax.md --dtype float64 --out, swapouts 718680919
+10:05:42 pid 69793 ended, peak 438 MB, swapouts 718680919
+10:05:53 pid 69972: lectures/jax_intro_jax.md --dtype float32 --out, swapouts 718680919
+10:05:53 pid 69860 ended, peak 2926 MB, swapouts 718680919
+10:06:00 pid 70092: lectures/jax_nn.md --dtype float64 --out, swapouts 718680919
+10:06:00 pid 69972 ended, peak 1734 MB, swapouts 718680919
+10:06:06 pid 70169: lectures/jax_nn.md --dtype float32 --out, swapouts 718680919
+10:06:06 pid 70092 ended, peak 407 MB, swapouts 718680919
+10:06:11 pid 70235: lectures/job_search.md --dtype float64 --out, swapouts 718680919
+10:06:11 pid 70169 ended, peak 395 MB, swapouts 718680919
+10:06:11 machine: System-wide memory free percentage: 85%; swapouts 718680919; total = 3072.00M  used = 1878.31M  free = 1193.69M  (encrypted)
+10:06:13 pid 70337: lectures/keras.md --dtype float64 --out, swapouts 718680919
+10:06:13 pid 70235 ended, peak 391 MB, swapouts 718680919
+10:06:15 pid 70385: lectures/keras.md --dtype float32 --out, swapouts 718680919
+10:06:15 pid 70337 ended, peak 300 MB, swapouts 718680919
+10:06:19 pid 70450: lectures/kesten_processes_jax.md --dtype float64 --out, swapouts 718680919
+10:06:19 pid 70385 ended, peak 342 MB, swapouts 718680919
+10:07:00 pid 70450 ended, peak 8042 MB, swapouts 718680919
+10:07:02 pid 70791: lectures/kesten_processes_jax.md --dtype float32 --out, swapouts 718680919
+10:07:15 machine: System-wide memory free percentage: 84%; swapouts 718680919; total = 3072.00M  used = 1878.31M  free = 1193.69M  (encrypted)
+10:07:24 pid 70791 ended, peak 8004 MB, swapouts 718680919
+10:07:26 pid 70990: lectures/lucas_model_jax.md --dtype float64 --out, swapouts 718680919
+10:07:35 pid 71077: lectures/lucas_model_jax.md --dtype float32 --out, swapouts 718680919
+10:07:35 pid 70990 ended, peak 273 MB, swapouts 718680919
+10:07:46 pid 71190: lectures/markov_asset_jax.md --dtype float64 --out, swapouts 718680919
+10:07:46 pid 71077 ended, peak 405 MB, swapouts 718680919
+10:07:50 pid 71253: lectures/markov_asset_jax.md --dtype float32 --out, swapouts 718680919
+10:07:50 pid 71190 ended, peak 4173 MB, swapouts 718680919
+10:07:52 pid 71309: lectures/mle_jax.md --dtype float64 --out, swapouts 718680919
+10:07:52 pid 71253 ended, peak 1449 MB, swapouts 718680919
+10:07:54 pid 71358: lectures/mle_jax.md --dtype float32 --out, swapouts 718680919
+10:07:54 pid 71359: lectures/mle_jax.md --dtype float32 --out, swapouts 718680919
+10:07:54 pid 71309 ended, peak 261 MB, swapouts 718680919
+10:07:57 pid 71427: lectures/newtons_method.md --dtype float64 --out, swapouts 718680919
+10:07:57 pid 71358 ended, peak 261 MB, swapouts 718680919
+10:07:57 pid 71359 ended, peak 8 MB, swapouts 718680919
+10:08:20 machine: System-wide memory free percentage: 84%; swapouts 718680919; total = 3072.00M  used = 1878.31M  free = 1193.69M  (encrypted)
+10:09:08 pid 72034: lectures/newtons_method.md --dtype float32 --out, swapouts 718680919
+10:09:08 pid 71427 ended, peak 2348 MB, swapouts 718680919
+10:09:25 machine: System-wide memory free percentage: 84%; swapouts 718680919; total = 3072.00M  used = 1878.31M  free = 1193.69M  (encrypted)
+10:10:13 pid 72559: lectures/opt_invest.md --dtype float64 --out, swapouts 718680919
+10:10:13 pid 72034 ended, peak 1731 MB, swapouts 718680919
+10:10:29 machine: System-wide memory free percentage: 84%; swapouts 718680919; total = 3072.00M  used = 1878.31M  free = 1193.69M  (encrypted)
+10:11:21 pid 73080: lectures/opt_invest.md --dtype float32 --out, swapouts 718680919
+10:11:21 pid 72559 ended, peak 439 MB, swapouts 718680919
+10:11:33 machine: System-wide memory free percentage: 84%; swapouts 718680919; total = 3072.00M  used = 1878.31M  free = 1193.69M  (encrypted)
+10:12:31 pid 73669: lectures/opt_savings_1.md --dtype float64 --out, swapouts 718680919
+10:12:31 pid 73080 ended, peak 411 MB, swapouts 718680919
+10:12:37 pid 73746: lectures/opt_savings_1.md --dtype float32 --out, swapouts 718680919
+10:12:37 pid 73669 ended, peak 317 MB, swapouts 718680919
+10:12:37 machine: System-wide memory free percentage: 84%; swapouts 718680919; total = 3072.00M  used = 1878.31M  free = 1193.69M  (encrypted)
+10:12:44 pid 73833: lectures/opt_savings_2.md --dtype float64 --out, swapouts 718680919
+10:12:44 pid 73746 ended, peak 396 MB, swapouts 718680919
+10:13:10 pid 74042: lectures/opt_savings_2.md --dtype float32 --out, swapouts 718680919
+10:13:10 pid 73833 ended, peak 518 MB, swapouts 718680919
+10:13:42 machine: System-wide memory free percentage: 84%; swapouts 718680919; total = 3072.00M  used = 1878.31M  free = 1193.69M  (encrypted)
+10:13:59 pid 74418: lectures/overborrowing.md --dtype float64 --out, swapouts 718680919
+10:13:59 pid 74042 ended, peak 451 MB, swapouts 718680919
+10:14:50 machine: System-wide memory free percentage: 34%; swapouts 723621993; total = 47104.00M  used = 46380.44M  free = 723.56M  (encrypted)
+10:16:00 machine: System-wide memory free percentage: 34%; swapouts 729700105; total = 48128.00M  used = 47341.94M  free = 786.06M  (encrypted)
+10:17:07 machine: System-wide memory free percentage: 15%; swapouts 734970721; total = 43008.00M  used = 33554.81M  free = 9453.19M  (encrypted)
+10:18:13 machine: System-wide memory free percentage: 34%; swapouts 739868886; total = 48128.00M  used = 47581.62M  free = 546.38M  (encrypted)
+10:19:19 machine: System-wide memory free percentage: 35%; swapouts 745754888; total = 48128.00M  used = 47234.31M  free = 893.69M  (encrypted)
+10:20:48 machine: System-wide memory free percentage: 34%; swapouts 751109827; total = 48128.00M  used = 46794.69M  free = 1333.31M  (encrypted)
+10:21:54 machine: System-wide memory free percentage: 24%; swapouts 754255851; total = 50176.00M  used = 48883.69M  free = 1292.31M  (encrypted)
+10:22:51 pid 74418 (overborrowing float64 rep 1) STOPPED by hand at a 45 GB footprint (RSS 1.5 GB, so the RSS watchdog missed it), over the 20 GB cap
+10:22:52 pid 78290: lectures/overborrowing.md --dtype float32 --out, swapouts 758472569
+10:22:52 pid 74418 ended, peak 10773 MB, swapouts 758472569
+10:23:15 machine: System-wide memory free percentage: 16%; swapouts 759540914; total = 17408.00M  used = 13843.31M  free = 3564.69M  (encrypted)
+10:23:16 pid 78290 (overborrowing) STOPPED by footprint_guard at a 31744 MB footprint, over the 20 GB cap
+10:23:17 pid 78544: lectures/schelling_jax_parallel.md --dtype float64 --out, swapouts 759555173
+10:23:17 pid 78290 ended, peak 11011 MB, swapouts 759555173
+10:23:22 pid 78636: lectures/schelling_jax_parallel.md --dtype float32 --out, swapouts 759555173
+10:23:22 pid 78544 ended, peak 590 MB, swapouts 759555173
+10:23:24 pid 78722: lectures/schelling_jax.md --dtype float64 --out, swapouts 759555173
+10:23:24 pid 78636 ended, peak 411 MB, swapouts 759555173
+10:23:26 pid 78806: lectures/schelling_jax.md --dtype float32 --out, swapouts 759565857
+10:23:26 pid 78722 ended, peak 245 MB, swapouts 759565897
+10:23:28 pid 78856: lectures/schelling_numpy.md --dtype float64 --out, swapouts 759567656
+10:23:28 pid 78806 ended, peak 244 MB, swapouts 759567656
+10:23:30 pid 78916: lectures/schelling_numpy.md --dtype float32 --out, swapouts 759567656
+10:23:30 pid 78856 ended, peak 74 MB, swapouts 759567656
+10:23:33 pid 78966: lectures/schelling_python.md --dtype float64 --out, swapouts 759567656
+10:23:33 pid 78916 ended, peak 176 MB, swapouts 759567656
+10:23:37 pid 79075: lectures/schelling_python.md --dtype float32 --out, swapouts 759567656
+10:23:37 pid 78966 ended, peak 73 MB, swapouts 759567656
+10:23:43 pid 79179: lectures/schelling_shocks.md --dtype float64 --out, swapouts 759567656
+10:23:43 pid 79075 ended, peak 131 MB, swapouts 759567656
+10:24:00 footprint_guard.sh restarted with a 12 GB default (overborrowing 20 GB); the RSS watchdog keeps its 8 GB caps
+10:24:20 machine: System-wide memory free percentage: 83%; swapouts 759567656; total = 5120.00M  used = 3693.94M  free = 1426.06M  (encrypted)
+10:25:25 machine: System-wide memory free percentage: 83%; swapouts 759567656; total = 5120.00M  used = 3429.94M  free = 1690.06M  (encrypted)
+10:26:31 machine: System-wide memory free percentage: 83%; swapouts 759567656; total = 5120.00M  used = 3405.94M  free = 1714.06M  (encrypted)
+10:27:36 machine: System-wide memory free percentage: 83%; swapouts 759567656; total = 5120.00M  used = 3389.94M  free = 1730.06M  (encrypted)
+10:28:41 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3372.94M  free = 723.06M  (encrypted)
+10:29:47 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3332.94M  free = 763.06M  (encrypted)
+10:30:52 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3332.94M  free = 763.06M  (encrypted)
+10:31:55 pid 84547: lectures/schelling_shocks.md --dtype float32 --out, swapouts 759572573
+10:31:55 pid 79179 ended, peak 1793 MB, swapouts 759572573
+10:31:58 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3284.94M  free = 811.06M  (encrypted)
+10:33:02 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3276.94M  free = 819.06M  (encrypted)
+10:33:26 pid 85632: lectures/wealth_dynamics_jax.md --dtype float64 --out, swapouts 759572573
+10:33:26 pid 84547 ended, peak 874 MB, swapouts 759572573
+10:34:07 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3260.94M  free = 835.06M  (encrypted)
+10:35:12 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3236.94M  free = 859.06M  (encrypted)
+10:36:16 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3236.94M  free = 859.06M  (encrypted)
+10:37:20 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3236.94M  free = 859.06M  (encrypted)
+10:38:26 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3236.94M  free = 859.06M  (encrypted)
+10:39:31 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3228.94M  free = 867.06M  (encrypted)
+10:40:37 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3228.94M  free = 867.06M  (encrypted)
+10:41:43 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3212.94M  free = 883.06M  (encrypted)
+10:42:48 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3204.94M  free = 891.06M  (encrypted)
+10:43:54 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3204.94M  free = 891.06M  (encrypted)
+10:44:59 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3196.94M  free = 899.06M  (encrypted)
+10:46:05 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3196.94M  free = 899.06M  (encrypted)
+10:47:10 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3196.94M  free = 899.06M  (encrypted)
+10:48:16 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3196.94M  free = 899.06M  (encrypted)
+10:49:22 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3188.94M  free = 907.06M  (encrypted)
+10:49:54 pid 96140: lectures/wealth_dynamics_jax.md --dtype float32 --out, swapouts 759572573
+10:49:54 pid 85632 ended, peak 1813 MB, swapouts 759572573
+10:50:26 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3188.94M  free = 907.06M  (encrypted)
+10:51:31 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3188.94M  free = 907.06M  (encrypted)
+10:52:36 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3188.94M  free = 907.06M  (encrypted)
+10:53:41 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3188.94M  free = 907.06M  (encrypted)
+10:54:46 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3180.94M  free = 915.06M  (encrypted)
+10:55:52 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3148.94M  free = 947.06M  (encrypted)
+10:56:57 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3116.94M  free = 979.06M  (encrypted)
+10:58:03 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3100.94M  free = 995.06M  (encrypted)
+10:58:45 pid 2299: lectures/aiyagari_jax.md --dtype float64 --out, swapouts 759572573
+10:58:45 pid 96140 ended, peak 1503 MB, swapouts 759572573
+10:58:51 pid 2400: lectures/aiyagari_jax.md --dtype float32 --out, swapouts 759572573
+10:58:51 pid 2299 ended, peak 318 MB, swapouts 759572573
+10:59:08 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3100.94M  free = 995.06M  (encrypted)
+10:59:17 pid 2714: lectures/arellano_jax.md --dtype float64 --out, swapouts 759572573
+10:59:17 pid 2400 ended, peak 317 MB, swapouts 759572573
+10:59:24 pid 2815: lectures/arellano_jax.md --dtype float32 --out, swapouts 759572573
+10:59:24 pid 2816: lectures/arellano_jax.md --dtype float32 --out, swapouts 759572573
+10:59:24 pid 2714 ended, peak 394 MB, swapouts 759572573
+10:59:26 pid 2816 ended, peak 7 MB, swapouts 759572573
+10:59:28 pid 2928: lectures/autodiff.md --dtype float64 --out, swapouts 759572573
+10:59:28 pid 2815 ended, peak 363 MB, swapouts 759572573
+10:59:30 pid 2978: lectures/autodiff.md --dtype float32 --out, swapouts 759572573
+10:59:30 pid 2928 ended, peak 300 MB, swapouts 759572573
+10:59:32 pid 3041: lectures/hopenhayn.md --dtype float64 --out, swapouts 759572573
+10:59:32 pid 2978 ended, peak 314 MB, swapouts 759572573
+11:00:13 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3100.94M  free = 995.06M  (encrypted)
+11:00:26 pid 3649: lectures/hopenhayn.md --dtype float32 --out, swapouts 759572573
+11:00:26 pid 3041 ended, peak 484 MB, swapouts 759572573
+11:00:54 pid 3968: lectures/ifp_dl.md --dtype float64 --out, swapouts 759572573
+11:00:54 pid 3649 ended, peak 484 MB, swapouts 759572573
+11:00:58 pid 4054: lectures/ifp_dl.md --dtype float32 --out, swapouts 759572573
+11:00:58 pid 3968 ended, peak 407 MB, swapouts 759572573
+11:01:02 pid 4135: lectures/ifp_egm_jax.md --dtype float64 --out, swapouts 759572573
+11:01:02 pid 4054 ended, peak 372 MB, swapouts 759572573
+11:01:17 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3100.94M  free = 995.06M  (encrypted)
+11:01:45 pid 4656: lectures/ifp_egm_jax.md --dtype float32 --out, swapouts 759572573
+11:01:45 pid 4135 ended, peak 368 MB, swapouts 759572573
+11:02:22 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3100.94M  free = 995.06M  (encrypted)
+11:03:26 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3100.94M  free = 995.06M  (encrypted)
+11:03:35 pid 5869: lectures/inventory_dynamics_jax.md --dtype float64 --out, swapouts 759572573
+11:03:35 pid 4656 ended, peak 369 MB, swapouts 759572573
+11:03:39 pid 5950: lectures/inventory_dynamics_jax.md --dtype float32 --out, swapouts 759572573
+11:03:39 pid 5869 ended, peak 251 MB, swapouts 759572573
+11:03:44 pid 6027: lectures/inventory_ssd.md --dtype float64 --out, swapouts 759572573
+11:03:44 pid 5950 ended, peak 1066 MB, swapouts 759572573
+11:03:48 pid 6102: lectures/inventory_ssd.md --dtype float32 --out, swapouts 759572573
+11:03:48 pid 6027 ended, peak 456 MB, swapouts 759572573
+11:03:52 pid 6191: lectures/jax_intro_jax.md --dtype float64 --out, swapouts 759572573
+11:03:52 pid 6102 ended, peak 437 MB, swapouts 759572573
+11:04:03 pid 6337: lectures/jax_intro_jax.md --dtype float32 --out, swapouts 759572573
+11:04:03 pid 6191 ended, peak 2925 MB, swapouts 759572573
+11:04:09 pid 6452: lectures/jax_nn.md --dtype float64 --out, swapouts 759572573
+11:04:09 pid 6337 ended, peak 1734 MB, swapouts 759572573
+11:04:16 pid 6540: lectures/jax_nn.md --dtype float32 --out, swapouts 759572573
+11:04:16 pid 6452 ended, peak 403 MB, swapouts 759572573
+11:04:20 pid 6628: lectures/job_search.md --dtype float64 --out, swapouts 759572573
+11:04:20 pid 6540 ended, peak 393 MB, swapouts 759572573
+11:04:22 pid 6711: lectures/keras.md --dtype float64 --out, swapouts 759572573
+11:04:22 pid 6628 ended, peak 334 MB, swapouts 759572573
+11:04:27 pid 6785: lectures/keras.md --dtype float32 --out, swapouts 759572573
+11:04:27 pid 6711 ended, peak 345 MB, swapouts 759572573
+11:04:29 pid 6835: lectures/kesten_processes_jax.md --dtype float64 --out, swapouts 759572573
+11:04:29 pid 6785 ended, peak 341 MB, swapouts 759572573
+11:04:31 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3100.94M  free = 995.06M  (encrypted)
+11:05:10 pid 6835 ended, peak 8043 MB, swapouts 759572573
+11:05:12 pid 7344: lectures/kesten_processes_jax.md --dtype float32 --out, swapouts 759572573
+11:05:36 pid 7617: lectures/lucas_model_jax.md --dtype float64 --out, swapouts 759572573
+11:05:36 pid 7344 ended, peak 7999 MB, swapouts 759572573
+11:05:36 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3092.94M  free = 1003.06M  (encrypted)
+11:05:44 pid 7752: lectures/lucas_model_jax.md --dtype float32 --out, swapouts 759572573
+11:05:44 pid 7617 ended, peak 273 MB, swapouts 759572573
+11:05:55 pid 7906: lectures/markov_asset_jax.md --dtype float64 --out, swapouts 759572573
+11:05:55 pid 7752 ended, peak 400 MB, swapouts 759572573
+11:05:59 pid 7985: lectures/markov_asset_jax.md --dtype float32 --out, swapouts 759572573
+11:05:59 pid 7906 ended, peak 4176 MB, swapouts 759572573
+11:06:02 pid 8053: lectures/mle_jax.md --dtype float64 --out, swapouts 759572573
+11:06:02 pid 7985 ended, peak 611 MB, swapouts 759572573
+11:06:04 pid 8117: lectures/mle_jax.md --dtype float32 --out, swapouts 759572573
+11:06:04 pid 8053 ended, peak 261 MB, swapouts 759572573
+11:06:06 pid 8168: lectures/newtons_method.md --dtype float64 --out, swapouts 759572573
+11:06:06 pid 8117 ended, peak 251 MB, swapouts 759572573
+11:06:40 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3092.94M  free = 1003.06M  (encrypted)
+11:07:21 pid 9021: lectures/newtons_method.md --dtype float32 --out, swapouts 759572573
+11:07:21 pid 8168 ended, peak 2349 MB, swapouts 759572573
+11:07:45 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3092.94M  free = 1003.06M  (encrypted)
+11:08:26 pid 9735: lectures/opt_invest.md --dtype float64 --out, swapouts 759572573
+11:08:26 pid 9021 ended, peak 1716 MB, swapouts 759572573
+11:08:49 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3076.94M  free = 1019.06M  (encrypted)
+11:09:45 pid 10611: lectures/opt_invest.md --dtype float32 --out, swapouts 759572573
+11:09:45 pid 9735 ended, peak 428 MB, swapouts 759572573
+11:09:53 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3076.94M  free = 1019.06M  (encrypted)
+11:10:57 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3076.94M  free = 1019.06M  (encrypted)
+11:11:06 pid 11533: lectures/opt_savings_1.md --dtype float64 --out, swapouts 759572573
+11:11:06 pid 10611 ended, peak 407 MB, swapouts 759572573
+11:11:12 pid 11635: lectures/opt_savings_1.md --dtype float32 --out, swapouts 759572573
+11:11:12 pid 11637: lectures/opt_savings_1.md --dtype float32 --out, swapouts 759572573
+11:11:12 pid 11533 ended, peak 432 MB, swapouts 759572573
+11:11:15 pid 11637 ended, peak 7 MB, swapouts 759572573
+11:11:19 pid 11785: lectures/opt_savings_2.md --dtype float64 --out, swapouts 759572573
+11:11:19 pid 11635 ended, peak 318 MB, swapouts 759572573
+11:11:49 pid 12127: lectures/opt_savings_2.md --dtype float32 --out, swapouts 759572573
+11:11:49 pid 11785 ended, peak 519 MB, swapouts 759572573
+11:12:02 machine: System-wide memory free percentage: 83%; swapouts 759572573; total = 4096.00M  used = 3076.94M  free = 1019.06M  (encrypted)
+11:12:43 pid 12734: lectures/overborrowing.md --dtype float64 --out, swapouts 759572573
+11:12:43 pid 12127 ended, peak 452 MB, swapouts 759572573
+11:12:51 pid 12734 (overborrowing) STOPPED by footprint_guard at a 31744 MB footprint, over the 20 GB cap
+11:12:54 pid 12833: lectures/overborrowing.md --dtype float32 --out, swapouts 760285105
+11:12:54 pid 12734 ended, peak 2969 MB, swapouts 760285105
+11:12:58 pid 12833 (overborrowing) STOPPED by footprint_guard at a 25600 MB footprint, over the 20 GB cap
+11:12:59 pid 12906: lectures/schelling_jax_parallel.md --dtype float64 --out, swapouts 760659109
+11:12:59 pid 12833 ended, peak 5107 MB, swapouts 760659109
+11:13:03 pid 12985: lectures/schelling_jax_parallel.md --dtype float32 --out, swapouts 760659109
+11:13:03 pid 12906 ended, peak 591 MB, swapouts 760659109
+11:13:05 pid 13035: lectures/schelling_jax.md --dtype float64 --out, swapouts 760659109
+11:13:05 pid 12985 ended, peak 423 MB, swapouts 760659109
+11:13:07 pid 13095: lectures/schelling_jax.md --dtype float32 --out, swapouts 760659109
+11:13:07 pid 13035 ended, peak 245 MB, swapouts 760659109
+11:13:09 pid 13157: lectures/schelling_numpy.md --dtype float64 --out, swapouts 760659109
+11:13:09 pid 13095 ended, peak 245 MB, swapouts 760659109
+11:13:09 machine: System-wide memory free percentage: 84%; swapouts 760659109; total = 6144.00M  used = 4460.44M  free = 1683.56M  (encrypted)
+11:13:12 pid 13249: lectures/schelling_python.md --dtype float64 --out, swapouts 760659109
+11:13:12 pid 13157 ended, peak 177 MB, swapouts 760659109
+11:13:18 pid 13349: lectures/schelling_python.md --dtype float32 --out, swapouts 760660164
+11:13:18 pid 13249 ended, peak 73 MB, swapouts 760660164
+11:13:22 pid 13349 ended, peak 73 MB, swapouts 760660164
+11:13:24 pid 13429: lectures/schelling_shocks.md --dtype float64 --out, swapouts 760660164
+11:14:14 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 4208.25M  free = 911.75M  (encrypted)
+11:15:19 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 4144.25M  free = 975.75M  (encrypted)
+11:16:25 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 4064.25M  free = 1055.75M  (encrypted)
+11:17:30 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3672.25M  free = 1447.75M  (encrypted)
+11:18:36 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3640.25M  free = 1479.75M  (encrypted)
+11:19:41 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3608.25M  free = 1511.75M  (encrypted)
+11:20:47 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3608.25M  free = 1511.75M  (encrypted)
+11:21:32 pid 18815: lectures/schelling_shocks.md --dtype float32 --out, swapouts 760660164
+11:21:32 pid 13429 ended, peak 1794 MB, swapouts 760660164
+11:21:52 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3592.25M  free = 1527.75M  (encrypted)
+11:22:56 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3568.25M  free = 1551.75M  (encrypted)
+11:23:03 pid 19825: lectures/short_path_jax.md --dtype float64 --out, swapouts 760660164
+11:23:03 pid 18815 ended, peak 874 MB, swapouts 760660164
+11:23:05 pid 19910: lectures/wealth_dynamics_jax.md --dtype float64 --out, swapouts 760660164
+11:23:05 pid 19825 ended, peak 169 MB, swapouts 760660164
+11:24:01 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3568.25M  free = 1551.75M  (encrypted)
+11:25:05 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3560.25M  free = 1559.75M  (encrypted)
+11:26:09 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3544.25M  free = 1575.75M  (encrypted)
+11:27:14 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3536.25M  free = 1583.75M  (encrypted)
+11:28:20 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3536.25M  free = 1583.75M  (encrypted)
+11:29:25 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3536.25M  free = 1583.75M  (encrypted)
+11:30:31 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3528.25M  free = 1591.75M  (encrypted)
+11:31:37 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3528.25M  free = 1591.75M  (encrypted)
+11:32:43 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3520.25M  free = 1599.75M  (encrypted)
+11:33:48 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3520.25M  free = 1599.75M  (encrypted)
+11:34:54 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3520.25M  free = 1599.75M  (encrypted)
+11:35:59 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3512.25M  free = 1607.75M  (encrypted)
+11:37:05 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3456.25M  free = 1663.75M  (encrypted)
+11:38:11 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3416.25M  free = 1703.75M  (encrypted)
+11:39:16 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3416.25M  free = 1703.75M  (encrypted)
+11:39:36 pid 30428: lectures/wealth_dynamics_jax.md --dtype float32 --out, swapouts 760660164
+11:39:36 pid 19910 ended, peak 1806 MB, swapouts 760660164
+11:40:21 machine: System-wide memory free percentage: 84%; swapouts 760660164; total = 5120.00M  used = 3416.25M  free = 1703.75M  (encrypted)
+11:41:26 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3363.56M  free = 732.44M  (encrypted)
+11:42:31 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3363.56M  free = 732.44M  (encrypted)
+11:43:37 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3355.56M  free = 740.44M  (encrypted)
+11:44:42 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3355.56M  free = 740.44M  (encrypted)
+11:45:48 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3355.56M  free = 740.44M  (encrypted)
+11:46:53 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3355.56M  free = 740.44M  (encrypted)
+11:47:58 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3339.56M  free = 756.44M  (encrypted)
+11:48:24 pid 36074: lectures/about_jax.md --dtype float32 --out, swapouts 760660968
+11:48:24 pid 30428 ended, peak 1501 MB, swapouts 760660968
+11:48:24 pid 36074 ended, peak 147 MB, swapouts 760660968
+11:48:26 pid 36130: lectures/aiyagari_jax.md --dtype float64 --out, swapouts 760660968
+11:48:31 pid 36211: lectures/aiyagari_jax.md --dtype float32 --out, swapouts 760660968
+11:48:31 pid 36130 ended, peak 312 MB, swapouts 760660968
+11:48:57 pid 36520: lectures/arellano_jax.md --dtype float64 --out, swapouts 760660968
+11:48:57 pid 36211 ended, peak 314 MB, swapouts 760660968
+11:49:03 pid 36621: lectures/arellano_jax.md --dtype float32 --out, swapouts 760660968
+11:49:03 pid 36520 ended, peak 389 MB, swapouts 760660968
+11:49:03 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3339.56M  free = 756.44M  (encrypted)
+11:49:07 pid 36723: lectures/autodiff.md --dtype float64 --out, swapouts 760660968
+11:49:07 pid 36621 ended, peak 363 MB, swapouts 760660968
+11:49:10 pid 36771: lectures/autodiff.md --dtype float32 --out, swapouts 760660968
+11:49:10 pid 36723 ended, peak 94 MB, swapouts 760660968
+11:49:12 pid 36833: lectures/hopenhayn.md --dtype float64 --out, swapouts 760660968
+11:49:12 pid 36771 ended, peak 295 MB, swapouts 760660968
+11:50:05 pid 37428: lectures/hopenhayn.md --dtype float32 --out, swapouts 760660968
+11:50:05 pid 36833 ended, peak 489 MB, swapouts 760660968
+11:50:07 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3339.56M  free = 756.44M  (encrypted)
+11:50:33 pid 37767: lectures/ifp_dl.md --dtype float64 --out, swapouts 760660968
+11:50:33 pid 37428 ended, peak 487 MB, swapouts 760660968
+11:50:38 pid 37843: lectures/ifp_dl.md --dtype float32 --out, swapouts 760660968
+11:50:38 pid 37767 ended, peak 402 MB, swapouts 760660968
+11:50:42 pid 37919: lectures/ifp_egm_jax.md --dtype float64 --out, swapouts 760660968
+11:50:42 pid 37843 ended, peak 378 MB, swapouts 760660968
+11:51:12 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3339.56M  free = 756.44M  (encrypted)
+11:51:25 pid 38440: lectures/ifp_egm_jax.md --dtype float32 --out, swapouts 760660968
+11:51:25 pid 37919 ended, peak 368 MB, swapouts 760660968
+11:52:17 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3339.56M  free = 756.44M  (encrypted)
+11:53:08 pid 39553: lectures/inventory_dynamics_jax.md --dtype float64 --out, swapouts 760660968
+11:53:08 pid 38440 ended, peak 369 MB, swapouts 760660968
+11:53:13 pid 39651: lectures/inventory_dynamics_jax.md --dtype float32 --out, swapouts 760660968
+11:53:13 pid 39553 ended, peak 1111 MB, swapouts 760660968
+11:53:15 pid 39714: lectures/inventory_ssd.md --dtype float64 --out, swapouts 760660968
+11:53:15 pid 39651 ended, peak 244 MB, swapouts 760660968
+11:53:19 pid 39789: lectures/inventory_ssd.md --dtype float32 --out, swapouts 760660968
+11:53:19 pid 39790: lectures/inventory_ssd.md --dtype float32 --out, swapouts 760660968
+11:53:19 pid 39714 ended, peak 456 MB, swapouts 760660968
+11:53:21 pid 39790 ended, peak 7 MB, swapouts 760660968
+11:53:21 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3339.56M  free = 756.44M  (encrypted)
+11:53:26 pid 39924: lectures/jax_intro_jax.md --dtype float64 --out, swapouts 760660968
+11:53:26 pid 39789 ended, peak 452 MB, swapouts 760660968
+11:53:34 pid 40051: lectures/jax_intro_jax.md --dtype float32 --out, swapouts 760660968
+11:53:34 pid 39924 ended, peak 2928 MB, swapouts 760660968
+11:53:43 pid 40170: lectures/jax_nn.md --dtype float64 --out, swapouts 760660968
+11:53:43 pid 40051 ended, peak 1735 MB, swapouts 760660968
+11:53:47 pid 40256: lectures/jax_nn.md --dtype float32 --out, swapouts 760660968
+11:53:47 pid 40170 ended, peak 400 MB, swapouts 760660968
+11:53:51 pid 40332: lectures/job_search.md --dtype float64 --out, swapouts 760660968
+11:53:51 pid 40256 ended, peak 388 MB, swapouts 760660968
+11:53:53 pid 40332 ended, peak 169 MB, swapouts 760660968
+11:53:56 pid 40417: lectures/keras.md --dtype float64 --out, swapouts 760660968
+11:53:58 pid 40478: lectures/keras.md --dtype float32 --out, swapouts 760660968
+11:53:58 pid 40417 ended, peak 343 MB, swapouts 760660968
+11:54:00 pid 40540: lectures/kesten_processes_jax.md --dtype float64 --out, swapouts 760660968
+11:54:00 pid 40478 ended, peak 322 MB, swapouts 760660968
+11:54:26 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3339.56M  free = 756.44M  (encrypted)
+11:54:43 pid 41028: lectures/kesten_processes_jax.md --dtype float32 --out, swapouts 760660968
+11:54:43 pid 40540 ended, peak 8043 MB, swapouts 760660968
+11:55:07 pid 41315: lectures/lucas_model_jax.md --dtype float64 --out, swapouts 760660968
+11:55:07 pid 41028 ended, peak 7999 MB, swapouts 760660968
+11:55:15 pid 41456: lectures/lucas_model_jax.md --dtype float32 --out, swapouts 760660968
+11:55:15 pid 41315 ended, peak 273 MB, swapouts 760660968
+11:55:26 pid 41600: lectures/markov_asset_jax.md --dtype float64 --out, swapouts 760660968
+11:55:26 pid 41456 ended, peak 274 MB, swapouts 760660968
+11:55:30 pid 41675: lectures/markov_asset_jax.md --dtype float32 --out, swapouts 760660968
+11:55:31 pid 41600 ended, peak 4173 MB, swapouts 760660968
+11:55:31 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3339.56M  free = 756.44M  (encrypted)
+11:55:33 pid 41746: lectures/mle_jax.md --dtype float64 --out, swapouts 760660968
+11:55:33 pid 41675 ended, peak 422 MB, swapouts 760660968
+11:55:35 pid 41819: lectures/mle_jax.md --dtype float32 --out, swapouts 760660968
+11:55:35 pid 41746 ended, peak 239 MB, swapouts 760660968
+11:55:37 pid 41886: lectures/newtons_method.md --dtype float64 --out, swapouts 760660968
+11:55:37 pid 41819 ended, peak 189 MB, swapouts 760660968
+11:56:35 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3339.56M  free = 756.44M  (encrypted)
+11:56:55 pid 42758: lectures/newtons_method.md --dtype float32 --out, swapouts 760660968
+11:56:55 pid 41886 ended, peak 2361 MB, swapouts 760660968
+11:57:40 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3339.56M  free = 756.44M  (encrypted)
+11:57:57 pid 43456: lectures/opt_invest.md --dtype float64 --out, swapouts 760660968
+11:57:57 pid 42758 ended, peak 1717 MB, swapouts 760660968
+11:58:44 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3339.56M  free = 756.44M  (encrypted)
+11:59:16 pid 44318: lectures/opt_invest.md --dtype float32 --out, swapouts 760660968
+11:59:16 pid 43456 ended, peak 426 MB, swapouts 760660968
+11:59:48 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3339.56M  free = 756.44M  (encrypted)
+12:00:37 pid 45238: lectures/opt_savings_1.md --dtype float64 --out, swapouts 760660968
+12:00:37 pid 44318 ended, peak 411 MB, swapouts 760660968
+12:00:44 pid 45341: lectures/opt_savings_1.md --dtype float32 --out, swapouts 760660968
+12:00:44 pid 45238 ended, peak 449 MB, swapouts 760660968
+12:00:50 pid 45444: lectures/opt_savings_2.md --dtype float64 --out, swapouts 760660968
+12:00:50 pid 45341 ended, peak 428 MB, swapouts 760660968
+12:00:52 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3331.56M  free = 764.44M  (encrypted)
+12:01:20 pid 45814: lectures/opt_savings_2.md --dtype float32 --out, swapouts 760660968
+12:01:20 pid 45444 ended, peak 520 MB, swapouts 760660968
+12:01:57 machine: System-wide memory free percentage: 84%; swapouts 760660968; total = 4096.00M  used = 3331.56M  free = 764.44M  (encrypted)
+12:02:14 pid 46443: lectures/overborrowing.md --dtype float64 --out, swapouts 760660968
+12:02:14 pid 45814 ended, peak 453 MB, swapouts 760660968
+12:02:21 pid 46443 (overborrowing) STOPPED by footprint_guard at a 32768 MB footprint, over the 20 GB cap
+12:02:24 pid 46537: lectures/overborrowing.md --dtype float32 --out, swapouts 761453459
+12:02:24 pid 46443 ended, peak 2233 MB, swapouts 761453459
+12:02:27 pid 46537 (overborrowing) STOPPED by footprint_guard at a 25600 MB footprint, over the 20 GB cap
+12:02:29 pid 46612: lectures/schelling_jax_parallel.md --dtype float64 --out, swapouts 761803942
+12:02:29 pid 46537 ended, peak 4900 MB, swapouts 761803942
+12:02:33 pid 46688: lectures/schelling_jax_parallel.md --dtype float32 --out, swapouts 761803942
+12:02:33 pid 46612 ended, peak 593 MB, swapouts 761803942
+12:02:35 pid 46739: lectures/schelling_jax.md --dtype float64 --out, swapouts 761803942
+12:02:35 pid 46688 ended, peak 392 MB, swapouts 761803942
+12:02:37 pid 46799: lectures/schelling_jax.md --dtype float32 --out, swapouts 761803942
+12:02:37 pid 46739 ended, peak 246 MB, swapouts 761803942
+12:02:40 pid 46884: lectures/schelling_numpy.md --dtype float32 --out, swapouts 761803942
+12:02:40 pid 46799 ended, peak 245 MB, swapouts 761803942
+12:02:42 pid 46946: lectures/schelling_python.md --dtype float64 --out, swapouts 761803942
+12:02:42 pid 46884 ended, peak 74 MB, swapouts 761803942
+12:02:48 pid 47046: lectures/schelling_python.md --dtype float32 --out, swapouts 761803942
+12:02:48 pid 46946 ended, peak 73 MB, swapouts 761803942
+12:02:52 pid 47122: lectures/schelling_shocks.md --dtype float64 --out, swapouts 761814470
+12:02:52 pid 47046 ended, peak 73 MB, swapouts 761814470
+12:03:03 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 4320.38M  free = 799.62M  (encrypted)
+12:04:09 machine: System-wide memory free percentage: 84%; swapouts 761814470; total = 5120.00M  used = 4048.38M  free = 1071.62M  (encrypted)
+12:05:14 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3976.38M  free = 1143.62M  (encrypted)
+12:06:19 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3944.38M  free = 1175.62M  (encrypted)
+12:07:24 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3920.38M  free = 1199.62M  (encrypted)
+12:08:30 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3912.38M  free = 1207.62M  (encrypted)
+12:09:35 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3888.38M  free = 1231.62M  (encrypted)
+12:10:41 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3856.38M  free = 1263.62M  (encrypted)
+12:11:03 pid 52342: lectures/schelling_shocks.md --dtype float32 --out, swapouts 761814470
+12:11:03 pid 47122 ended, peak 1796 MB, swapouts 761814470
+12:11:46 machine: System-wide memory free percentage: 84%; swapouts 761814470; total = 5120.00M  used = 3840.38M  free = 1279.62M  (encrypted)
+12:12:33 pid 53373: lectures/short_path_jax.md --dtype float32 --out, swapouts 761814470
+12:12:33 pid 52342 ended, peak 873 MB, swapouts 761814470
+12:12:35 pid 53436: lectures/wealth_dynamics_jax.md --dtype float64 --out, swapouts 761814470
+12:12:35 pid 53373 ended, peak 133 MB, swapouts 761814470
+12:12:50 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3840.38M  free = 1279.62M  (encrypted)
+12:13:55 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3816.38M  free = 1303.62M  (encrypted)
+12:14:59 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3816.38M  free = 1303.62M  (encrypted)
+12:16:03 machine: System-wide memory free percentage: 84%; swapouts 761814470; total = 5120.00M  used = 3816.38M  free = 1303.62M  (encrypted)
+12:17:08 machine: System-wide memory free percentage: 84%; swapouts 761814470; total = 5120.00M  used = 3800.38M  free = 1319.62M  (encrypted)
+12:18:14 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3792.38M  free = 1327.62M  (encrypted)
+12:19:19 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3776.38M  free = 1343.62M  (encrypted)
+12:20:25 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3776.38M  free = 1343.62M  (encrypted)
+12:21:30 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3768.38M  free = 1351.62M  (encrypted)
+12:22:36 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3728.38M  free = 1391.62M  (encrypted)
+12:23:41 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3720.38M  free = 1399.62M  (encrypted)
+12:24:47 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3720.38M  free = 1399.62M  (encrypted)
+12:25:52 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3712.38M  free = 1407.62M  (encrypted)
+12:26:58 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3712.38M  free = 1407.62M  (encrypted)
+12:28:03 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3712.38M  free = 1407.62M  (encrypted)
+12:29:04 pid 63905: lectures/wealth_dynamics_jax.md --dtype float32 --out, swapouts 761814470
+12:29:04 pid 53436 ended, peak 1950 MB, swapouts 761814470
+12:29:08 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3712.38M  free = 1407.62M  (encrypted)
+12:30:13 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3688.38M  free = 1431.62M  (encrypted)
+12:31:18 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3680.38M  free = 1439.62M  (encrypted)
+12:32:23 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3680.38M  free = 1439.62M  (encrypted)
+12:33:28 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3640.38M  free = 1479.62M  (encrypted)
+12:34:33 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3640.38M  free = 1479.62M  (encrypted)
+12:35:39 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3632.38M  free = 1487.62M  (encrypted)
+12:36:44 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3624.38M  free = 1495.62M  (encrypted)
+12:37:49 machine: System-wide memory free percentage: 85%; swapouts 761814470; total = 5120.00M  used = 3624.38M  free = 1495.62M  (encrypted)
+12:37:56 pid 69573: lectures/overborrowing.md --dtype float64 --out, swapouts 761814470
+12:37:56 pid 63905 ended, peak 1462 MB, swapouts 761814470
+12:37:59 pid 69573 (overborrowing) STOPPED by footprint_guard at a 22528 MB footprint, over the 20 GB cap
+12:38:01 pid 69644: lectures/overborrowing.md --dtype float32 --out, swapouts 761930990
+12:38:01 pid 69573 ended, peak 2739 MB, swapouts 761930990
+12:38:05 pid 69644 (overborrowing) STOPPED by footprint_guard at a 21504 MB footprint, over the 20 GB cap
