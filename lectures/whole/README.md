@@ -158,7 +158,7 @@ Times are each device's medians, float64 then float32, in seconds, with float64'
 | `arellano_jax` | float64 | 21.0 / 17.9 (1.17×) | 7.1 / 4.0 (1.78×) | Value iteration stops at iteration 342 on the card and 358 on the M6, against 399 |
 | `hopenhayn` | float64 | 17.9 / 15.3 (1.17×) | 53.4 / 27.6 (1.93×) | The equilibrium price, 1.528 against 1.364, and the prices across fixed costs, which follow the random sample |
 | `mle_jax` | float64 | 10.4 / 8.9 (1.17×) | 2.3 / 2.0 (1.15×) | Newton–Raphson ends at NaN after 2 iterations. On float32's sample, float64 doesn't overflow |
-| `newtons_method` | float64 | 150.5 / 132.7 (1.13×) | 75.8 / 63.5 (1.19×) | Where float64's Newton iterations reach errors of 1e-12 to 1e-16, float32's stop at 1e-5 to 1e-7, and the arrays the lecture asks for in float64 are truncated to float32 |
+| `newtons_method` | float64 | 150.5 / 132.7 (1.13×) | 75.8 / 63.5 (1.19×) | The Newton iterations' last errors: in the first equilibrium on the card, 8.1e-6 after 6 iterations against 9.5e-12 after 5, and exactly 0.0 against 1.5e-15 where the lecture turns float64 on. The arrays the lecture asks for in float64 are truncated to float32 |
 | `inventory_dynamics_jax` | float32 | 9.8 / 8.9 (1.10×) | 4.0 / 2.9 (1.37×) | The stock-out frequency, 0.4477 against 0.4469, which follows the random sample |
 | `inventory_ssd` | float64 | 7.2 / 6.7 (1.08×) | 4.5 / 4.9 (0.92×) | Nothing printed changes |
 | `schelling_jax_parallel` | float32 | 4.9 / 4.6 (1.06×) | 3.0 / 1.6 (1.88×) | The iterations to converge, 12 against 15, which follow the random sample |
@@ -174,7 +174,7 @@ Times are each device's medians, float64 then float32, in seconds, with float64'
 | `opt_savings_2` | float64 | 12.7 / 13.9 (0.92×) | 29.6 / 53.5 (0.55×) | Howard policy iteration runs to its 250-loop cap, against 10 loops |
 | `schelling_jax` | float32 | 35.1 / 38.4 (0.92×) | 2.6 / 1.2 (2.24×) | Nothing printed changes |
 | `opt_invest` | float64 | 13.7 / 15.3 (0.89×) | 77.8 / 81.5 (0.95×) | Howard policy iteration runs to its 250-loop cap on the card, against 12 loops. On the M6 it stops after 16 |
-| `ifp_egm_jax` | float64 | 166.3 / 473.4 (0.35×) | 42.7 / 102.3 (0.42×) | The Numba solve, on the CPU, takes 245 s against 76 s beside the card and 50 s against 20 s on the M6. The JAX solve takes 2,209 and 2,208 iterations, against 2,192 |
+| `ifp_egm_jax` | float64 | 166.3 / 473.4 (0.35×) | 42.7 / 102.3 (0.42×) | The Numba solve, on the CPU, takes 229 s against 75 s beside the card and 50 s against 20 s on the M6. The JAX solve takes 2,209 and 2,208 iterations, against 2,192 |
 | `aiyagari_jax` | float64 | 87.9 / 1,056.5 (0.08×) | 5.7 / 25.3 (0.23×) | Equilibrium capital is 8.092 on the card and 8.0919 on the M6, against 8.0918. The household's solver iterates much longer at some prices: the sweep over β takes 688 s on the card, against 24 s |
 | `markov_asset_jax` | float64 | 8.9 / fails | 4.0 / fails | Its spectral-radius check fails at 1.0257 in every run. Float64 on float32's sample fails it at the same radius |
 | `about_jax` | float32 | 0 / 0 | 0 / 0 | No code |
@@ -182,7 +182,7 @@ Times are each device's medians, float64 then float32, in seconds, with float64'
 
 What the table shows:
 
-- **Over the set, float32 is faster on the M6 and slower on the card.** On the card, `aiyagari_jax`'s float32 run takes 1,057 s against 88 s, and `ifp_egm_jax`'s Numba solve, which runs on the CPU beside the card, 245 s against 76 s. Without those two, float32 is faster on the card too: 579 s against 795 s.
+- **Over the set, float32 is faster on the M6 and slower on the card.** On the card, `aiyagari_jax`'s float32 run takes 1,057 s against 88 s, and `ifp_egm_jax`'s Numba solve, which runs on the CPU beside the card, 229 s against 75 s. Without those two, float32 is faster on the card too: 579 s against 795 s.
 - **Float64 costs the card at most 3× on these lectures** (`wealth_dynamics_jax`), although the TITAN RTX does float64 arithmetic at 1/32 of its float32 rate.
 - **Many changes come from the random sample, not the arithmetic.** `jax.random` draws a different sample in float32 from the same key, and float64 on float32's sample reproduces float32's printed numbers in `autodiff`'s regression, `hopenhayn`, `ifp_dl`, `inventory_dynamics_jax`, `jax_nn`, `jax_intro_jax`'s draws, `schelling_jax_parallel` and `schelling_shocks`, and float32's failure in `markov_asset_jax`. In `mle_jax`, float64 on float32's sample doesn't overflow, though it needs more than its 100 iterations.
 - **`opt_invest` differs from October's runs on the M6.** In October's float32 pass, on JAX 0.12.0.1 and lecture-jax at `4b939ec` (and, on the M6, macOS 27.0.1), its policy iteration ran to the 250-loop cap on every device. Here it does on the card, but stops after 16 loops on the M6. This isn't diagnosed.
